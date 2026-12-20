@@ -26,7 +26,7 @@ def upgrade() -> None:
         sa.Column(
             "source",
             sa.String(length=30),
-            nullable=False,
+            nullable=True,
         ),
     )
 
@@ -35,9 +35,18 @@ def upgrade() -> None:
         sa.Column(
             "source_id",
             sa.String(length=100),
-            nullable=False,
+            nullable=True,
         ),
     )
+
+    # Rows created before this revision have no external identifier. Backfill a
+    # stable one so the upgrade also works on a populated database.
+    op.execute(
+        "UPDATE places SET source = 'legacy_seed', source_id = 'place/' || id "
+        "WHERE source IS NULL"
+    )
+    op.alter_column("places", "source", nullable=False)
+    op.alter_column("places", "source_id", nullable=False)
 
     op.create_unique_constraint(
         "uq_places_source_source_id",

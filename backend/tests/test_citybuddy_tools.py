@@ -37,7 +37,7 @@ class CityBuddyToolTests(unittest.TestCase):
 
     def test_unknown_category_is_rejected_before_database_access(self):
         with self.assertRaisesRegex(ValueError, "Unsupported CityBuddy category"):
-            normalize_tool_categories(["airport"])
+            normalize_tool_categories(["immigration_office"])
 
     def test_location_arguments_must_be_supplied_together(self):
         with self.assertRaises(ValidationError):

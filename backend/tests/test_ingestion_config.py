@@ -1,6 +1,7 @@
 import unittest
 
 from app.core.cities import get_city
+from app.core.cities import search_names
 from app.core.place_catalog import (
     CATEGORY_GROUP_LABELS,
     DESTINATION_CATEGORIES,
@@ -39,7 +40,7 @@ class PlaceCatalogTests(unittest.TestCase):
             [group["label"] for group in groups],
             ["Food & Drink", "Culture & Attractions", "Places of Worship"],
         )
-        self.assertEqual(len(CATEGORY_GROUP_LABELS), 8)
+        self.assertEqual(len(CATEGORY_GROUP_LABELS), 10)
 
     def test_places_of_worship_are_normalized(self) -> None:
         self.assertEqual(
@@ -55,9 +56,15 @@ class PlaceCatalogTests(unittest.TestCase):
             "place_of_worship",
         )
 
-    def test_transport_tags_are_not_discovery_categories(self) -> None:
+    def test_stations_are_places_but_bus_stops_are_not(self) -> None:
         self.assertIsNone(get_category({"highway": "bus_stop"}))
-        self.assertIsNone(get_category({"railway": "station"}))
+        self.assertEqual(get_category({"railway": "station"}), "railway_station")
+        self.assertEqual(get_category({"railway": "station", "station": "subway"}), "metro_station")
+        self.assertIsNone(get_category({"aeroway": "aerodrome"}))  # a private airfield has no IATA code
+
+    def test_a_search_for_turin_covers_its_neighbours(self) -> None:
+        self.assertIn("moncalieri", search_names("Torino"))
+        self.assertEqual(search_names("Moncalieri"), ("moncalieri",))
 
     def test_tourist_information_requires_office_subtype(self) -> None:
         self.assertEqual(

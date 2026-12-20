@@ -13,7 +13,7 @@ class LanguageConfigurationTests(unittest.TestCase):
     def test_required_languages_are_supported(self) -> None:
         self.assertEqual(
             SUPPORTED_LANGUAGE_CODES,
-            ("en", "it", "pt", "de", "bn"),
+            ("en", "it", "es", "de", "fr", "pt", "bn"),
         )
         self.assertEqual(set(LANGUAGE_NAMES), set(SUPPORTED_LANGUAGE_CODES))
 

@@ -5,6 +5,7 @@ from geoalchemy2 import Geography, Geometry
 from sqlalchemy import cast, func, select
 from sqlalchemy.orm import Session
 
+from app.core.cities import search_names
 from app.core.place_catalog import DESTINATION_CATEGORIES, group_categories
 from app.db.database import get_db
 from app.models.place import Place
@@ -88,12 +89,17 @@ def list_places(
 
     if city:
         statement = statement.where(
-            func.lower(Place.city) == city.lower()
+            func.lower(Place.city).in_(search_names(city))
         )
 
     statement = (
         statement
-        .order_by(Place.name)
+        # Places with a photo come first. The id keeps pages stable when branches share a name.
+        .order_by(
+            select(PlaceImage.id).where(PlaceImage.place_id == Place.id).exists().desc(),
+            Place.name,
+            Place.id,
+        )
         .offset(offset)
         .limit(limit)
     )

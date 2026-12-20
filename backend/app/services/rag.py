@@ -12,7 +12,7 @@ from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
 
 from app.llm.embeddings import EmbeddingProvider
-from app.core.cities import get_city
+from app.core.cities import get_city, search_names
 from app.core.place_catalog import DESTINATION_CATEGORIES
 from app.models.evidence import PlaceEvidence
 from app.models.place import Place
@@ -96,7 +96,7 @@ def pending_evidence_candidates(
 ) -> list[EvidenceCandidate]:
     statement = select(Place).order_by(Place.id)
     if city:
-        statement = statement.where(Place.city.ilike(city))
+        statement = statement.where(func.lower(Place.city).in_(search_names(city)))
     if category:
         statement = statement.where(Place.category == category)
     if limit:
@@ -180,13 +180,12 @@ def retrieve_evidence(
     """Semantically rank evidence after deterministic eligibility filters."""
 
     distance = PlaceEvidence.embedding.cosine_distance(query_embedding)
-    city_name = get_city(city).display_name
     statement = (
         select(PlaceEvidence, distance.label("distance"))
         .join(Place, Place.id == PlaceEvidence.place_id)
         .where(
             Place.category.in_(DESTINATION_CATEGORIES),
-            func.lower(Place.city) == city_name.casefold(),
+            func.lower(Place.city).in_(get_city(city).search_names),
         )
     )
     if categories:

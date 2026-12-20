@@ -112,7 +112,7 @@ Currently supported response-language codes:
 
 Core planning rules:
 - Understand the user's natural language semantically. Do not depend on English or
-  Italian keywords. German, Bangla, Portuguese, and future languages must use the
+  Italian keywords. Spanish, German, French, Bangla, Portuguese, and future languages must use the
   same canonical task representation.
 - request_language is the language primarily used in the current user message.
 - response_language follows this priority:

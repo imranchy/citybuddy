@@ -8,6 +8,7 @@ from typing import Iterable
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
+from app.core.cities import search_names
 from app.models.evidence import PlaceEvidence
 from app.models.place import Place
 from app.services.official_site import OfficialSiteEvidence
@@ -275,7 +276,7 @@ def collect_official_document_candidates(
     statement = (
         select(Place)
         .where(
-            func.lower(Place.city) == city.casefold(),
+            func.lower(Place.city).in_(search_names(city)),
             Place.website.is_not(None),
             Place.website != "",
         )

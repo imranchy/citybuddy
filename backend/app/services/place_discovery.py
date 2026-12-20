@@ -74,10 +74,9 @@ def retrieve_places(
     """Retrieve reviewed places through controlled SQLAlchemy filters."""
 
     distance_expression = None
-    city_name = get_city(city).display_name
     statement = select(*_place_columns()).where(
         Place.category.in_(DESTINATION_CATEGORIES),
-        func.lower(Place.city) == city_name.casefold(),
+        func.lower(Place.city).in_(get_city(city).search_names),
     )
 
     if categories:

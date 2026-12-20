@@ -29,3 +29,13 @@ backend/.env.*
 # Operating-system files
 .DS_Store
 Thumbs.db
+
+# Recovered datasets and database backups (large, licensed or sensitive)
+/data/
+*.dump
+*.backup
+
+# Internal audit reports: security findings, server setup and backups stay on this computer
+/reports/database_recovery/
+/reports/data_quality/database_environment_comparison.md
+/reports/data_quality/ingestion_and_migration_report.md

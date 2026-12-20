@@ -20,7 +20,7 @@ class OsmSourceSelectionTests(unittest.TestCase):
             for osm_filter in group_filters
         ]
 
-        self.assertEqual(len(batches), 8)
+        self.assertEqual(len(batches), 10)
         self.assertEqual(len(group_names), len(set(group_names)))
         self.assertEqual(len(filters), len(set(filters)))
         self.assertIn('["tourism"="museum"]["name"]', filters)

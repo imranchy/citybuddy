@@ -27,7 +27,7 @@ class AssistantRequestSchemaTests(unittest.TestCase):
             )
 
     def test_language_and_context_are_validated(self) -> None:
-        for language in ("en", "it", "pt", "de", "bn"):
+        for language in ("en", "it", "es", "de", "fr", "pt", "bn"):
             request = AssistantChatRequest(
                 message="Quale preferisci?",
                 language=language,
@@ -37,7 +37,7 @@ class AssistantRequestSchemaTests(unittest.TestCase):
             self.assertEqual(request.context_place_ids, [10, 11])
 
         with self.assertRaises(ValidationError):
-            AssistantChatRequest(message="Hello", language="fr")
+            AssistantChatRequest(message="Hello", language="ja")
 
 
 

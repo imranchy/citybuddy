@@ -2,12 +2,14 @@ from __future__ import annotations
 
 from typing import Literal
 
-LanguageCode = Literal["en", "it", "pt", "de", "bn"]
+LanguageCode = Literal["en", "it", "es", "de", "fr", "pt", "bn"]
 
-SUPPORTED_LANGUAGE_CODES: tuple[LanguageCode, ...] = ("en", "it", "pt", "de", "bn")
+SUPPORTED_LANGUAGE_CODES: tuple[LanguageCode, ...] = ("en", "it", "es", "de", "fr", "pt", "bn")
 LANGUAGE_NAMES: dict[LanguageCode, str] = {
     "en": "English",
     "it": "Italian",
+    "es": "Spanish",
+    "fr": "French",
     "pt": "Portuguese",
     "de": "German",
     "bn": "Bangla",
@@ -55,6 +57,44 @@ _FALLBACK_COPY: dict[LanguageCode, dict[str, str]] = {
         "verified_filters": "CityBuddy ha usato filtri verificati per questi suggerimenti.",
         "live_tool_unavailable": "Non sono riuscito a verificare in questo momento le informazioni aggiornate richieste.",
         "transit_disclaimer": "Apri Google Maps per indicazioni aggiornate con i mezzi pubblici. Percorsi, orari di partenza, interruzioni e disponibilità possono cambiare; verifica le informazioni più recenti prima di partire.",
+    },
+    "es": {
+        "category": "Categoría",
+        "verified_place": "Este es un lugar revisado por CityBuddy que cumple los filtros validados.",
+        "one_place": "Aquí tienes un lugar que podría encajar bien.",
+        "many_places": "Aquí tienes {count} lugares que podrían encajar bien.",
+        "no_places": "No he encontrado un lugar adecuado para esa solicitud.",
+        "intent_recovered": "El modelo de respuesta recuperó la solicitud tras un fallo del modelo de intención.",
+        "intent_retry": "La intención se extrajo correctamente tras un nuevo intento del modelo.",
+        "model_unavailable": "El modelo local no estaba disponible; CityBuddy usó filtros verificados.",
+        "unsupported_city": "Por ahora CityBuddy solo cubre Torino.",
+        "location_required": "Comparte tu ubicación para buscar lugares cercanos.",
+        "semantic_unavailable": "La búsqueda semántica no estaba disponible; se usaron datos verificados de los lugares.",
+        "opening_unavailable": "CityBuddy no puede comprobar si un lugar está abierto ahora; consulta la información actual antes de ir.",
+        "rating_unavailable": "CityBuddy no puede verificar la valoración o el premio externo solicitado.",
+        "context_unverified": "No he podido verificar una preferencia entre esos lugares.",
+        "verified_filters": "CityBuddy usó filtros verificados para estas sugerencias.",
+        "live_tool_unavailable": "Ahora mismo no he podido verificar la información en tiempo real solicitada.",
+        "transit_disclaimer": "Abre Google Maps para ver las indicaciones actuales de transporte público. Las rutas, los horarios de salida, las interrupciones y la disponibilidad pueden cambiar; comprueba la información más reciente antes de viajar.",
+    },
+    "fr": {
+        "category": "Catégorie",
+        "verified_place": "Ce lieu vérifié par CityBuddy correspond aux filtres validés.",
+        "one_place": "Voici un lieu qui pourrait vous convenir.",
+        "many_places": "Voici {count} lieux qui pourraient vous convenir.",
+        "no_places": "Je n'ai pas trouvé de lieu adapté à cette demande.",
+        "intent_recovered": "Le modèle de réponse a récupéré la demande après une erreur du modèle d'intention.",
+        "intent_retry": "L'intention a été extraite après une nouvelle tentative du modèle.",
+        "model_unavailable": "Le modèle local n'était pas disponible ; CityBuddy a utilisé des filtres vérifiés.",
+        "unsupported_city": "CityBuddy ne couvre actuellement que Torino.",
+        "location_required": "Partagez votre position pour chercher des lieux à proximité.",
+        "semantic_unavailable": "La recherche sémantique n'était pas disponible ; des données vérifiées ont été utilisées.",
+        "opening_unavailable": "CityBuddy ne peut pas vérifier si un lieu est ouvert en ce moment ; consultez les informations à jour avant votre visite.",
+        "rating_unavailable": "CityBuddy ne peut pas vérifier la note ou la distinction externe demandée.",
+        "context_unverified": "Je n'ai pas pu vérifier une préférence entre ces lieux.",
+        "verified_filters": "CityBuddy a utilisé des filtres vérifiés pour ces suggestions.",
+        "live_tool_unavailable": "Je n'ai pas pu vérifier pour le moment les informations en direct demandées.",
+        "transit_disclaimer": "Ouvrez Google Maps pour les itinéraires actuels en transports en commun. Les trajets, les horaires de départ, les perturbations et la disponibilité peuvent changer ; vérifiez les dernières informations avant de partir.",
     },
     "pt": {
         "category": "Categoria",

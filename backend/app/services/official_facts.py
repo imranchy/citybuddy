@@ -9,6 +9,7 @@ from sqlalchemy import delete, select
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
 
+from app.core.cities import search_names
 from app.llm.base import StructuredLLMProvider
 from app.llm.ingestion_schemas import OfficialFactExtractionOutput
 from app.models.evidence import PlaceEvidence
@@ -188,7 +189,7 @@ def collect_official_fact_candidates(
         select(PlaceEvidence, Place)
         .join(Place, Place.id == PlaceEvidence.place_id)
         .where(
-            Place.city.ilike(city),
+            func.lower(Place.city).in_(search_names(city)),
             PlaceEvidence.source_type == "official_site",
             PlaceEvidence.content_type.in_(tuple(FACT_TYPES_BY_CONTENT)),
         )
