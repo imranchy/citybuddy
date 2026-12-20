@@ -3,7 +3,7 @@ import "./globals.css";
 import "leaflet/dist/leaflet.css";
 
 export const metadata: Metadata = {
-  title: "CityBuddy | Grounded city discovery",
+  title: "TorinoBuddy | Grounded city discovery",
   description:
     "Discover reviewed places in Turin with a grounded local city assistant.",
 };

@@ -1,5 +1,4 @@
 import type { Language } from "@/types/language";
-
 export const PAGE_COPY: Record<Language, {
   city: string;
   eyebrow: string;
@@ -8,134 +7,68 @@ export const PAGE_COPY: Record<Language, {
   description: string;
   language: string;
   footer: string;
-  suggestions: Array<{ label: string; query: string }>;
-  features: Array<{ icon: string; title: string; description: string }>;
 }> = {
   en: {
-    city: "Turin", eyebrow: "Your local discovery assistant", titleA: "What would you like", titleB: "to discover today?",
-    description: "Discover food, culture, nature, nightlife, markets, community spaces, places of worship and more around your city.",
-    language: "Language", footer: "CityBuddy Turin · Local discovery",
-    suggestions: [
-      { label: "Near me", query: "Interesting places near me" },
-      { label: "Food & drink", query: "Good local food and drink" },
-      { label: "Culture", query: "Museums, monuments and cultural attractions" },
-      { label: "Outdoors", query: "Parks, gardens and viewpoints" },
-      { label: "Places of worship", query: "Churches, mosques, temples and other places of worship" },
-    ],
-    features: [
-      { icon: "⌖", title: "Location aware", description: "Find places based on your current location, neighbourhood or preferred search radius." },
-      { icon: "✦", title: "Personalised search", description: "Search naturally using your interests, location, budget, accessibility needs and preferred atmosphere." },
-      { icon: "✓", title: "Clear recommendations", description: "Get concise suggestions with useful reasons that match what you asked for." },
-    ],
+    city: "Turin", eyebrow: "Your Turin Discovery assistant", titleA: "What would you like", titleB: "to discover today?",
+    description: "Discover food, culture, nature, nightlife, markets, community spaces and more in Turin.",
+    language: "Language", footer: "TorinoBuddy Turin - Your Tour Assistant",
   },
   it: {
-    city: "Torino", eyebrow: "Il tuo assistente locale", titleA: "Cosa vorresti", titleB: "scoprire oggi?",
-    description: "Scopri cibo, cultura, natura, vita notturna, mercati, spazi di comunità, luoghi di culto e molto altro in città.",
-    language: "Lingua", footer: "CityBuddy Torino · Scoperta locale",
-    suggestions: [
-      { label: "Vicino a me", query: "Luoghi interessanti vicino a me" },
-      { label: "Cibo e bevande", query: "Buon cibo e bevande locali" },
-      { label: "Cultura", query: "Musei, monumenti e attrazioni culturali" },
-      { label: "All'aperto", query: "Parchi, giardini e punti panoramici" },
-      { label: "Luoghi di culto", query: "Chiese, moschee, templi e altri luoghi di culto" },
-    ],
-    features: [
-      { icon: "⌖", title: "Attento alla posizione", description: "Trova luoghi in base alla tua posizione, al quartiere o al raggio di ricerca." },
-      { icon: "✦", title: "Ricerca personalizzata", description: "Cerca in modo naturale usando interessi, budget, accessibilità e atmosfera preferita." },
-      { icon: "✓", title: "Consigli chiari", description: "Ricevi suggerimenti concisi con motivazioni utili e pertinenti." },
-    ],
+    city: "Torino", eyebrow: "Il tuo assistente per scoprire Torino", titleA: "Cosa vorresti", titleB: "scoprire oggi?",
+    description: "Scopri cibo, cultura, natura, vita notturna, mercati, spazi di comunità e molto altro a Torino.",
+    language: "Lingua", footer: "TorinoBuddy Torino - Il tuo assistente di viaggio",
   },
-  pt: {
-    city: "Turim", eyebrow: "O seu assistente local", titleA: "O que gostaria", titleB: "de descobrir hoje?",
-    description: "Descubra comida, cultura, natureza, vida noturna, mercados, espaços comunitários, locais de culto e muito mais pela cidade.",
-    language: "Idioma", footer: "CityBuddy Turim · Descoberta local",
-    suggestions: [
-      { label: "Perto de mim", query: "Lugares interessantes perto de mim" },
-      { label: "Comida e bebida", query: "Boa comida e bebida local" },
-      { label: "Cultura", query: "Museus, monumentos e atrações culturais" },
-      { label: "Ao ar livre", query: "Parques, jardins e miradouros" },
-      { label: "Locais de culto", query: "Igrejas, mesquitas, templos e outros locais de culto" },
-    ],
-    features: [
-      { icon: "⌖", title: "Sensível à localização", description: "Encontre lugares com base na sua localização, bairro ou raio de pesquisa." },
-      { icon: "✦", title: "Pesquisa personalizada", description: "Pesquise naturalmente por interesses, orçamento, acessibilidade e ambiente preferido." },
-      { icon: "✓", title: "Recomendações claras", description: "Receba sugestões concisas com razões úteis que correspondem ao pedido." },
-    ],
+  fr: {
+    city: "Turin", eyebrow: "Votre assistant pour découvrir Turin", titleA: "Que souhaitez-vous", titleB: "découvrir aujourd'hui ?",
+    description: "Découvrez la gastronomie, la culture, la nature, la vie nocturne, les marchés, les espaces communautaires et bien plus à Turin.",
+    language: "Langue", footer: "TorinoBuddy Turin - Votre assistant de visite",
+  },
+  es: {
+    city: "Turín", eyebrow: "Tu asistente para descubrir Turín", titleA: "¿Qué te gustaría", titleB: "descubrir hoy?",
+    description: "Descubre gastronomía, cultura, naturaleza, vida nocturna, mercados, espacios comunitarios y mucho más en Turín.",
+    language: "Idioma", footer: "TorinoBuddy Turín - Tu asistente turístico",
   },
   de: {
-    city: "Turin", eyebrow: "Dein lokaler Entdeckungsassistent", titleA: "Was möchtest du", titleB: "heute entdecken?",
-    description: "Entdecke Essen, Kultur, Natur, Nachtleben, Märkte, Gemeinschaftsorte, Gotteshäuser und mehr in deiner Stadt.",
-    language: "Sprache", footer: "CityBuddy Turin · Lokale Entdeckungen",
-    suggestions: [
-      { label: "In meiner Nähe", query: "Interessante Orte in meiner Nähe" },
-      { label: "Essen & Trinken", query: "Gutes lokales Essen und Trinken" },
-      { label: "Kultur", query: "Museen, Denkmäler und kulturelle Sehenswürdigkeiten" },
-      { label: "Draußen", query: "Parks, Gärten und Aussichtspunkte" },
-      { label: "Gotteshäuser", query: "Kirchen, Moscheen, Tempel und andere Gotteshäuser" },
-    ],
-    features: [
-      { icon: "⌖", title: "Standortbezogen", description: "Finde Orte anhand deines Standorts, Viertels oder gewünschten Suchradius." },
-      { icon: "✦", title: "Persönliche Suche", description: "Suche natürlich nach Interessen, Budget, Barrierefreiheit und gewünschter Atmosphäre." },
-      { icon: "✓", title: "Klare Empfehlungen", description: "Erhalte kurze Vorschläge mit hilfreichen, passenden Begründungen." },
-    ],
-  },
-  bn: {
-    city: "তুরিন", eyebrow: "আপনার স্থানীয় ভ্রমণ সহকারী", titleA: "আজ আপনি কী", titleB: "আবিষ্কার করতে চান?",
-    description: "আপনার শহরে খাবার, সংস্কৃতি, প্রকৃতি, নাইটলাইফ, বাজার, কমিউনিটি স্পেস, উপাসনালয় এবং আরও অনেক কিছু খুঁজুন।",
-    language: "ভাষা", footer: "CityBuddy তুরিন · স্থানীয় আবিষ্কার",
-    suggestions: [
-      { label: "আমার কাছে", query: "আমার কাছাকাছি আকর্ষণীয় জায়গা" },
-      { label: "খাবার ও পানীয়", query: "ভালো স্থানীয় খাবার ও পানীয়" },
-      { label: "সংস্কৃতি", query: "জাদুঘর, স্মৃতিস্তম্ভ ও সাংস্কৃতিক আকর্ষণ" },
-      { label: "খোলা জায়গা", query: "পার্ক, বাগান ও সুন্দর দৃশ্যের জায়গা" },
-      { label: "উপাসনালয়", query: "গির্জা, মসজিদ, মন্দির এবং অন্যান্য উপাসনালয়" },
-    ],
-    features: [
-      { icon: "⌖", title: "অবস্থানভিত্তিক", description: "আপনার বর্তমান অবস্থান, এলাকা বা পছন্দের দূরত্ব অনুযায়ী জায়গা খুঁজুন।" },
-      { icon: "✦", title: "ব্যক্তিগত অনুসন্ধান", description: "আগ্রহ, বাজেট, প্রবেশযোগ্যতা ও পছন্দের পরিবেশ অনুযায়ী স্বাভাবিক ভাষায় খুঁজুন।" },
-      { icon: "✓", title: "স্পষ্ট পরামর্শ", description: "আপনার অনুরোধের সঙ্গে মানানসই সংক্ষিপ্ত ও উপযোগী পরামর্শ পান।" },
-    ],
+    city: "Turin", eyebrow: "Dein Assistent, um Turin zu entdecken", titleA: "Was möchtest du", titleB: "heute entdecken?",
+    description: "Entdecke Essen, Kultur, Natur, Nachtleben, Märkte, Gemeinschaftsorte und mehr in Turin.",
+    language: "Sprache", footer: "TorinoBuddy Turin - Dein Reiseassistent",
   },
 };
-
 export const CHAT_COPY: Record<Language, {
-  input: string; send: string; thinking: string; you: string; locate: string; locating: string;
-  ready: string; remove: string; reset: string; empty: string; offline: string; failure: string;
-  locationUsed: string; locationFailed: string;
+  input: string; send: string; thinking: string; you: string; 
+  reset: string; empty: string; offline: string; failure: string;
+  speakerOn: string; speakerOff: string; listen: string; stop: string; noSpeech: string; speakerReady: string;
+  micOn: string; micOff: string; listening: string; noVoiceInput: string; microphoneDenied: string; voiceFailed: string;
 }> = {
-  en: { input: "Ask about museums, parks, food, nightlife or places nearby…", send: "Send", thinking: "Thinking…", you: "You", locate: "Use my location", locating: "Locating…", ready: "Location ready", remove: "Remove location", reset: "New conversation", empty: "Tell CityBuddy what you would like to discover.", offline: "CityBuddy is offline. Start the backend and try again.", failure: "I could not complete that request. Please try again.", locationUsed: "Location is ready for nearby searches.", locationFailed: "Location permission was unavailable." },
-  it: { input: "Chiedi di musei, parchi, ristoranti, vita notturna o luoghi vicini…", send: "Invia", thinking: "Sto pensando…", you: "Tu", locate: "Usa la mia posizione", locating: "Localizzazione…", ready: "Posizione pronta", remove: "Rimuovi posizione", reset: "Nuova conversazione", empty: "Racconta a CityBuddy cosa vorresti scoprire.", offline: "CityBuddy non è disponibile. Avvia il backend e riprova.", failure: "Non sono riuscito a completare la richiesta. Riprova.", locationUsed: "La posizione è pronta per le ricerche nelle vicinanze.", locationFailed: "Non è stato possibile accedere alla posizione." },
-  pt: { input: "Pergunte sobre museus, parques, comida, vida noturna ou lugares próximos…", send: "Enviar", thinking: "A pensar…", you: "Você", locate: "Usar a minha localização", locating: "A localizar…", ready: "Localização pronta", remove: "Remover localização", reset: "Nova conversa", empty: "Diga ao CityBuddy o que gostaria de descobrir.", offline: "O CityBuddy está offline. Inicie o backend e tente novamente.", failure: "Não consegui concluir o pedido. Tente novamente.", locationUsed: "A localização está pronta para pesquisas próximas.", locationFailed: "Não foi possível obter permissão de localização." },
-  de: { input: "Frage nach Museen, Parks, Essen, Nachtleben oder Orten in der Nähe…", send: "Senden", thinking: "Ich denke nach…", you: "Du", locate: "Meinen Standort verwenden", locating: "Standort wird ermittelt…", ready: "Standort bereit", remove: "Standort entfernen", reset: "Neue Unterhaltung", empty: "Sag CityBuddy, was du entdecken möchtest.", offline: "CityBuddy ist offline. Starte das Backend und versuche es erneut.", failure: "Die Anfrage konnte nicht abgeschlossen werden. Bitte versuche es erneut.", locationUsed: "Der Standort ist für Suchen in der Nähe bereit.", locationFailed: "Standortfreigabe war nicht verfügbar." },
-  bn: { input: "জাদুঘর, পার্ক, খাবার, নাইটলাইফ বা কাছাকাছি জায়গা সম্পর্কে জিজ্ঞাসা করুন…", send: "পাঠান", thinking: "ভাবছি…", you: "আপনি", locate: "আমার অবস্থান ব্যবহার করুন", locating: "অবস্থান খোঁজা হচ্ছে…", ready: "অবস্থান প্রস্তুত", remove: "অবস্থান সরান", reset: "নতুন কথোপকথন", empty: "CityBuddy-কে বলুন আপনি কী আবিষ্কার করতে চান।", offline: "CityBuddy অফলাইন। ব্যাকএন্ড চালু করে আবার চেষ্টা করুন।", failure: "অনুরোধটি সম্পন্ন করা যায়নি। আবার চেষ্টা করুন।", locationUsed: "কাছাকাছি অনুসন্ধানের জন্য অবস্থান প্রস্তুত।", locationFailed: "অবস্থান ব্যবহারের অনুমতি পাওয়া যায়নি।" },
+  en: { input: "Ask about museums, parks, food or nightlife…", send: "Ask", thinking: "Thinking…", you: "You", reset: "New conversation", empty: "Tell TorinoBuddy what you would like to discover.", offline: "TorinoBuddy is offline. Start the backend and try again.", failure: "I could not complete that request. Please try again.", speakerOn: "Read answers aloud", speakerOff: "Stop reading aloud", listen: "Listen", stop: "Stop", noSpeech: "This browser cannot read text aloud.", speakerReady: "Answers will be read aloud.", micOn: "Speak your question", micOff: "Stop listening", listening: "Listening…", noVoiceInput: "This browser does not support voice input. Try Chrome or Edge.", microphoneDenied: "Microphone access was not allowed. Check the browser permission.", voiceFailed: "Voice input did not work. Please try again or type your question." },
+  it: { input: "Chiedi di musei, parchi, ristoranti o vita notturna…", send: "Chiedi", thinking: "Sto pensando…", you: "Tu", reset: "Nuova conversazione", empty: "Racconta a TorinoBuddy cosa vorresti scoprire.", offline: "TorinoBuddy non è disponibile. Avvia il backend e riprova.", failure: "Non sono riuscito a completare la richiesta. Riprova.", speakerOn: "Leggi le risposte ad alta voce", speakerOff: "Non leggere ad alta voce", listen: "Ascolta", stop: "Ferma", noSpeech: "Questo browser non può leggere il testo ad alta voce.", speakerReady: "Le risposte verranno lette ad alta voce.", micOn: "Fai la domanda a voce", micOff: "Smetti di ascoltare", listening: "Ti ascolto…", noVoiceInput: "Questo browser non supporta l'input vocale. Prova Chrome o Edge.", microphoneDenied: "L'accesso al microfono non è consentito. Controlla i permessi del browser.", voiceFailed: "L'input vocale non ha funzionato. Riprova o scrivi la domanda." },
+  fr: { input: "Musées, parcs, restaurants ou vie nocturne…", send: "Demander", thinking: "Réflexion…", you: "Vous", reset: "Nouvelle conversation", empty: "Dites à TorinoBuddy ce que vous aimeriez découvrir.", offline: "TorinoBuddy est hors ligne. Démarrez le backend et réessayez.", failure: "Je n'ai pas pu traiter cette demande. Veuillez réessayer.", speakerOn: "Lire les réponses à voix haute", speakerOff: "Arrêter la lecture à voix haute", listen: "Écouter", stop: "Arrêter", noSpeech: "Ce navigateur ne peut pas lire le texte à voix haute.", speakerReady: "Les réponses seront lues à voix haute.", micOn: "Poser la question à voix haute", micOff: "Arrêter l'écoute", listening: "Je vous écoute…", noVoiceInput: "Ce navigateur ne prend pas en charge la saisie vocale. Essayez Chrome ou Edge.", microphoneDenied: "L'accès au microphone n'est pas autorisé. Vérifiez les autorisations du navigateur.", voiceFailed: "La saisie vocale n'a pas fonctionné. Réessayez ou écrivez votre question." },
+  es: { input: "Pregunta por museos, parques, comida o vida nocturna…", send: "Preguntar", thinking: "Pensando…", you: "Tú", reset: "Nueva conversación", empty: "Dile a TorinoBuddy qué te gustaría descubrir.", offline: "TorinoBuddy está sin conexión. Inicia el backend e inténtalo de nuevo.", failure: "No he podido completar la solicitud. Inténtalo de nuevo.", speakerOn: "Leer las respuestas en voz alta", speakerOff: "Dejar de leer en voz alta", listen: "Escuchar", stop: "Detener", noSpeech: "Este navegador no puede leer texto en voz alta.", speakerReady: "Las respuestas se leerán en voz alta.", micOn: "Haz tu pregunta con la voz", micOff: "Dejar de escuchar", listening: "Te escucho…", noVoiceInput: "Este navegador no admite la entrada de voz. Prueba con Chrome o Edge.", microphoneDenied: "No se permitió el acceso al micrófono. Comprueba los permisos del navegador.", voiceFailed: "La entrada de voz no ha funcionado. Inténtalo de nuevo o escribe la pregunta." },
+  de: { input: "Frage nach Museen, Parks, Essen oder Nachtleben…", send: "Fragen", thinking: "Ich denke nach…", you: "Du", reset: "Neue Unterhaltung", empty: "Sag TorinoBuddy, was du entdecken möchtest.", offline: "TorinoBuddy ist offline. Starte das Backend und versuche es erneut.", failure: "Die Anfrage konnte nicht abgeschlossen werden. Bitte versuche es erneut.", speakerOn: "Antworten vorlesen", speakerOff: "Nicht mehr vorlesen", listen: "Anhören", stop: "Stopp", noSpeech: "Dieser Browser kann keinen Text vorlesen.", speakerReady: "Antworten werden vorgelesen.", micOn: "Frage einsprechen", micOff: "Nicht mehr zuhören", listening: "Ich höre zu…", noVoiceInput: "Dieser Browser unterstützt keine Spracheingabe. Versuche es mit Chrome oder Edge.", microphoneDenied: "Der Zugriff auf das Mikrofon ist nicht erlaubt. Prüfe die Browserberechtigung.", voiceFailed: "Die Spracheingabe hat nicht funktioniert. Versuche es erneut oder schreibe deine Frage." },
 };
-
 export const PLACES_COPY: Record<Language, { eyebrow: string; heading: string; loading: string; previous: string; next: string; page: string }> = {
-  en: { eyebrow: "Explore places", heading: "Places in", loading: "Loading places…", previous: "Previous", next: "Next", page: "Page" },
-  it: { eyebrow: "Esplora i luoghi", heading: "Luoghi a", loading: "Caricamento luoghi…", previous: "Precedente", next: "Successivo", page: "Pagina" },
-  pt: { eyebrow: "Explorar lugares", heading: "Lugares em", loading: "A carregar lugares…", previous: "Anterior", next: "Seguinte", page: "Página" },
-  de: { eyebrow: "Orte entdecken", heading: "Orte in", loading: "Orte werden geladen…", previous: "Zurück", next: "Weiter", page: "Seite" },
-  bn: { eyebrow: "জায়গা ঘুরে দেখুন", heading: "যেসব জায়গা", loading: "জায়গা লোড হচ্ছে…", previous: "আগের", next: "পরের", page: "পৃষ্ঠা" },
+  en: { eyebrow: "Explore places", heading: "Places in Turin", loading: "Loading places…", previous: "Previous", next: "Next", page: "Page" },
+  it: { eyebrow: "Esplora i luoghi", heading: "Luoghi a Torino", loading: "Caricamento luoghi…", previous: "Precedente", next: "Successivo", page: "Pagina" },
+  fr: { eyebrow: "Explorer les lieux", heading: "Lieux à Turin", loading: "Chargement des lieux…", previous: "Précédent", next: "Suivant", page: "Page" },
+  es: { eyebrow: "Explorar lugares", heading: "Lugares en Turín", loading: "Cargando lugares…", previous: "Anterior", next: "Siguiente", page: "Página" },
+  de: { eyebrow: "Orte entdecken", heading: "Orte in Turin", loading: "Orte werden geladen…", previous: "Zurück", next: "Weiter", page: "Seite" },
 };
-
 export const FILTER_COPY: Record<Language, {
-  category: string; allCategories: string; city: string; enterCity: string; results: string;
-  apply: string; clear: string; radius: string; finding: string; useLocation: string; showAll: string;
+  category: string; allCategories: string; results: string;
+  apply: string; clear: string; 
 }> = {
-  en: { category: "Category", allCategories: "All categories", city: "City", enterCity: "Enter a city", results: "Results per page", apply: "Apply", clear: "Clear", radius: "Search radius", finding: "Finding location…", useLocation: "Use my location", showAll: "Show all places" },
-  it: { category: "Categoria", allCategories: "Tutte le categorie", city: "Città", enterCity: "Inserisci una città", results: "Risultati per pagina", apply: "Applica", clear: "Cancella", radius: "Raggio di ricerca", finding: "Localizzazione…", useLocation: "Usa la mia posizione", showAll: "Mostra tutti i luoghi" },
-  pt: { category: "Categoria", allCategories: "Todas as categorias", city: "Cidade", enterCity: "Introduza uma cidade", results: "Resultados por página", apply: "Aplicar", clear: "Limpar", radius: "Raio de pesquisa", finding: "A localizar…", useLocation: "Usar a minha localização", showAll: "Mostrar todos os lugares" },
-  de: { category: "Kategorie", allCategories: "Alle Kategorien", city: "Stadt", enterCity: "Stadt eingeben", results: "Ergebnisse pro Seite", apply: "Anwenden", clear: "Zurücksetzen", radius: "Suchradius", finding: "Standort wird ermittelt…", useLocation: "Meinen Standort verwenden", showAll: "Alle Orte anzeigen" },
-  bn: { category: "বিভাগ", allCategories: "সব বিভাগ", city: "শহর", enterCity: "শহরের নাম লিখুন", results: "প্রতি পাতায় ফলাফল", apply: "প্রয়োগ করুন", clear: "মুছুন", radius: "অনুসন্ধানের দূরত্ব", finding: "অবস্থান খোঁজা হচ্ছে…", useLocation: "আমার অবস্থান ব্যবহার করুন", showAll: "সব জায়গা দেখান" },
+  en: { category: "Category", allCategories: "All categories", results: "Results per page", apply: "Apply", clear: "Clear" },
+  it: { category: "Categoria", allCategories: "Tutte le categorie", results: "Risultati per pagina", apply: "Applica", clear: "Cancella" },
+  fr: { category: "Catégorie", allCategories: "Toutes les catégories", results: "Résultats par page", apply: "Appliquer", clear: "Effacer" },
+  es: { category: "Categoría", allCategories: "Todas las categorías", results: "Resultados por página", apply: "Aplicar", clear: "Borrar" },
+  de: { category: "Kategorie", allCategories: "Alle Kategorien", results: "Ergebnisse pro Seite", apply: "Anwenden", clear: "Zurücksetzen" },
 };
-
 export const DISCOVERY_STATUS_COPY: Record<Language, {
   loading: string; one: string; many: (count: number) => string; unavailable: string;
-  unsupportedLocation: string; requestingLocation: string; within: (radius: number) => string; locationDenied: string;
 }> = {
-  en: { loading: "Loading places…", one: "1 place loaded", many: (count) => `${count} places loaded`, unavailable: "Places are temporarily unavailable", unsupportedLocation: "Location services are not supported by this browser.", requestingLocation: "Requesting your location…", within: (radius) => `Showing places within ${radius} km of you.`, locationDenied: "Unable to access your location. Check browser permission." },
-  it: { loading: "Caricamento luoghi…", one: "1 luogo caricato", many: (count) => `${count} luoghi caricati`, unavailable: "I luoghi non sono temporaneamente disponibili", unsupportedLocation: "I servizi di localizzazione non sono supportati da questo browser.", requestingLocation: "Richiesta della posizione…", within: (radius) => `Luoghi entro ${radius} km dalla tua posizione.`, locationDenied: "Impossibile accedere alla posizione. Controlla i permessi del browser." },
-  pt: { loading: "A carregar lugares…", one: "1 lugar carregado", many: (count) => `${count} lugares carregados`, unavailable: "Os lugares estão temporariamente indisponíveis", unsupportedLocation: "Os serviços de localização não são suportados por este navegador.", requestingLocation: "A solicitar a sua localização…", within: (radius) => `A mostrar lugares num raio de ${radius} km.`, locationDenied: "Não foi possível aceder à localização. Verifique as permissões do navegador." },
-  de: { loading: "Orte werden geladen…", one: "1 Ort geladen", many: (count) => `${count} Orte geladen`, unavailable: "Orte sind vorübergehend nicht verfügbar", unsupportedLocation: "Standortdienste werden von diesem Browser nicht unterstützt.", requestingLocation: "Standort wird angefordert…", within: (radius) => `Orte im Umkreis von ${radius} km.`, locationDenied: "Auf den Standort konnte nicht zugegriffen werden. Prüfe die Browserberechtigung." },
-  bn: { loading: "জায়গা লোড হচ্ছে…", one: "১টি জায়গা লোড হয়েছে", many: (count) => `${count}টি জায়গা লোড হয়েছে`, unavailable: "জায়গাগুলো সাময়িকভাবে পাওয়া যাচ্ছে না", unsupportedLocation: "এই ব্রাউজার অবস্থান সেবা সমর্থন করে না।", requestingLocation: "আপনার অবস্থান চাওয়া হচ্ছে…", within: (radius) => `আপনার ${radius} কিমি এলাকার জায়গা দেখানো হচ্ছে।`, locationDenied: "আপনার অবস্থান পাওয়া যায়নি। ব্রাউজারের অনুমতি পরীক্ষা করুন।" },
+  en: { loading: "Loading places…", one: "1 place loaded", many: (count) => `${count} places loaded`, unavailable: "Places are temporarily unavailable" },
+  it: { loading: "Caricamento luoghi…", one: "1 luogo caricato", many: (count) => `${count} luoghi caricati`, unavailable: "I luoghi non sono temporaneamente disponibili" },
+  fr: { loading: "Chargement des lieux…", one: "1 lieu chargé", many: (count) => `${count} lieux chargés`, unavailable: "Les lieux sont temporairement indisponibles" },
+  es: { loading: "Cargando lugares…", one: "1 lugar cargado", many: (count) => `${count} lugares cargados`, unavailable: "Los lugares no están disponibles temporalmente" },
+  de: { loading: "Orte werden geladen…", one: "1 Ort geladen", many: (count) => `${count} Orte geladen`, unavailable: "Orte sind vorübergehend nicht verfügbar" },
 };

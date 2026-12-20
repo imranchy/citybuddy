@@ -4,13 +4,14 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 import { getHealth } from "@/lib/api";
 import AssistantChat from "@/components/AssistantChat";
+import LanguageMenu from "@/components/LanguageMenu";
 import PlacesSection from "@/components/PlacesSection";
+import useLanguage from "@/hooks/useLanguage";
 import { PAGE_COPY } from "@/lib/i18n";
-import { LANGUAGE_OPTIONS, type Language } from "@/types/language";
 
 export default function Home() {
   const [isApiConnected, setIsApiConnected] = useState(false);
-  const [language, setLanguage] = useState<Language>("en");
+  const [language, setLanguage] = useLanguage();
   const t = PAGE_COPY[language];
 
   useEffect(() => {
@@ -34,18 +35,6 @@ export default function Home() {
     return () => controller.abort();
   }, []);
 
-  useEffect(() => {
-    const saved = window.localStorage.getItem("citybuddy-language") as Language | null;
-    if (saved && LANGUAGE_OPTIONS.some((option) => option.value === saved)) {
-      setLanguage(saved);
-    }
-  }, []);
-
-  useEffect(() => {
-    window.localStorage.setItem("citybuddy-language", language);
-    document.documentElement.lang = language;
-  }, [language]);
-
   return (
     <main className="min-h-screen bg-[#070B24] text-[#FFF8E7]">
       <nav className="border-b border-white/10">
@@ -53,7 +42,7 @@ export default function Home() {
           <div className="flex min-w-0 items-center gap-2 sm:gap-3">
             <Image
               src="/citybuddy-city-badge-logo.png"
-              alt="CityBuddy city guide"
+              alt="TorinoBuddy city guide"
               width={96}
               height={64}
               preload
@@ -62,7 +51,7 @@ export default function Home() {
 
             <div>
               <p className="text-lg font-bold tracking-tight text-[#FFF8E7] sm:text-xl">
-                CityBuddy
+                TorinoBuddy
               </p>
 
               <p className="text-xs font-medium text-[#FF6846]">
@@ -71,22 +60,7 @@ export default function Home() {
             </div>
           </div>
 
-          <label className="flex items-center gap-2 rounded-full border border-white/10 bg-[#0B112B] px-3 py-2 text-sm text-[#FFF8E7]">
-            <span aria-hidden="true" className="text-base">🌐</span>
-            <span className="hidden text-xs font-semibold uppercase tracking-wider text-[#A9B1D6] sm:inline">{t.language}</span>
-            <select
-              aria-label={t.language}
-              value={language}
-              onChange={(event) => setLanguage(event.target.value as Language)}
-              className="bg-transparent text-sm font-medium outline-none"
-            >
-              {LANGUAGE_OPTIONS.map((option) => (
-                <option key={option.value} value={option.value} className="bg-[#0B112B]">
-                  {option.flag} {option.label}
-                </option>
-              ))}
-            </select>
-          </label>
+          <LanguageMenu label={t.language} language={language} onChange={setLanguage} />
         </div>
       </nav>
 
@@ -119,7 +93,6 @@ export default function Home() {
           </p>
 
           <AssistantChat
-            suggestions={t.suggestions}
             isApiConnected={isApiConnected}
             language={language}
           />
@@ -127,41 +100,6 @@ export default function Home() {
       </section>
 
       <PlacesSection language={language} />
-
-      <section
-        aria-labelledby="features-heading"
-        className="border-t border-white/10 bg-[#070B24] px-4 py-14 sm:px-6 sm:py-16"
-      >
-        <div className="mx-auto max-w-6xl">
-          <h2 id="features-heading" className="sr-only">
-            CityBuddy features
-          </h2>
-
-          <div className="grid gap-5 md:grid-cols-3">
-            {t.features.map((feature) => (
-              <article
-                key={feature.title}
-                className="rounded-3xl border border-white/10 bg-[#121936] p-6 transition duration-200 hover:-translate-y-1 hover:border-[#FF6846]/40 sm:p-7"
-              >
-                <div
-                  aria-hidden="true"
-                  className="mb-5 flex h-11 w-11 items-center justify-center rounded-2xl bg-[#FF6846]/15 text-xl font-bold text-[#FF6846]"
-                >
-                  {feature.icon}
-                </div>
-
-                <h3 className="text-xl font-semibold text-[#FFF8E7]">
-                  {feature.title}
-                </h3>
-
-                <p className="mt-3 leading-7 text-[#A9B1D6]">
-                  {feature.description}
-                </p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
 
       <footer className="border-t border-white/10 px-4 py-8 text-center text-sm text-[#A9B1D6] sm:px-6">
         {t.footer}

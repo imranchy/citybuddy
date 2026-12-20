@@ -11,6 +11,16 @@ const nextConfig: NextConfig = {
         hostname: "upload.wikimedia.org",
         pathname: "/**",
       },
+      {
+        protocol: "https",
+        hostname: "thumb.wikimedia.org",
+        pathname: "/**",
+      },
+      {
+        protocol: "https",
+        hostname: "panoramax.mapcomplete.org",
+        pathname: "/**",
+      },
     ],
   },
 };

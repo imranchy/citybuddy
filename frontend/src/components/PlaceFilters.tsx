@@ -3,15 +3,14 @@
 import type { CategoryGroup } from "@/types/place";
 import type { Language } from "@/types/language";
 import { FILTER_COPY } from "@/lib/i18n";
+import { categoryLabel, groupLabel } from "@/lib/placeText";
 
 type PlaceFiltersProps = {
   language: Language;
   categories: CategoryGroup[];
   category: string;
-  cityInput: string;
   limit: number;
   onCategoryChange: (category: string) => void;
-  onCityInputChange: (city: string) => void;
   onLimitChange: (limit: number) => void;
   onApply: () => void;
   onClear: () => void;
@@ -21,10 +20,8 @@ export default function PlaceFilters({
   language,
   categories,
   category,
-  cityInput,
   limit,
   onCategoryChange,
-  onCityInputChange,
   onLimitChange,
   onApply,
   onClear,
@@ -36,7 +33,7 @@ export default function PlaceFilters({
         event.preventDefault();
         onApply();
       }}
-      className="mt-8 grid gap-4 rounded-3xl border border-white/10 bg-[#121936] p-5 sm:grid-cols-2 lg:grid-cols-4"
+      className="mt-8 grid gap-4 rounded-3xl border border-white/10 bg-[#121936] p-5 sm:grid-cols-2 lg:grid-cols-3"
     >
       <div>
         <label
@@ -57,38 +54,18 @@ export default function PlaceFilters({
           <option value="">{t.allCategories}</option>
 
           {categories.map((group) => (
-            <optgroup key={group.key} label={group.label}>
+            <optgroup key={group.key} label={groupLabel(group.key, group.label, language)}>
               {group.categories.map((availableCategory) => (
                 <option
                   key={availableCategory.key}
                   value={availableCategory.key}
                 >
-                  {availableCategory.label}
+                  {categoryLabel(availableCategory.key, language)}
                 </option>
               ))}
             </optgroup>
           ))}
         </select>
-      </div>
-
-      <div>
-        <label
-          htmlFor="city-filter"
-          className="mb-2 block text-xs font-semibold uppercase tracking-[0.15em] text-[#A9B1D6]"
-        >
-          {t.city}
-        </label>
-
-        <input
-          id="city-filter"
-          type="text"
-          value={cityInput}
-          onChange={(event) =>
-            onCityInputChange(event.target.value)
-          }
-          className="min-h-12 w-full rounded-xl border border-white/10 bg-[#0B112B] px-4 text-[#FFF8E7] outline-none placeholder:text-[#A9B1D6]/60 focus:border-[#FF6846]"
-          placeholder={t.enterCity}
-        />
       </div>
 
       <div>

@@ -3,13 +3,16 @@
 import { useEffect, useState } from "react";
 
 import {
-  getNearbyPlaces,
   getPlaceCategories,
   getPlaces,
 } from "@/lib/api";
 import type { CategoryGroup, Place } from "@/types/place";
 import type { Language } from "@/types/language";
 import { DISCOVERY_STATUS_COPY } from "@/lib/i18n";
+
+// TorinoBuddy covers Turin only. The API includes the neighbouring municipalities.
+const CITY = "Torino";
+const MAP_PAGE = 200;
 
 export default function usePlacesDiscovery(language: Language) {
   const t = DISCOVERY_STATUS_COPY[language];
@@ -18,18 +21,30 @@ export default function usePlacesDiscovery(language: Language) {
     useState(DISCOVERY_STATUS_COPY.en.loading);
   const [category, setCategory] = useState("");
   const [categories, setCategories] = useState<CategoryGroup[]>([]);
-  const [cityInput, setCityInput] = useState("Torino");
-  const [city, setCity] = useState("Torino");
   const [limit, setLimit] = useState(5);
   const [offset, setOffset] = useState(0);
   const [isLoadingPlaces, setIsLoadingPlaces] = useState(true);
-  const [userLocation, setUserLocation] = useState<{
-    latitude: number;
-    longitude: number;
-  } | null>(null);
-  const [radiusKm, setRadiusKm] = useState(2);
-  const [isLocating, setIsLocating] = useState(false);
-  const [locationStatus, setLocationStatus] = useState("");
+  const [mapPlaces, setMapPlaces] = useState<Place[]>([]);
+
+  // The map shows every place of the chosen category, not only the current page.
+  useEffect(() => {
+    const controller = new AbortController();
+
+    async function loadMap() {
+      const found: Place[] = [];
+      for (let start = 0; ; start += MAP_PAGE) {
+        const page = await getPlaces({ category, city: CITY, limit: MAP_PAGE, offset: start }, controller.signal);
+        found.push(...page);
+        if (page.length < MAP_PAGE) break;
+      }
+      setMapPlaces(found);
+    }
+
+    loadMap().catch(() => {
+      if (!controller.signal.aborted) setMapPlaces([]);
+    });
+    return () => controller.abort();
+  }, [category]);
 
   useEffect(() => {
     const controller = new AbortController();
@@ -63,26 +78,7 @@ export default function usePlacesDiscovery(language: Language) {
       setPlacesStatus(t.loading);
 
       try {
-        const data = userLocation
-          ? await getNearbyPlaces(
-              {
-                latitude: userLocation.latitude,
-                longitude: userLocation.longitude,
-                radiusKm,
-                category,
-                limit,
-              },
-              controller.signal,
-            )
-          : await getPlaces(
-              {
-                category,
-                city,
-                limit,
-                offset,
-              },
-              controller.signal,
-            );
+        const data = await getPlaces({ category, city: CITY, limit, offset }, controller.signal);
 
         setPlaces(data);
         setPlacesStatus(
@@ -110,68 +106,23 @@ export default function usePlacesDiscovery(language: Language) {
     return () => controller.abort();
   }, [
     category,
-    city,
     limit,
     offset,
-    radiusKm,
-    userLocation,
     language,
     t,
   ]);
 
-  function handleUseLocation() {
-    if (!navigator.geolocation) {
-      setLocationStatus(t.unsupportedLocation);
-      return;
-    }
-
-    setIsLocating(true);
-    setLocationStatus(t.requestingLocation);
-
-    navigator.geolocation.getCurrentPosition(
-      (position) => {
-        setUserLocation({
-          latitude: position.coords.latitude,
-          longitude: position.coords.longitude,
-        });
-        setOffset(0);
-        setIsLocating(false);
-        setLocationStatus(t.within(radiusKm));
-      },
-      () => {
-        setIsLocating(false);
-        setLocationStatus(t.locationDenied);
-      },
-      {
-        enableHighAccuracy: true,
-        timeout: 10000,
-        maximumAge: 300000,
-      },
-    );
-  }
-
   return {
     places,
+    mapPlaces,
     placesStatus,
     category,
     categories,
-    cityInput,
-    city,
     limit,
     offset,
     isLoadingPlaces,
-    userLocation,
-    radiusKm,
-    isLocating,
-    locationStatus,
     setCategory,
-    setCityInput,
-    setCity,
     setLimit,
     setOffset,
-    setUserLocation,
-    setRadiusKm,
-    setLocationStatus,
-    handleUseLocation,
   };
 }

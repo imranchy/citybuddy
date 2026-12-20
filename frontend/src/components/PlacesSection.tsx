@@ -1,11 +1,10 @@
 "use client";
 
-import LocationControls from "@/components/LocationControls";
 import PlaceCard from "@/components/PlaceCard";
 import PlaceFilters from "@/components/PlaceFilters";
 import usePlacesDiscovery from "@/hooks/usePlacesDiscovery";
 import dynamic from "next/dynamic";
-import { DISCOVERY_STATUS_COPY, PLACES_COPY } from "@/lib/i18n";
+import { PLACES_COPY } from "@/lib/i18n";
 import type { Language } from "@/types/language";
 
 const PlaceMap = dynamic(
@@ -13,9 +12,7 @@ const PlaceMap = dynamic(
   {
     ssr: false,
     loading: () => (
-      <div className="mt-8 flex h-[28rem] items-center justify-center rounded-3xl border border-white/10 bg-[#121936] text-[#A9B1D6]">
-        Loading map...
-      </div>
+      <div className="mt-8 h-[28rem] animate-pulse rounded-3xl border border-white/10 bg-[#121936]" />
     ),
   },
 );
@@ -24,27 +21,16 @@ export default function PlacesSection({ language }: { language: Language }) {
   const t = PLACES_COPY[language];
   const {
     places,
+    mapPlaces,
     placesStatus,
     category,
     categories,
-    cityInput,
-    city,
     limit,
     offset,
     isLoadingPlaces,
-    userLocation,
-    radiusKm,
-    isLocating,
-    locationStatus,
     setCategory,
-    setCityInput,
-    setCity,
     setLimit,
     setOffset,
-    setUserLocation,
-    setRadiusKm,
-    setLocationStatus,
-    handleUseLocation,
   } = usePlacesDiscovery(language);
 
   return (
@@ -63,7 +49,7 @@ export default function PlacesSection({ language }: { language: Language }) {
               id="places-heading"
               className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl"
             >
-              {t.heading} {city || "your city"}
+              {t.heading}
             </h2>
           </div>
 
@@ -80,57 +66,29 @@ export default function PlacesSection({ language }: { language: Language }) {
           language={language}
           categories={categories}
           category={category}
-          cityInput={cityInput}
           limit={limit}
           onCategoryChange={(newCategory) => {
             setCategory(newCategory);
             setOffset(0);
           }}
-          onCityInputChange={setCityInput}
           onLimitChange={(newLimit) => {
             setLimit(newLimit);
             setOffset(0);
           }}
           onApply={() => {
-            setCity(cityInput.trim());
             setOffset(0);
           }}
           onClear={() => {
             setCategory("");
-            setCityInput("Torino");
-            setCity("Torino");
             setLimit(5);
             setOffset(0);
           }}
         />
 
-        <LocationControls
-          language={language}
-          radiusKm={radiusKm}
-          isLocating={isLocating}
-          locationStatus={locationStatus}
-          isNearbyMode={userLocation !== null}
-          onRadiusChange={(newRadius) => {
-            setRadiusKm(newRadius);
-
-            if (userLocation) {
-              setLocationStatus(
-                DISCOVERY_STATUS_COPY[language].within(newRadius),
-              );
-            }
-          }}
-          onUseLocation={handleUseLocation}
-          onExitNearbyMode={() => {
-            setUserLocation(null);
-            setLocationStatus("");
-            setOffset(0);
-          }}
-        />
-
-        {places.length > 0 && (
+        {mapPlaces.length > 0 && (
           <PlaceMap
-            places={places}
-            userLocation={userLocation}
+            places={mapPlaces}
+            language={language}
           />
         )}
 
@@ -141,7 +99,7 @@ export default function PlacesSection({ language }: { language: Language }) {
         ) : places.length > 0 ? (
           <div className="mt-8 grid gap-5 md:grid-cols-2">
             {places.map((place) => (
-              <PlaceCard key={place.id} place={place} />
+              <PlaceCard key={place.id} place={place} language={language} />
             ))}
           </div>
         ) : (
@@ -151,8 +109,7 @@ export default function PlacesSection({ language }: { language: Language }) {
         )}
 
         {!isLoadingPlaces &&
-          places.length > 0 &&
-          !userLocation && (
+          places.length > 0 && (
             <div className="mt-8 flex items-center justify-between gap-4">
               <button
                 type="button"
