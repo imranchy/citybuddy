@@ -18,7 +18,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:3000",
-        "https://jolly-ocean-08e208710.7.azurestaticapps.net",
+        "https://torinobuddy.onrender.com",
     ],
     allow_credentials=True,
     allow_methods=["*"],
