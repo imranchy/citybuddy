@@ -1,0 +1,36 @@
+{
+ "version": "2026.12.2",
+ "based_on": "2026.12.1",
+ "approved_by": "Project owner, through the authority given in the task brief",
+ "approved_at": "2026-12-19T22:58:13+00:00",
+ "test_only": false,
+ "files": {
+  "places.jsonl": "b051e7dc89b28aeafcdf898215cac517906a1056a7364f7bad89f8c76299676b",
+  "visitor_information.jsonl": "a2ef0991b015904a1c71ad07c1661e736f0eedb0e39e99d0c66502fbbfdbc88e",
+  "rejected.jsonl": "a8ed54a238e46be7674a9b28f9a09748f2e150d44fdf273988851165c5b3077f",
+  "categories.jsonl": "db8f952194031cc171b07ee111ee22e6db9893ca7051466394724f762eb6288e"
+ },
+ "counts": {
+  "places": 6243,
+  "rejected": 43,
+  "merged_away": 268,
+  "images": 109,
+  "claims": 3696,
+  "visitor_information": 37
+ },
+ "quality_checks": {
+  "passed": 47,
+  "failed_non_blocking": [
+   "places.opening_hours_valid (column_values_to_be_in_set)",
+   "places.address (column_values_to_not_be_null)",
+   "places.address (column_values_to_not_be_null) for is_food",
+   "places.address (column_values_to_not_be_null) for is_service",
+   "places.opening_hours (column_values_to_not_be_null) for is_food",
+   "places.opening_hours (column_values_to_not_be_null) for is_culture",
+   "places.website (column_values_to_not_be_null) for is_culture",
+   "places.wheelchair (column_values_to_not_be_null)",
+   "places.description (column_values_to_not_be_null)",
+   "places.source_age_days (column_values_to_be_between)"
+  ]
+ }
+}

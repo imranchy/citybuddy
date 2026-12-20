@@ -1,0 +1,11 @@
+﻿source,address,licence_or_terms,used_in_app,in_public_export,note
+OpenStreetMap through Overpass,https://www.openstreetmap.org/copyright,ODbL 1.0,yes,yes,Credit OpenStreetMap contributors. A public dataset made from it must also use ODbL.
+Wikimedia Commons images,https://commons.wikimedia.org/,"Per image: CC BY, CC BY-SA, CC0 or public domain",yes,links only,Author and licence are stored for each image.
+Official websites of places,see websites_and_sources_consulted.csv,Facts only; no page text is republished,yes,facts without quotations,Short evidence quotations stay in the internal files.
+Turismo Torino e Provincia,https://turismotorino.org/,No open licence found,facts with credit,no,Ask for permission before republishing.
+Comunità Ebraica di Torino,https://torinoebraica.it/,No open licence found,facts with credit,no,Source of the kosher supervision statements.
+2night,https://2night.it/,No open licence found,one fact with credit,no,Third-party article about Da Demir.
+GTT timetable file (GTFS),https://www.gtt.to.it/,Non-commercial conditions,no,no,Downloaded for a private cross-check only. Nothing was imported.
+Wikidata,https://www.wikidata.org/,CC0,no,no,The interface refused automated requests without contact details. Not bypassed.
+City of Turin open data,https://aperto.comune.torino.it/,Per dataset,no,no,Not reachable for automated reading during this task.
+First two sample places,scripts/seed_places.py,Project's own,yes,no,Merged into the matching records with their original values.

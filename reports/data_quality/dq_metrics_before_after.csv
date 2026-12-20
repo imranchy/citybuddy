@@ -1,0 +1,44 @@
+﻿metric,2026.12.1,2026.12.2,change
+places,4727,6243,1516
+categories in use,29,50,21
+"address filled, %",41.0,40.7,-0.3
+"description filled, %",30.8,25.0,-5.8
+"opening_hours filled, %",25.1,24.5,-0.6
+"website filled, %",19.0,18.1,-0.9
+"operator filled, %",5.3,11.5,6.2
+"food places: address filled, %",49.0,48.5,-0.5
+"food places: opening_hours filled, %",28.7,29.4,0.7
+"food places: website filled, %",16.8,16.8,0.0
+"culture places: address filled, %",63.2,59.4,-3.8
+"culture places: opening_hours filled, %",52.8,46.5,-6.3
+"culture places: website filled, %",62.5,59.4,-3.1
+"worship places: address filled, %",19.9,19.9,0.0
+"worship places: opening_hours filled, %",0.8,1.1,0.3
+"worship places: website filled, %",8.6,9.4,0.8
+"service places: address filled, %",0.0,70.5,70.5
+"service places: opening_hours filled, %",0.0,24.4,24.4
+"service places: website filled, %",0.0,11.2,11.2
+"wheelchair information, places",128,976,848
+"worship places with a stated religion, %",20.3,99.6,79.3
+"places with the true municipality, not Torino",0,658,658
+"places with a source date, %",18.2,99.4,81.2
+"median age of the source record, days",157.0,623.0,466.0
+claims,431,3696,3265
+claims: certified,0,6,6
+claims: business_confirmed,0,173,173
+claims: third_party_reported,401,3087,2686
+claims: partial,0,3,3
+claims: conflicting,0,0,0
+claims: explicitly_negative,27,424,397
+claims: unverified,3,3,0
+places offering halal,3,6,3
+places offering kosher,0,5,5
+places offering vegetarian,103,159,56
+places offering vegan,47,92,45
+places offering gluten_free,14,54,40
+places in more than one category,22,1178,1156
+placeholder values,0,0,0
+malformed opening hours,5,2,-3
+duplicate keys,0,0,0
+images,109,109,0
+dated visitor information,0,37,37

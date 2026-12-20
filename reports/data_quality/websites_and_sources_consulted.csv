@@ -1,0 +1,919 @@
+﻿url,host,researched_for,place_key,outcome,reason,pages_read,facts_found,checked_at,batch
+https://www.guangmingsitorino.org/,www.guangmingsitorino.org,Guangmingsi,m:guangming,read,,1,0,2026-12-19T22:32:47+00:00,manual
+https://www.centromilarepa.net/chi-siamo.html,www.centromilarepa.net,Centro Milarepa,m:milarepa,read,,3,0,2026-12-19T22:32:47+00:00,manual
+https://www.kiplingrestaurant.com/,www.kiplingrestaurant.com,Kipling,m:kipling,read,,4,19,2026-12-19T22:32:47+00:00,manual
+https://bismillahristorante.it/,bismillahristorante.it,Bismillah Bangla,m:bismillah,read,,4,8,2026-12-19T22:32:47+00:00,manual
+https://www.centro-peirone.it/moschee-nel-territorio-della-diocesi-di-torino/,www.centro-peirone.it,Moschee,m:peirone,read,,4,0,2026-12-19T22:32:48+00:00,manual
+https://eatyala.com/,eatyala.com,Yala,m:yala,read,,4,14,2026-12-19T22:32:47+00:00,manual
+https://www.turismotorino.org/en/your-trip/getting-around-town/luggage-storage/deposito-kipoint-torino-porta-nuova,www.turismotorino.org,Deposito Kipoint,m:kipoint,read,,4,1,2026-12-19T22:32:47+00:00,manual
+https://www.gtt.to.it/cms/en/in-evidenza,www.gtt.to.it,GTT,m:gtt,read,,3,4,2026-12-19T22:32:47+00:00,manual
+https://mtm.torino.it/it/tariffe/biglietti-e-abbonamenti-per-i-servizi-extraurbani-ferroviari-e-navigazione-dal-1-luglio-2026/,mtm.torino.it,MTM tariffe,m:mtm,read,,1,0,2026-12-19T22:32:49+00:00,manual
+https://www.enoristorante.it/ristorante-kosher/,www.enoristorante.it,Eno,m:eno,read,,4,8,2026-12-19T22:32:47+00:00,manual
+https://torinoebraica.it/en/jewish-life/,torinoebraica.it,Comunita ebraica,m:torinoebraica,read,,3,5,2026-12-19T22:32:48+00:00,manual
+https://www.moscheaomar.it/,www.moscheaomar.it,Moschea Omar,m:moscheaomar,read,,4,0,2026-12-19T22:32:49+00:00,manual
+http://www.pizzeriamammamiatorino.it/,www.pizzeriamammamiatorino.it,Mamma mia,osm:node/295340132,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:17+00:00,osm_sites
+http://www.ducacentodue.net/,www.ducacentodue.net,Duca Centodue,osm:node/1303944103,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:17+00:00,osm_sites
+https://www.alvearebarcitta.it/,www.alvearebarcitta.it,l'alveare bar città,osm:node/1489981315,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:17+00:00,osm_sites
+http://www.ristorantetassobarbasso.com,www.ristorantetassobarbasso.com,Tassobarbasso,osm:node/1244289259,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:17+00:00,osm_sites
+http://www.ristorantesakura.net/,www.ristorantesakura.net,Sakura,osm:node/1467593800,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:17+00:00,osm_sites
+https://www.lagaiascienza.com/,www.lagaiascienza.com,La Gaia Scienza,osm:node/308206060,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:35:17+00:00,osm_sites
+https://www.eataly.net/it_it/negozi/torino-lagrange/,www.eataly.net,Eataly Lagrange,osm:node/1478015126,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:35:17+00:00,osm_sites
+https://www.labadessa.net/,www.labadessa.net,La Badessa,osm:node/1599587669,read,,4,1,2026-12-19T22:35:17+00:00,osm_sites
+https://scugnizzotorino.it/,scugnizzotorino.it,Lo scugnizzo,osm:node/295340065,read,,1,3,2026-12-19T22:35:17+00:00,osm_sites
+https://www.barattiemilano.it/caffe-baratti,www.barattiemilano.it,Caffè Baratti e Milano,osm:node/1487933346,read,,2,0,2026-12-19T22:35:17+00:00,osm_sites
+https://www.alberonipizzeria.it/,www.alberonipizzeria.it,Ristorante Pizzeria Alberoni,osm:node/1429131696,read,,4,1,2026-12-19T22:35:17+00:00,osm_sites
+https://www.cascinaduc.it/,www.cascinaduc.it,Cascina Duc,osm:node/1374573569,read,,2,0,2026-12-19T22:35:17+00:00,osm_sites
+https://trattoria-ala.it/,trattoria-ala.it,Trattoria Toscana Ala,osm:node/308766570,read,,4,0,2026-12-19T22:35:17+00:00,osm_sites
+https://www.le-rondini.net/,www.le-rondini.net,Le Rondini,osm:node/295388324,read,,1,0,2026-12-19T22:35:17+00:00,osm_sites
+https://www.pulledfactory.it,www.pulledfactory.it,Pulled Factory,osm:node/1334596052,read,,1,7,2026-12-19T22:35:17+00:00,osm_sites
+https://www.stratta1836.it/,www.stratta1836.it,Strattà,osm:node/1599012282,read,,2,0,2026-12-19T22:35:17+00:00,osm_sites
+http://www.lafermata.eu,www.lafermata.eu,La Fermata,osm:node/2020657787,failed,Official website returned HTTP 500.,0,0,2026-12-19T22:35:18+00:00,osm_sites
+https://www.pizzeriatorino.it/,www.pizzeriatorino.it,La Caravella,osm:node/2018087960,read,,1,5,2026-12-19T22:35:18+00:00,osm_sites
+https://www.layogurteria.it/it/galleria/torino.html,www.layogurteria.it,La yogurteria,osm:node/1845247883,disallowed_by_robots,,0,0,2026-12-19T22:35:19+00:00,osm_sites
+https://www.marrossotorino.com/,www.marrossotorino.com,Mar Rosso,osm:node/1244536732,read,,4,0,2026-12-19T22:35:17+00:00,osm_sites
+http://allaletteratorino.it/,allaletteratorino.it,Alla lettera,osm:node/310197333,read,,3,0,2026-12-19T22:35:17+00:00,osm_sites
+https://www.grom.it/,www.grom.it,Grom,osm:node/2066108516,failed,Official website request failed.,0,0,2026-12-19T22:35:19+00:00,osm_sites
+https://www.grom.it/,www.grom.it,Grom,osm:node/2066108535,failed,Official website request failed.,0,0,2026-12-19T22:35:19+00:00,osm_sites
+https://www.ch4sportingclub.it/,www.ch4sportingclub.it,CH4 Sporting Club,osm:node/2024758702,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:35:19+00:00,osm_sites
+https://magnopizzagourmet.it/,magnopizzagourmet.it,Magno,osm:node/2066108521,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:35:19+00:00,osm_sites
+https://www.mcdonalds.it/ristorante/piemonte/torino/torino-castello,www.mcdonalds.it,McDonald's,osm:node/1370040608,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:35:17+00:00,osm_sites
+https://www.mcdonalds.it/ristorante/piemonte/torino/torino-santottavio,www.mcdonalds.it,McDonald's,osm:node/6779352685,read,,4,0,2026-12-19T22:35:17+00:00,osm_sites
+https://www.mcdonalds.it/,www.mcdonalds.it,McDonald's,osm:node/7043444061,read,,4,0,2026-12-19T22:35:18+00:00,osm_sites
+https://www.mcdonalds.it/ristorante/piemonte/torino/torino-santa-rita,www.mcdonalds.it,McDonald's,osm:node/8569228291,read,,4,0,2026-12-19T22:35:19+00:00,osm_sites
+https://www.pizzeriacammafa.it/,www.pizzeriacammafa.it,Cammafà,osm:node/2024758692,disallowed_by_robots,,0,0,2026-12-19T22:35:19+00:00,osm_sites
+http://www.ristorantedelcambio.it,www.ristorantedelcambio.it,Ristorante del Cambio,osm:node/2026209250,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:35:19+00:00,osm_sites
+https://soupandgo.eu/,soupandgo.eu,Soup & Go,osm:node/2125299286,disallowed_by_robots,,0,0,2026-12-19T22:35:20+00:00,osm_sites
+https://www.romagiatalmone.it/,www.romagiatalmone.it,Roma già Talmone,osm:node/2125308772,read,,1,0,2026-12-19T22:35:20+00:00,osm_sites
+https://cantinebarbaroux.it/,cantinebarbaroux.it,Cantine Barbaroux,osm:node/2068273482,failed,Official website request failed.,0,0,2026-12-19T22:35:20+00:00,osm_sites
+https://www.pizzeecozze.it,www.pizzeecozze.it,Pizze & Cozze,osm:node/2041740039,read,,1,0,2026-12-19T22:35:20+00:00,osm_sites
+https://kaisentorino.com,kaisentorino.com,Kaisen,osm:node/1967134652,read,,2,1,2026-12-19T22:35:19+00:00,osm_sites
+http://pautasso.marachellagruppo.it,pautasso.marachellagruppo.it,Antica bruschetteria Pautasso,osm:node/2346973872,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:20+00:00,osm_sites
+https://www.ristoranteratatui.com/,www.ristoranteratatui.com,Ristorante Ratatui,osm:node/2021471194,read,,4,1,2026-12-19T22:35:19+00:00,osm_sites
+https://www.lapaella.it/,www.lapaella.it,La Paella,osm:node/2265912536,disallowed_by_robots,,0,0,2026-12-19T22:35:20+00:00,osm_sites
+https://loragiusta-moncalieri.eatbu.com/,loragiusta-moncalieri.eatbu.com,L'Oragiusta,osm:node/2134812997,read,,1,1,2026-12-19T22:35:20+00:00,osm_sites
+https://www.giordanocioccolato.it/,www.giordanocioccolato.it,Cioccolato artigianale A. Giordano,osm:node/1599586369,read,,2,0,2026-12-19T22:35:21+00:00,osm_sites
+http://www.trattoriaspiritosanto.com,www.trattoriaspiritosanto.com,Trattoria Spirito Santo,osm:node/2359482484,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:21+00:00,osm_sites
+https://www.burgerking.it/ristoranti/piemonte/torino/burger-king-torino/,www.burgerking.it,Burger King,osm:node/1648547064,read,,4,0,2026-12-19T22:35:17+00:00,osm_sites
+https://www.burgerking.it/ristoranti/piemonte/torino/burger-king-torino-universita/,www.burgerking.it,Burger King,osm:node/6779528391,read,,4,0,2026-12-19T22:35:18+00:00,osm_sites
+https://www.burgerking.it/ristoranti/piemonte/torino/burger-king-area-servizio-san-rocco-1/,www.burgerking.it,Burger King,osm:node/9289780254,read,,4,0,2026-12-19T22:35:19+00:00,osm_sites
+https://www.burgerking.it/trova-un-ristorante?storeId=31621,www.burgerking.it,Burger King,osm:node/11511807801,read,,4,0,2026-12-19T22:35:20+00:00,osm_sites
+https://www.ducesari.com/,www.ducesari.com,Dù Cesari,osm:node/2419221627,read,,1,0,2026-12-19T22:35:21+00:00,osm_sites
+https://www.circololettori.it/ristorante/,www.circololettori.it,Il Circolo dei Lettori,osm:node/2356962973,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:35:21+00:00,osm_sites
+https://www.calavera.it/,www.calavera.it,CALAVERA,osm:node/2688303778,failed,Official website request failed.,0,0,2026-12-19T22:35:22+00:00,osm_sites
+https://cornercateringtorino.com,cornercateringtorino.com,Corner Caffè,osm:node/2933492218,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:22+00:00,osm_sites
+https://www.mezzalunabio.it,www.mezzalunabio.it,Mezzaluna,osm:node/2591451411,read,,1,6,2026-12-19T22:35:21+00:00,osm_sites
+https://www.trattoriaallelavagne.it/,www.trattoriaallelavagne.it,Alle Lavagne,osm:node/2404125167,read,,4,1,2026-12-19T22:35:23+00:00,osm_sites
+https://www.pastificiodefilippis.it,www.pastificiodefilippis.it,Pastificio Defilippis,osm:node/2066108530,read,,1,0,2026-12-19T22:35:19+00:00,osm_sites
+https://www.gelateriaromana.com/,www.gelateriaromana.com,Gelateria La Romana,osm:node/2705302481,read,,2,0,2026-12-19T22:35:22+00:00,osm_sites
+https://www.gelateriaromana.com/,www.gelateriaromana.com,La Romana,osm:node/3755989101,read,,2,0,2026-12-19T22:35:22+00:00,osm_sites
+https://www.gelateriaromana.com/,www.gelateriaromana.com,Gelateria La Romana,osm:node/5772959295,read,,2,0,2026-12-19T22:35:23+00:00,osm_sites
+https://vibestorino.com/,vibestorino.com,Vibes,osm:node/3051585934,read,,4,4,2026-12-19T22:35:22+00:00,osm_sites
+https://www.la-caveja.it/,www.la-caveja.it,La Caveja,osm:node/2893344704,read,,2,1,2026-12-19T22:35:23+00:00,osm_sites
+https://www.casanelparco.it/,www.casanelparco.it,La Locanda nel Parco,osm:node/3059456321,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:35:24+00:00,osm_sites
+https://www.jazzclub.torino.it/,www.jazzclub.torino.it,Jazz Club,osm:node/3242421263,read,,2,0,2026-12-19T22:35:24+00:00,osm_sites
+https://www.ocafola.it/,www.ocafola.it,Trattoria L'Oca Fola,osm:node/2700452166,read,,4,2,2026-12-19T22:35:22+00:00,osm_sites
+https://bicerin.it/,bicerin.it,Caffè Al Bicerin,osm:node/2700446956,failed,Official website request failed.,0,0,2026-12-19T22:35:24+00:00,osm_sites
+https://bicerin.it/,bicerin.it,Al Bicerin,osm:node/10896540920,failed,Official website request failed.,0,0,2026-12-19T22:35:24+00:00,osm_sites
+https://tradizionececchi.it/pizzeria-cecchi/,tradizionececchi.it,Pizzeria Cecchi,osm:node/3218899676,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:35:24+00:00,osm_sites
+https://tradizionececchi.it/gelateria/,tradizionececchi.it,Cecchi,osm:node/11959049853,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:35:24+00:00,osm_sites
+http://www.amsterdamchips.com,www.amsterdamchips.com,Amsterdam Chips,osm:node/3279922620,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:35:24+00:00,osm_sites
+http://www.amsterdamchips.com/,www.amsterdamchips.com,Amsterdam Chips,osm:node/4735870059,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:35:24+00:00,osm_sites
+https://www.ilpantagruele.it/,www.ilpantagruele.it,Pantagruele,osm:node/3294254286,read,,1,1,2026-12-19T22:35:24+00:00,osm_sites
+https://www.ristorantecatullo.com/,www.ristorantecatullo.com,Catullo - Ristorante Pizzeria,osm:node/1357177044,read,,4,1,2026-12-19T22:35:17+00:00,osm_sites
+https://vicolivesuviani.it/,vicolivesuviani.it,Pizzeria Vicoli Vesuviani,osm:node/2134972789,read,,4,0,2026-12-19T22:35:22+00:00,osm_sites
+http://www.orientaldaily.it/,www.orientaldaily.it,Oriental Daily,osm:node/3348661118,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:35:26+00:00,osm_sites
+https://www.pizzeriafratelliroselli.it/,www.pizzeriafratelliroselli.it,Pizzeria Fratelli Roselli,osm:node/1783770826,read,,4,0,2026-12-19T22:35:18+00:00,osm_sites
+https://www.maidireno.it,www.maidireno.it,Mai dire no,osm:node/3051585933,read,,1,1,2026-12-19T22:35:24+00:00,osm_sites
+https://www.rossopomodoro.it/ristoranti/TORINO/torino-parco-dora,www.rossopomodoro.it,Rossopomodoro,osm:node/3164228957,read,,4,1,2026-12-19T22:35:23+00:00,osm_sites
+https://www.rossopomodoro.it/ristoranti/Torino-Lingotto,www.rossopomodoro.it,Rossopomodoro,osm:node/13431374960,read,,4,1,2026-12-19T22:35:24+00:00,osm_sites
+https://www.rossopomodoro.it/ristoranti/Torino-Lingotto,www.rossopomodoro.it,Rossopomodoro,osm:node/13431415610,read,,4,1,2026-12-19T22:35:25+00:00,osm_sites
+https://daiichi.it/,daiichi.it,Daiichi,osm:node/3347791193,read,,4,2,2026-12-19T22:35:25+00:00,osm_sites
+http://www.polpetterianorma.com/,www.polpetterianorma.com,Polpetteria Norma,osm:node/3348743077,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:26+00:00,osm_sites
+https://www.gelateriapopolare.com/,www.gelateriapopolare.com,Gelateria Popolare,osm:node/3346688944,read,,3,0,2026-12-19T22:35:26+00:00,osm_sites
+http://www.ristorantepizzeriailproverbio.it/,www.ristorantepizzeriailproverbio.it,Il Proverbio,osm:node/3352474828,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:26+00:00,osm_sites
+https://pastistorino.com/,pastistorino.com,Pastis,osm:node/3346639214,read,,4,2,2026-12-19T22:35:25+00:00,osm_sites
+https://www.foodandcompany.com/ristorante-portodisavona/,www.foodandcompany.com,Antico Ristorante Porto di Savona,osm:node/2985948925,read,,1,0,2026-12-19T22:35:23+00:00,osm_sites
+https://www.foodandcompany.com/,www.foodandcompany.com,Sfashion Cafè,osm:node/4341936593,read,,1,0,2026-12-19T22:35:24+00:00,osm_sites
+https://www.foodandcompany.com/,www.foodandcompany.com,Fratelli La Cozza,osm:node/4519446189,read,,1,0,2026-12-19T22:35:26+00:00,osm_sites
+https://www.casale93.it/,www.casale93.it,Casale 93,osm:node/2584796553,read,,4,1,2026-12-19T22:35:21+00:00,osm_sites
+https://www.soragina.it/,www.soragina.it,Sora Gina,osm:node/3419836093,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:27+00:00,osm_sites
+https://www.acasaponte.it/,www.acasaponte.it,A Casa Ponte,osm:node/3348719151,read,,4,2,2026-12-19T22:35:26+00:00,osm_sites
+https://www.ristorantefrasi.it/,www.ristorantefrasi.it,Da Frasi,osm:node/3370158201,failed,Official website request failed.,0,0,2026-12-19T22:35:27+00:00,osm_sites
+https://wienerhaus.it/,wienerhaus.it,Wiener Haus,osm:node/2893344705,read,,4,0,2026-12-19T22:35:23+00:00,osm_sites
+http://www.rossopiccanteincucina.it/,www.rossopiccanteincucina.it,Rosso Piccante in cucina,osm:node/3357494847,read,,3,0,2026-12-19T22:35:27+00:00,osm_sites
+http://queendici.com/,queendici.com,Il Convivio del Queendici,osm:node/3416683555,read,,1,0,2026-12-19T22:35:27+00:00,osm_sites
+https://www.contestoalimentare.it/,www.contestoalimentare.it,Contesto Alimentare,osm:node/3423281058,read,,1,0,2026-12-19T22:35:27+00:00,osm_sites
+https://www.oldwildwest.it/,www.oldwildwest.it,Old Wild West,osm:node/1968908965,read,,4,11,2026-12-19T22:35:21+00:00,osm_sites
+https://www.oldwildwest.it/ristoranti/old-wild-west-torino-parco-dora,www.oldwildwest.it,Old Wild West,osm:node/2688303788,read,,4,7,2026-12-19T22:35:23+00:00,osm_sites
+https://www.oldwildwest.it/it/ristoranti/beinasco-strada-torino,www.oldwildwest.it,Old Wild West,osm:node/9355352543,read,,4,6,2026-12-19T22:35:24+00:00,osm_sites
+https://www.oldwildwest.it/it/ristoranti/torino-stazione-porta-nuova,www.oldwildwest.it,Old Wild West,osm:node/11820115875,read,,4,6,2026-12-19T22:35:26+00:00,osm_sites
+https://circletorino.it/,circletorino.it,Circle,osm:node/3051585633,read,,3,0,2026-12-19T22:35:25+00:00,osm_sites
+https://www.ristotavernagreca.it/,www.ristotavernagreca.it,Taverna Greca,osm:node/3348709374,read,,4,0,2026-12-19T22:35:26+00:00,osm_sites
+http://www.ristorantegiapponesemeishi.it/,www.ristorantegiapponesemeishi.it,Mei Shi,osm:node/3484017201,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:28+00:00,osm_sites
+http://www.conogelato.com/,www.conogelato.com,Conogelato,osm:node/3451906133,read,,1,0,2026-12-19T22:35:28+00:00,osm_sites
+https://panificiopapale.it/,panificiopapale.it,Panificio Papale,osm:node/3440590424,read,,1,1,2026-12-19T22:35:28+00:00,osm_sites
+https://www.kirkukkaffe.com/,www.kirkukkaffe.com,Kirkuk Kaffé,osm:node/3451906134,read,,3,1,2026-12-19T22:35:28+00:00,osm_sites
+https://www.augustotorino.com,www.augustotorino.com,Augusto - Ristorante Pizzeria,osm:node/3094021943,read,,4,0,2026-12-19T22:35:23+00:00,osm_sites
+https://www.mbun.it,www.mbun.it,M**Bun,osm:node/3120115352,read,,4,19,2026-12-19T22:35:24+00:00,osm_sites
+https://www.mbun.it/,www.mbun.it,M** Bun,osm:way/589007438,read,,4,19,2026-12-19T22:35:27+00:00,osm_sites
+https://www.osteriarotondadeifacchinetti.it/menu.php#carta,www.osteriarotondadeifacchinetti.it,Osteria Rotonda dei Facchinetti,osm:node/3563091093,read,,4,4,2026-12-19T22:35:28+00:00,osm_sites
+http://www.ilpersonagggio.it,www.ilpersonagggio.it,Pizzeria Personaggio,osm:node/3799075124,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:29+00:00,osm_sites
+https://www.fioriocaffegelateria.com/,www.fioriocaffegelateria.com,Caffè Gelateria Fiorio,osm:node/3363437031,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:35:29+00:00,osm_sites
+https://www.lapiadonza.it/,www.lapiadonza.it,La Piadonza,osm:node/3794278224,read,,2,0,2026-12-19T22:35:29+00:00,osm_sites
+https://www.lapiadonza.it/,www.lapiadonza.it,La Piadineria,osm:node/4734762684,read,,2,0,2026-12-19T22:35:29+00:00,osm_sites
+https://www.parolavini.it/,www.parolavini.it,Enoteca Parola,osm:node/3779415959,read,,2,1,2026-12-19T22:35:29+00:00,osm_sites
+http://www.tredatre.it/,www.tredatre.it,3 da 3,osm:node/3947734866,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:29+00:00,osm_sites
+https://www.senzapretese.org/,www.senzapretese.org,Senza Pretese,osm:node/3757075987,read,,1,1,2026-12-19T22:35:29+00:00,osm_sites
+https://www.locandaleggera.it/,www.locandaleggera.it,Locanda Leggera,osm:node/3354025081,read,,2,1,2026-12-19T22:35:27+00:00,osm_sites
+https://www.sibir.it/,www.sibir.it,Сибирский,osm:node/3405019950,read,,2,0,2026-12-19T22:35:28+00:00,osm_sites
+https://www.ristoranteaulapinagile.com/,www.ristoranteaulapinagile.com,Au Lapin Agile,osm:node/3979595961,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:30+00:00,osm_sites
+https://www.scannabue.it/,www.scannabue.it,Scannabue,osm:node/2585235757,read,,4,0,2026-12-19T22:35:26+00:00,osm_sites
+https://ristorantepizzeriailpicchio.it,ristorantepizzeriailpicchio.it,Il Picchio,osm:node/3799075122,read,,4,0,2026-12-19T22:35:29+00:00,osm_sites
+https://www.ristorantelisoladelpescatore.com/,www.ristorantelisoladelpescatore.com,L'Isola del Pescatore,osm:node/4006459366,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:30+00:00,osm_sites
+https://www.hamburgheriadieataly.it/,www.hamburgheriadieataly.it,L'Hamburgheria di Eataly - Punto Vendita Torino (TO),osm:node/2347014080,read,,4,0,2026-12-19T22:35:22+00:00,osm_sites
+https://www.ristorantequattrosoldi.com/,www.ristorantequattrosoldi.com,Quattro Soldi,osm:node/3808840567,read,,1,0,2026-12-19T22:35:30+00:00,osm_sites
+https://www.americagraffiti.it/,www.americagraffiti.it,America Graffiti,osm:node/3619525785,read,,4,13,2026-12-19T22:35:29+00:00,osm_sites
+https://www.porcalocapizzeria.it/,www.porcalocapizzeria.it,Pizzeria Porcaloca,osm:node/3172237425,read,,4,1,2026-12-19T22:35:24+00:00,osm_sites
+https://www.dagianninolangolodabruzzoatorino.it/,www.dagianninolangolodabruzzoatorino.it,Da Giannino L'Angolo d'Abruzzo,osm:node/4348538017,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:31+00:00,osm_sites
+https://www.ristorantevapensierotorino.com/,www.ristorantevapensierotorino.com,Va Pensiero,osm:node/4348642961,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:31+00:00,osm_sites
+https://www.cioccolatospes.it/,www.cioccolatospes.it,SPES,osm:node/4247101377,read,,1,0,2026-12-19T22:35:31+00:00,osm_sites
+https://www.laperladitorino.it/,www.laperladitorino.it,La perla,osm:node/4083267693,read,,4,10,2026-12-19T22:35:31+00:00,osm_sites
+https://www.berlicabarbis.com/,www.berlicabarbis.com,Torteria Berlicabarbis,osm:node/4083070393,read,,1,0,2026-12-19T22:35:31+00:00,osm_sites
+https://www.berlicabarbis.com/,www.berlicabarbis.com,Cucineria Berlicabarbis,osm:node/5255625930,read,,1,0,2026-12-19T22:35:31+00:00,osm_sites
+https://bifroit.wixsite.com/bifro,bifroit.wixsite.com,BiFrò - La Bistecca Frollata,osm:node/4132295320,read,,1,0,2026-12-19T22:35:31+00:00,osm_sites
+https://bifroit.wixsite.com/bifro,bifroit.wixsite.com,Bifrò,osm:node/4735656844,read,,1,0,2026-12-19T22:35:31+00:00,osm_sites
+https://www.museotorino.it/view/s/8acdee4da69a4114acd98523cc748576,www.museotorino.it,Caffè Elena,osm:node/4021978123,read,,3,0,2026-12-19T22:35:30+00:00,osm_sites
+https://www.museotorino.it/view/s/a176b6774aad4bf9b2c09c6546ce4065,www.museotorino.it,Vincenzo Vela,osm:node/1719215672,read,,3,0,2026-12-19T22:35:31+00:00,osm_sites
+https://www.museotorino.it/view/s/26c77303497643cf9e509d4885d32d15,www.museotorino.it,Cascina Brunero,osm:node/5542956115,read,,3,0,2026-12-19T22:35:31+00:00,osm_sites
+https://www.museotorino.it/view/s/f6a6120ab4744a0c9194b7a87854b67f,www.museotorino.it,Le Antiche Ghiacciaie,osm:node/9037833856,read,,3,0,2026-12-19T22:35:31+00:00,osm_sites
+https://ristorantepizzeriadamichi.it/,ristorantepizzeriadamichi.it,Pizzeria da Michi,osm:node/2568195408,read,,3,9,2026-12-19T22:35:22+00:00,osm_sites
+https://www.pizzikotto.it/it/ristoranti/torino,www.pizzikotto.it,Pizzikotto,osm:node/4284622641,read,,4,0,2026-12-19T22:35:31+00:00,osm_sites
+http://www.ristorodelpriore.com/it/caffetteria/,www.ristorodelpriore.com,Dehors della Caffetteria del RIstoro del Priore,osm:node/4518468975,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:32+00:00,osm_sites
+https://www.vulkania.org/,www.vulkania.org,Pizzeria Vulkania,osm:node/3993347015,read,,3,0,2026-12-19T22:35:30+00:00,osm_sites
+https://www.xocafe.it/,www.xocafe.it,XO Cafe,osm:node/4413691291,read,,1,0,2026-12-19T22:35:32+00:00,osm_sites
+http://www.tartiflabistrot.it/,www.tartiflabistrot.it,Tartifla Bistrot,osm:node/4518486069,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:32+00:00,osm_sites
+https://gufobianco.com/,gufobianco.com,Al gufo bianco,osm:node/3490484542,read,,2,0,2026-12-19T22:35:29+00:00,osm_sites
+http://www.barbagiadiollolai.com/,www.barbagiadiollolai.com,Hostaria Barbagia di Ollolai,osm:node/4523734940,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:32+00:00,osm_sites
+https://www.cantinerisso.com/,www.cantinerisso.com,Cantine Risso,osm:node/3977818494,read,,2,5,2026-12-19T22:35:30+00:00,osm_sites
+https://quadrefood.it/,quadrefood.it,Quadre,osm:node/4543577195,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:33+00:00,osm_sites
+https://www.maisondelceliaco.it/,www.maisondelceliaco.it,Maison del Celiaco,osm:node/4086291646,read,,4,16,2026-12-19T22:35:31+00:00,osm_sites
+https://www.acasadipulcinella.it/,www.acasadipulcinella.it,A Casa di Pulcinella,osm:node/3343923818,read,,4,0,2026-12-19T22:35:26+00:00,osm_sites
+http://www.ristorantemirotorino.com/,www.ristorantemirotorino.com,Ristorante Pizzeria Mirò,osm:node/1242100652,failed,Official website request timed out.,0,0,2026-12-19T22:35:25+00:00,osm_sites
+https://www.pasticciotto.click/,www.pasticciotto.click,Pasticciotto,osm:node/4733621361,failed,Official website request failed.,0,0,2026-12-19T22:35:33+00:00,osm_sites
+http://www.lunastorta.eu/wordpress/,www.lunastorta.eu,Luna'sTorta,osm:node/4341180285,read,,3,3,2026-12-19T22:35:31+00:00,osm_sites
+https://www.ricettedafrica.com/,www.ricettedafrica.com,Circolo Arci Jigeenyi,osm:node/4733619513,failed,Official website request failed.,0,0,2026-12-19T22:35:33+00:00,osm_sites
+https://pizza-phi.it,pizza-phi.it,Pizza Phi,osm:node/4733974235,read,,1,1,2026-12-19T22:35:33+00:00,osm_sites
+https://lanticaricetta.business.site/?utm_source=gmb&utm_medium=referral,lanticaricetta.business.site,L'antica ricetta,osm:node/4733991780,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:35:34+00:00,osm_sites
+https://pizzeedelizie-viapianezza.it/,pizzeedelizie-viapianezza.it,Pizze & Delizie,osm:node/4733867149,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:35:34+00:00,osm_sites
+https://monegato.to/,monegato.to,Monegato,osm:node/3947734867,read,,1,0,2026-12-19T22:35:31+00:00,osm_sites
+https://www.dolcitentazionitorino.it/,www.dolcitentazionitorino.it,Pasticceria Dolci Tentazioni - Madonna di Campagna,osm:node/4733992731,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:35:34+00:00,osm_sites
+https://www.sicilytorino.com/,www.sicilytorino.com,Sicily,osm:node/4734222185,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:34+00:00,osm_sites
+https://www.doppiomalto.com/it/ristoranti/torino/,www.doppiomalto.com,Doppio Malto,osm:node/4733876976,read,,3,1,2026-12-19T22:35:33+00:00,osm_sites
+http://www.yukihanaristorantegiapponese.it/,www.yukihanaristorantegiapponese.it,Yuki Hana,osm:node/4734735809,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:34+00:00,osm_sites
+https://www.shabufusion.it/,www.shabufusion.it,Shabu,osm:node/3767238404,read,,2,0,2026-12-19T22:35:30+00:00,osm_sites
+http://www.panificioavetta.it,www.panificioavetta.it,Panificio Avetta,osm:node/4734222150,read,,3,0,2026-12-19T22:35:34+00:00,osm_sites
+https://paibikery.com,paibikery.com,Pai Bikery,osm:node/4733524426,read,,1,0,2026-12-19T22:35:34+00:00,osm_sites
+https://www.gelaterialatosca.it/,www.gelaterialatosca.it,La Tosca,osm:node/4468898937,read,,2,3,2026-12-19T22:35:34+00:00,osm_sites
+http://www.topit.it/ordini.html,www.topit.it,TopIt,osm:node/4735801149,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:35:36+00:00,osm_sites
+https://salsarossa.it/,salsarossa.it,Salsarossa,osm:node/4735058045,read,,1,0,2026-12-19T22:35:36+00:00,osm_sites
+https://www.ristorantezhengyang.com/,www.ristorantezhengyang.com,Zheng Yang,osm:node/4734763295,read,,1,0,2026-12-19T22:35:35+00:00,osm_sites
+https://www.ostu.it/,www.ostu.it,Ostu,osm:node/4735667361,read,,4,0,2026-12-19T22:35:36+00:00,osm_sites
+https://www.muurgheria.com/,www.muurgheria.com,Muurgheria,osm:node/4735799764,read,,1,1,2026-12-19T22:35:36+00:00,osm_sites
+https://www.albertomarchetti.it/,www.albertomarchetti.it,Alberto Marchetti,osm:node/4734763291,read,,1,0,2026-12-19T22:35:35+00:00,osm_sites
+https://www.albertomarchetti.it,www.albertomarchetti.it,Alberto Marchetti,osm:node/5117626900,read,,1,0,2026-12-19T22:35:36+00:00,osm_sites
+https://www.albertomarchetti.it/,www.albertomarchetti.it,Alberto Marchetti,osm:node/5360689022,read,,1,0,2026-12-19T22:35:36+00:00,osm_sites
+https://www.albertomarchetti.it/,www.albertomarchetti.it,Alberto Marchetti,osm:way/1186591719,read,,1,0,2026-12-19T22:35:36+00:00,osm_sites
+https://www.papalele.it/,www.papalele.it,Gelateria Papalele,osm:node/4735824420,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:35:36+00:00,osm_sites
+https://www.forchettaescarpetta.it/,www.forchettaescarpetta.it,Forchetta e Scarpetta,osm:node/4734769074,failed,Official website blocks static retrieval (HTTP 406).,0,0,2026-12-19T22:35:36+00:00,osm_sites
+https://www.bakerytorino.it/,www.bakerytorino.it,Bakery,osm:node/4734767633,read,,1,0,2026-12-19T22:35:36+00:00,osm_sites
+https://www.pizzerialasarda.it/,www.pizzerialasarda.it,La Sarda,osm:node/4734764990,read,,1,0,2026-12-19T22:35:36+00:00,osm_sites
+https://www.convittocafe.it/,www.convittocafe.it,Convitto Café,osm:node/4518468940,read,,2,3,2026-12-19T22:35:33+00:00,osm_sites
+https://www.lowengrube.it/birreria/torino,www.lowengrube.it,Löwengrube,osm:node/4735092190,read,,4,11,2026-12-19T22:35:36+00:00,osm_sites
+https://www.japs.it,www.japs.it,Japs!,osm:node/4735669379,read,,3,6,2026-12-19T22:35:36+00:00,osm_sites
+https://www.ristoranteilbarbabuc.it/,www.ristoranteilbarbabuc.it,Il Barbabuc,osm:node/4735827837,failed,Official website request failed.,0,0,2026-12-19T22:35:37+00:00,osm_sites
+https://www.leramine.it/,www.leramine.it,Le Ramine,osm:node/4734597391,read,,3,0,2026-12-19T22:35:34+00:00,osm_sites
+https://kebhouze.com/,kebhouze.com,Kebhouze - Aldo Moro,osm:node/4735867243,read,,2,0,2026-12-19T22:35:37+00:00,osm_sites
+https://www.ristorantemarenostrum.it/,www.ristorantemarenostrum.it,Mare Nostrum,osm:node/4735868305,read,,2,0,2026-12-19T22:35:37+00:00,osm_sites
+https://www.pasticceriaghigo.it/,www.pasticceriaghigo.it,Ghigo,osm:node/4736054553,read,,1,0,2026-12-19T22:35:37+00:00,osm_sites
+https://smashburgersandfries.com/,smashburgersandfries.com,Smashy,osm:node/4736053957,read,,3,0,2026-12-19T22:35:37+00:00,osm_sites
+https://tarìbakery.it,tarìbakery.it,Tarì,osm:node/4736055652,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:35:38+00:00,osm_sites
+https://www.ristorantelastadera.it/,www.ristorantelastadera.it,La Stadèra,osm:node/4735804561,read,,4,1,2026-12-19T22:35:36+00:00,osm_sites
+https://www.lamparatorino.com/,www.lamparatorino.com,Lampara,osm:node/4603382270,read,,3,1,2026-12-19T22:35:35+00:00,osm_sites
+https://www.maithai.it/,www.maithai.it,Mai Thai,osm:node/4736055107,read,,4,1,2026-12-19T22:35:38+00:00,osm_sites
+https://www.ristoranteshriganesh.it/,www.ristoranteshriganesh.it,Shri Ganesh,osm:node/3617600403,read,,4,3,2026-12-19T22:35:33+00:00,osm_sites
+https://www.massimilianoprete.it/sestogusto-torino/,www.massimilianoprete.it,Sestogusto,osm:node/4736055634,read,,1,0,2026-12-19T22:35:38+00:00,osm_sites
+https://www.jaipur.to.it/,www.jaipur.to.it,Jaipur,osm:node/3906190785,read,,3,5,2026-12-19T22:35:30+00:00,osm_sites
+https://www.caffemulassano.com/,www.caffemulassano.com,Caffè Mulassano,osm:node/4736058970,read,,1,0,2026-12-19T22:35:39+00:00,osm_sites
+https://www.flowerburger.it/,www.flowerburger.it,Flower Burger,osm:node/4736077761,read,,4,1,2026-12-19T22:35:38+00:00,osm_sites
+https://www.cioccolateriasperandri.it/,www.cioccolateriasperandri.it,Sperandri,osm:node/3147953792,failed,Official website request timed out.,0,0,2026-12-19T22:35:23+00:00,osm_sites
+https://www.cioccolateriasperandri.it/,www.cioccolateriasperandri.it,Cioccolateria Artigianale Sperandri,osm:node/9325660797,failed,Official website request timed out.,0,0,2026-12-19T22:35:31+00:00,osm_sites
+http://etikobistrot.com/,etikobistrot.com,Etiko,osm:node/4736081089,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:39+00:00,osm_sites
+https://treqvevri.eatbu.com/,treqvevri.eatbu.com,Tre Qvevri,osm:node/4736078970,read,,1,1,2026-12-19T22:35:39+00:00,osm_sites
+https://www.selezionenaturale.net,www.selezionenaturale.net,Selezione Naturale,osm:node/4736057801,read,,4,25,2026-12-19T22:35:38+00:00,osm_sites
+https://cabaretpasticceria.it/,cabaretpasticceria.it,Cabaret,osm:node/4736079603,read,,1,0,2026-12-19T22:35:39+00:00,osm_sites
+https://www.meno18.com/,www.meno18.com,Menodiciotto,osm:node/4736058939,read,,1,0,2026-12-19T22:35:38+00:00,osm_sites
+https://sweetlabtorino.it/,sweetlabtorino.it,Sweet Lab,osm:node/4736055632,read,,4,2,2026-12-19T22:35:38+00:00,osm_sites
+https://www.orsolaboratoriocaffe.it/,www.orsolaboratoriocaffe.it,Orso Laboratorio Caffè,osm:node/4735825733,read,,2,0,2026-12-19T22:35:37+00:00,osm_sites
+http://www.gofreriapiemonteisa.it/,www.gofreriapiemonteisa.it,Gofreria Piemonteisa,osm:node/4736077930,read,,1,0,2026-12-19T22:35:38+00:00,osm_sites
+https://kenshorestaurant.com/,kenshorestaurant.com,Kensho,osm:node/4736079634,read,,3,0,2026-12-19T22:35:39+00:00,osm_sites
+https://osteriadelfratetorino.it/,osteriadelfratetorino.it,Osteria del Frate,osm:node/4736083129,read,,1,0,2026-12-19T22:35:40+00:00,osm_sites
+https://www.agriturismofruttirossi.it/,www.agriturismofruttirossi.it,Agriturismo Frutti Rossi,osm:node/4561388786,read,,3,0,2026-12-19T22:35:34+00:00,osm_sites
+https://www.chiodilatininewfood.com/,www.chiodilatininewfood.com,Chiodi Latini New Food,osm:node/4736111204,disallowed_by_robots,,0,0,2026-12-19T22:35:40+00:00,osm_sites
+https://www.wallesburger.com/,www.wallesburger.com,Walle’s Burger,osm:node/4736079703,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:35:40+00:00,osm_sites
+https://www.crostone.it/,www.crostone.it,Crostone.it,osm:node/4736057655,read,,2,5,2026-12-19T22:35:38+00:00,osm_sites
+https://www.lafarcia.it/locations.aspx?citta=Torino,www.lafarcia.it,La Farcia,osm:node/4736083518,read,,2,0,2026-12-19T22:35:40+00:00,osm_sites
+https://www.lafarcia.it/locations.aspx?citta=Torino,www.lafarcia.it,La Farcia,osm:node/12530238439,read,,2,0,2026-12-19T22:35:40+00:00,osm_sites
+https://www.amicimieitorino.it/,www.amicimieitorino.it,Amici Miei,osm:node/4736115067,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:35:40+00:00,osm_sites
+http://pizzeriaristorantemichelangelo.it/,pizzeriaristorantemichelangelo.it,Pizzeria Michelangelo,osm:node/4823861580,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:40+00:00,osm_sites
+https://enoteca.torino.it/,enoteca.torino.it,Enoteca Giardino di Vino,osm:node/4736141317,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:40+00:00,osm_sites
+https://dama-caffetteria.business.site/,dama-caffetteria.business.site,Dama,osm:node/4736111346,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:35:40+00:00,osm_sites
+https://www.ibericostorino.com/,www.ibericostorino.com,Ibericos Ristorante Spagnolo Torino,osm:node/4735829222,read,,2,0,2026-12-19T22:35:39+00:00,osm_sites
+https://www.daciro.it/,www.daciro.it,Da Ciro,osm:node/4736115568,read,,1,0,2026-12-19T22:35:41+00:00,osm_sites
+https://www.lacantinella.com/,www.lacantinella.com,La Cantinella,osm:node/4325276066,read,,4,6,2026-12-19T22:35:35+00:00,osm_sites
+https://www.thetea.it/negozio/,www.thetea.it,The Tea,osm:node/4736081802,read,,1,0,2026-12-19T22:35:40+00:00,osm_sites
+https://gianduiotto-torino.it/,gianduiotto-torino.it,Il Gianduiotto,osm:node/4736054585,read,,3,0,2026-12-19T22:35:38+00:00,osm_sites
+https://www.theloftorino.it/,www.theloftorino.it,The Loft Bistrò,osm:node/5113659438,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:42+00:00,osm_sites
+https://losteriadipierantonio.it/,losteriadipierantonio.it,L'Osteria di Pierantonio,osm:node/4836110523,read,,2,0,2026-12-19T22:35:41+00:00,osm_sites
+http://www.pasticceriadatonyemaria.it/,www.pasticceriadatonyemaria.it,Pasticceria da Tony e Maria,osm:node/5113662646,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:42+00:00,osm_sites
+http://exki.it/,exki.it,Exki,osm:node/5110808475,read,,1,0,2026-12-19T22:35:42+00:00,osm_sites
+https://www.pescheriagallina.com/,www.pescheriagallina.com,Pescheria Ristorante Gallina,osm:node/4839263624,read,,1,0,2026-12-19T22:35:42+00:00,osm_sites
+http://www.dbwinetorino.it,www.dbwinetorino.it,DB,osm:node/5128544022,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:42+00:00,osm_sites
+https://www.tabernalibraria.to.it/,www.tabernalibraria.to.it,Taberna Libraria,osm:node/5113660021,read,,1,0,2026-12-19T22:35:42+00:00,osm_sites
+https://www.gousto.eu/,www.gousto.eu,Goustò,osm:node/4736083945,read,,2,4,2026-12-19T22:35:40+00:00,osm_sites
+https://www.querio1858.it/,www.querio1858.it,Querio 1858,osm:node/5255625927,read,,3,0,2026-12-19T22:35:43+00:00,osm_sites
+http://www.ristorantepizzeriacentro.torino.it/,www.ristorantepizzeriacentro.torino.it,Da Peppino,osm:node/5430059324,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:43+00:00,osm_sites
+https://fradiavolopizzeria.com,fradiavolopizzeria.com,Fradiavolo Pizzeria - Torino IV Marzo,osm:node/4736079146,read,,4,15,2026-12-19T22:35:40+00:00,osm_sites
+https://fradiavolopizzeria.com,fradiavolopizzeria.com,Fradiavolo Pizzeria - Torino San Salvario,osm:node/12691607878,read,,4,15,2026-12-19T22:35:42+00:00,osm_sites
+https://perinovesco.it/,perinovesco.it,Perino Vesco - Fornai in Torino,osm:node/5302948921,read,,1,0,2026-12-19T22:35:43+00:00,osm_sites
+http://gallogastronomia.com,gallogastronomia.com,Gastronomia Gallo,osm:node/5302681021,read,,1,0,2026-12-19T22:35:43+00:00,osm_sites
+https://www.kinghua1981.it/,www.kinghua1981.it,King Hua,osm:node/5430059323,read,,2,0,2026-12-19T22:35:43+00:00,osm_sites
+https://www.ristorantemonferrato.com/,www.ristorantemonferrato.com,Monferrato,osm:node/4735652632,read,,3,0,2026-12-19T22:35:38+00:00,osm_sites
+http://www.gelateriamoou.com,www.gelateriamoou.com,Moou Gelateria Artigianale,osm:node/5759000184,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:44+00:00,osm_sites
+https://www.maradeiboschi.com/,www.maradeiboschi.com,Mara dei boschi,osm:node/5770048065,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:35:44+00:00,osm_sites
+http://www.pizzeriailcavalieretorino.it/,www.pizzeriailcavalieretorino.it,Il Cavaliere,osm:node/5158661634,read,,2,0,2026-12-19T22:35:43+00:00,osm_sites
+https://www.napples.it/,www.napples.it,Napples antica pizzeria partenopea,osm:node/5323641521,read,,4,0,2026-12-19T22:35:43+00:00,osm_sites
+http://www.focacceriegrantorino.it/,www.focacceriegrantorino.it,Focacceria Genovese Sant'Agostino Gran Torino,osm:node/5302512721,failed,Official website returned HTTP 503.,0,0,2026-12-19T22:35:43+00:00,osm_sites
+https://www.laferramentadelgustoemiliano.it/,www.laferramentadelgustoemiliano.it,La ferramenta del gusto emiliano,osm:node/5803636230,read,,2,0,2026-12-19T22:35:45+00:00,osm_sites
+https://www.mamasitatorino.it/,www.mamasitatorino.it,Mamasita,osm:node/5838663227,read,,1,0,2026-12-19T22:35:45+00:00,osm_sites
+https://carloecamillo.it/,carloecamillo.it,Bistrot Carlo e Camillo,osm:node/5117627153,read,,2,8,2026-12-19T22:35:43+00:00,osm_sites
+https://www.ristorantelagrange.it/,www.ristorantelagrange.it,Ristorante Lagrange,osm:node/5155288271,read,,2,0,2026-12-19T22:35:43+00:00,osm_sites
+https://revolucion.company.site/,revolucion.company.site,Revolucion,osm:node/5770970528,read,,2,1,2026-12-19T22:35:44+00:00,osm_sites
+http://www.isaporinostri.it/,www.isaporinostri.it,Sapori Nostri,osm:node/5941325195,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:35:45+00:00,osm_sites
+https://www.larusnenta.com/,www.larusnenta.com,La rusnenta,osm:node/5976446985,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:45+00:00,osm_sites
+https://www.nivagelato.com/gelaterie/#degasperi,www.nivagelato.com,Cremeria Nivà,osm:node/4735669380,read,,3,0,2026-12-19T22:35:37+00:00,osm_sites
+https://hello.onyonapp.com/menu/caribben-bistrot,hello.onyonapp.com,Caribbean Bistrot,osm:node/6214551598,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:46+00:00,osm_sites
+https://www.portourbanotorino.it/,www.portourbanotorino.it,Porto Urbano,osm:node/5941324671,read,,1,0,2026-12-19T22:35:45+00:00,osm_sites
+https://www.portourbanotorino.it/,www.portourbanotorino.it,EDIT Porto Urbano,osm:node/11049343309,read,,1,0,2026-12-19T22:35:46+00:00,osm_sites
+https://www.12ozcj.com/,www.12ozcj.com,12 Oz Street Coffee,osm:node/5113659466,read,,2,0,2026-12-19T22:35:46+00:00,osm_sites
+https://www.dadinoristorante.it/,www.dadinoristorante.it,Da Dino,osm:node/5694535316,read,,4,1,2026-12-19T22:35:44+00:00,osm_sites
+https://tacoslocos.it/,tacoslocos.it,Tacos Locos,osm:node/6096975104,read,,3,3,2026-12-19T22:35:46+00:00,osm_sites
+https://www.agrigelateria.eu/,www.agrigelateria.eu,Agrigelateria San Pè,osm:node/5278605844,read,,3,1,2026-12-19T22:35:43+00:00,osm_sites
+https://iltabisca.it,iltabisca.it,Il Tabisca,osm:node/5158630521,read,,4,1,2026-12-19T22:35:42+00:00,osm_sites
+https://bol.house/,bol.house,Bol house,osm:node/5117626920,read,,1,0,2026-12-19T22:35:45+00:00,osm_sites
+https://www.wemapizzeria.com/,www.wemapizzeria.com,WeMà Fortunato,osm:node/6491223161,read,,1,0,2026-12-19T22:35:46+00:00,osm_sites
+https://www.ristorantecarignano.it/,www.ristorantecarignano.it,Ristorante Carignano,osm:node/5628622137,failed,Official website request failed.,0,0,2026-12-19T22:35:46+00:00,osm_sites
+https://enoristorante.it/,enoristorante.it,Enò,osm:node/6522033685,read,,4,9,2026-12-19T22:35:46+00:00,osm_sites
+https://www.pizzeriaareanova.it/,www.pizzeriaareanova.it,Area Nova,osm:node/6760369447,read,,4,3,2026-12-19T22:35:47+00:00,osm_sites
+http://www.greekfoodlab.com/,www.greekfoodlab.com,Greek Food Lab,osm:node/6918647174,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:47+00:00,osm_sites
+https://www.folpopcorn.com/,www.folpopcorn.com,FOL Popcorn,osm:node/6827190587,read,,1,0,2026-12-19T22:35:47+00:00,osm_sites
+https://www.dapecchia.it/,www.dapecchia.it,Pizzeria da Pecchia,osm:node/6309415785,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:35:46+00:00,osm_sites
+https://www.dapecchia.it/corso-unione-sovietica,www.dapecchia.it,Da Pecchia,osm:node/9503633740,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:35:47+00:00,osm_sites
+https://www.tavernadelloca.com/,www.tavernadelloca.com,Taverna dell'Oca,osm:node/5628953021,read,,4,0,2026-12-19T22:35:44+00:00,osm_sites
+http://www.panperfocacciatorino.it,www.panperfocacciatorino.it,Panperfocaccia,osm:node/6859099911,read,,4,10,2026-12-19T22:35:47+00:00,osm_sites
+https://gelateriasiculo.com/,gelateriasiculo.com,Siculo,osm:node/6408621434,read,,4,4,2026-12-19T22:35:46+00:00,osm_sites
+https://heyzine.com/flip-book/3fd0d0c5a4.html,heyzine.com,Sindbad,osm:node/7042172941,read,,1,0,2026-12-19T22:35:48+00:00,osm_sites
+http://www.roadhousegrill.it,www.roadhousegrill.it,Roadhouse,osm:node/7043444057,failed,Official website returned HTTP 503.,0,0,2026-12-19T22:35:48+00:00,osm_sites
+https://ramenbarakira.com/,ramenbarakira.com,Ramen Bar Akira,osm:node/6990585011,read,,1,1,2026-12-19T22:35:47+00:00,osm_sites
+https://burgez.com/,burgez.com,Burgez,osm:node/7023679847,read,,3,1,2026-12-19T22:35:47+00:00,osm_sites
+https://www.rockburgertorino.it/,www.rockburgertorino.it,Rock Burger,osm:node/7055252285,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:35:48+00:00,osm_sites
+https://www.hanabisushi.it/,www.hanabisushi.it,Hanabi,osm:node/7107170960,read,,1,0,2026-12-19T22:35:48+00:00,osm_sites
+https://gastronomiaveg.it/,gastronomiaveg.it,La Gastronomia Veg,osm:node/4523981816,failed,Official website request timed out.,0,0,2026-12-19T22:35:40+00:00,osm_sites
+http://www.vinosteriacelestino.it/,www.vinosteriacelestino.it,Vinosteria Celestino,osm:node/7177926178,read,,1,0,2026-12-19T22:35:48+00:00,osm_sites
+http://cucinadidamasco.com,cucinadidamasco.com,Cucina di Damasco,osm:node/7235680200,read,,1,0,2026-12-19T22:35:49+00:00,osm_sites
+https://www.belebon.it/,www.belebon.it,Bel & Bon,osm:node/6144710746,read,,1,0,2026-12-19T22:35:46+00:00,osm_sites
+https://tacobang.it,tacobang.it,Taco Bang Taqueria Mexicana,osm:node/7533497965,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:35:49+00:00,osm_sites
+https://www.fabrizioracca.it/,www.fabrizioracca.it,Fabrizio Racca,osm:node/7077881241,read,,2,0,2026-12-19T22:35:49+00:00,osm_sites
+https://www.casacrimea.it/,www.casacrimea.it,Casa Crimea,osm:node/5628622138,read,,4,0,2026-12-19T22:35:44+00:00,osm_sites
+https://lorto-di-alice-vegan.eatbu.com/,lorto-di-alice-vegan.eatbu.com,L'orto di Alice,osm:node/7835854424,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:35:49+00:00,osm_sites
+https://www.raviolhouse.it/,www.raviolhouse.it,Raviolhouse,osm:node/5167993295,read,,2,2,2026-12-19T22:35:49+00:00,osm_sites
+https://gelateria-caffetteria-lisola-di-giava.business.site/,gelateria-caffetteria-lisola-di-giava.business.site,Gelateria Caffetteria L'isola di Giava,osm:node/7843759212,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:35:49+00:00,osm_sites
+https://www.peyrano.com/,www.peyrano.com,Peyrano,osm:node/7859477983,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:35:49+00:00,osm_sites
+https://lareseda.it/,lareseda.it,La Resada,osm:node/7866071463,read,,2,1,2026-12-19T22:35:50+00:00,osm_sites
+https://mistermukka.it/,mistermukka.it,Mister Mukka,osm:node/8298429604,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:50+00:00,osm_sites
+https://www.momaitalianfood.it/,www.momaitalianfood.it,Moma Italian Food,osm:node/7975770677,failed,Official website returned HTTP 500.,0,0,2026-12-19T22:35:50+00:00,osm_sites
+https://www.christiangastronomia.com/,www.christiangastronomia.com,Christian Gastronomia,osm:node/6137805470,read,,1,1,2026-12-19T22:35:50+00:00,osm_sites
+https://www.cascinamarchesaresort.com/,www.cascinamarchesaresort.com,Cascina Marchesa restaurant & resort,osm:node/7999310847,read,,2,1,2026-12-19T22:35:50+00:00,osm_sites
+http://www.luccotorino.it/,www.luccotorino.it,Lucco,osm:node/8781333153,read,,1,0,2026-12-19T22:35:50+00:00,osm_sites
+https://www.senmiya.com/,www.senmiya.com,Sen Mi Ya,osm:node/8871280879,disallowed_by_robots,,0,0,2026-12-19T22:35:51+00:00,osm_sites
+http://maradeiboschi.it,maradeiboschi.it,Mara dei Boschi,osm:node/6419726785,read,,4,0,2026-12-19T22:35:46+00:00,osm_sites
+https://cosepazz.vorreiordinare.it/sito_web/,cosepazz.vorreiordinare.it,Cos 'e Pazz - Pizza e Fritti Napoletani,osm:node/8889701521,read,,1,0,2026-12-19T22:35:51+00:00,osm_sites
+https://www.bacalhau.it/,www.bacalhau.it,Bacalhau Osteria,osm:node/8909177339,read,,1,0,2026-12-19T22:35:51+00:00,osm_sites
+https://trattoriaallevolte.it/,trattoriaallevolte.it,Trattoria Alle Volte,osm:node/8980212017,disallowed_by_robots,,0,0,2026-12-19T22:35:51+00:00,osm_sites
+https://pasticceriazichella.it/,pasticceriazichella.it,Pasticceria Caffetteria Zichella,osm:node/6522033785,read,,4,0,2026-12-19T22:35:47+00:00,osm_sites
+https://www.concalma.it/,www.concalma.it,Antica Trattoria Con Calma,osm:node/9017408606,read,,1,0,2026-12-19T22:35:51+00:00,osm_sites
+https://lievitomadretorino.it/,lievitomadretorino.it,Lievito madre,osm:node/7704495343,read,,3,1,2026-12-19T22:35:49+00:00,osm_sites
+https://il-bric.it/,il-bric.it,Il Bric,osm:node/6771307990,read,,3,0,2026-12-19T22:35:47+00:00,osm_sites
+https://trattoriaalba.eatbu.com,trattoriaalba.eatbu.com,Trattoria Alba,osm:node/9038805031,read,,1,1,2026-12-19T22:35:51+00:00,osm_sites
+https://www.girarrostisantarita.it/baseNegozio.html?id=29,www.girarrostisantarita.it,Girarrosti Santa Rita,osm:node/8228737699,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:35:50+00:00,osm_sites
+https://www.girarrostisantarita.it/,www.girarrostisantarita.it,Girarrosti S.Rita,osm:node/9056750272,read,,3,0,2026-12-19T22:35:50+00:00,osm_sites
+https://www.girarrostisantarita.it/,www.girarrostisantarita.it,Girarrosti S. Rita,osm:node/9319447344,read,,3,0,2026-12-19T22:35:51+00:00,osm_sites
+http://www.luvaeilgrano.eu/,www.luvaeilgrano.eu,L'uva e il grano,osm:node/8791553227,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:35:51+00:00,osm_sites
+https://www.pizzeriapanoramica.it/,www.pizzeriapanoramica.it,Pizzeria La Panoramica,osm:node/7624072462,read,,3,0,2026-12-19T22:35:51+00:00,osm_sites
+https://www.ristorantepiccololord.it,www.ristorantepiccololord.it,Piccolo Lord,osm:node/9104904717,read,,3,0,2026-12-19T22:35:52+00:00,osm_sites
+https://www.inside-restaurant.com/,www.inside-restaurant.com,Inside,osm:node/6966363986,failed,Official website request failed.,0,0,2026-12-19T22:35:50+00:00,osm_sites
+https://www.ziccat.it/,www.ziccat.it,Ziccat,osm:node/7875009822,read,,3,0,2026-12-19T22:35:50+00:00,osm_sites
+https://www.soleratorino.it/,www.soleratorino.it,Solera,osm:node/6309419486,read,,4,4,2026-12-19T22:35:47+00:00,osm_sites
+https://www.ciancipiola.it/,www.ciancipiola.it,Da Cianci,osm:node/5610302928,read,,3,0,2026-12-19T22:35:44+00:00,osm_sites
+https://ristorantecasaarmenia.business.site/,ristorantecasaarmenia.business.site,Casa Armenia,osm:node/9143058096,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:35:52+00:00,osm_sites
+https://www.pasticceriagallizioli.it/,www.pasticceriagallizioli.it,Pasticceria Gallizioli,osm:node/7843759453,read,,3,0,2026-12-19T22:35:50+00:00,osm_sites
+https://anticocasaletorino.it/,anticocasaletorino.it,Antico Casale,osm:node/5066360504,failed,Official website request failed.,0,0,2026-12-19T22:35:53+00:00,osm_sites
+https://elena1921.it/,elena1921.it,Elena 1921 Gastronomia Internazionale,osm:node/9313052311,read,,1,0,2026-12-19T22:35:53+00:00,osm_sites
+https://enotecamontecucco.com/,enotecamontecucco.com,Enoteca Caffetteria Montecucco,osm:node/9232318439,read,,1,0,2026-12-19T22:35:52+00:00,osm_sites
+https://lapiadineria.com/i-nostri-ristoranti/torino-via-nizza-343,lapiadineria.com,La Piadineria,osm:node/9370276617,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:35:53+00:00,osm_sites
+https://www.pasticceriavanchiglia.com/,www.pasticceriavanchiglia.com,Pasticceria Caffetteria Vanchiglia,osm:node/9381358953,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:53+00:00,osm_sites
+https://parcodora.amopoke.it/,parcodora.amopoke.it,Amo Poké,osm:node/9383869237,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:53+00:00,osm_sites
+https://www.ristoranteelbeso.it/,www.ristoranteelbeso.it,el Beso,osm:node/9581423175,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:53+00:00,osm_sites
+https://tropi-co.com/,tropi-co.com,Tropico&Co Pizza Club,osm:node/9330136735,read,,1,0,2026-12-19T22:35:53+00:00,osm_sites
+https://www.casabroglia.com/,www.casabroglia.com,Casa Broglia,osm:node/9141888141,read,,3,0,2026-12-19T22:35:53+00:00,osm_sites
+https://gastronomia-lalternativa.eatbu.com/,gastronomia-lalternativa.eatbu.com,Gastronomia l'alternativa,osm:node/9280048351,read,,1,2,2026-12-19T22:35:53+00:00,osm_sites
+https://www.pizzium.com/,www.pizzium.com,Pizzium,osm:node/9357779508,read,,2,6,2026-12-19T22:35:53+00:00,osm_sites
+https://www.yoyogurt.com/,www.yoyogurt.com,YoYogurt,osm:node/7043444060,read,,2,0,2026-12-19T22:35:48+00:00,osm_sites
+https://www.yoyogurt.com/,www.yoyogurt.com,Yoyogurt,osm:node/11231208927,read,,2,0,2026-12-19T22:35:51+00:00,osm_sites
+https://ilovepoke.it/,ilovepoke.it,I Love Poke,osm:node/9457743932,read,,4,3,2026-12-19T22:35:54+00:00,osm_sites
+https://ivo1958.it/,ivo1958.it,Da Ivo,osm:node/7997556622,read,,1,0,2026-12-19T22:35:51+00:00,osm_sites
+https://paolobistrot.it/,paolobistrot.it,Paolo Bistrot,osm:node/9768127883,read,,2,0,2026-12-19T22:35:54+00:00,osm_sites
+http://www.aldentequadrilatero.com/,www.aldentequadrilatero.com,Aldente,osm:node/9829534138,read,,1,2,2026-12-19T22:35:55+00:00,osm_sites
+https://www.divinonapione.it/,www.divinonapione.it,DiVino Napione,osm:node/9829537228,failed,Official website request failed.,0,0,2026-12-19T22:35:55+00:00,osm_sites
+https://artedelcroissant.it,artedelcroissant.it,L'arte del croissant,osm:node/9785049850,failed,Official website request failed.,0,0,2026-12-19T22:35:55+00:00,osm_sites
+https://burgheria.it/,burgheria.it,Burgheria Trattoria Americana,osm:node/9865461527,read,,1,0,2026-12-19T22:35:55+00:00,osm_sites
+https://burgheria.it,burgheria.it,Burgheria,osm:node/10075858814,read,,1,0,2026-12-19T22:35:55+00:00,osm_sites
+https://www.pinacoteca-agnelli.it/fiat-cafe-500/,www.pinacoteca-agnelli.it,FIATCafé500,osm:node/9775052400,read,,1,0,2026-12-19T22:35:55+00:00,osm_sites
+https://www.pinacoteca-agnelli.it/visit/,www.pinacoteca-agnelli.it,Pinacoteca Agnelli,osm:node/6432565270,read,,1,0,2026-12-19T22:35:55+00:00,osm_sites
+http://www.isolitiamici.it/,www.isolitiamici.it,I soliti amici,osm:node/9620605452,failed,Official website request failed.,0,0,2026-12-19T22:35:55+00:00,osm_sites
+https://www.alicepizza.it/store/alice-torino-universita/,www.alicepizza.it,Alice,osm:node/9761894601,read,,1,0,2026-12-19T22:35:55+00:00,osm_sites
+https://www.alicepizza.it/store/alice-grugliasco/,www.alicepizza.it,Alice,osm:node/12480903759,read,,1,0,2026-12-19T22:35:55+00:00,osm_sites
+https://www.lacolazionedisara.it,www.lacolazionedisara.it,La colazione di Sara,osm:node/9870407700,read,,1,5,2026-12-19T22:35:55+00:00,osm_sites
+https://www.bocciofiladelmeisino.it/,www.bocciofiladelmeisino.it,Bocciofila del Meisino,osm:node/9521528610,read,,1,0,2026-12-19T22:35:55+00:00,osm_sites
+https://www.piemontcioccolato.it/,www.piemontcioccolato.it,Piemont Cioccolato,osm:node/9332512352,read,,2,0,2026-12-19T22:35:55+00:00,osm_sites
+https://www.ristrotguviol.it/,www.ristrotguviol.it,Ristrot Guviol,osm:node/5020807621,read,,4,0,2026-12-19T22:35:41+00:00,osm_sites
+https://www.machacafe.it/piemonte,www.machacafe.it,MACHA CAFÈ,osm:node/9955518702,failed,Official website request failed.,0,0,2026-12-19T22:35:55+00:00,osm_sites
+https://trivetime.it/,trivetime.it,Trivè Time,osm:node/9955518703,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:35:56+00:00,osm_sites
+https://ldiscorde.wixsite.com/website,ldiscorde.wixsite.com,Caffetteria Bistrot Carle,osm:node/10004808383,read,,1,0,2026-12-19T22:35:56+00:00,osm_sites
+http://bellebuonotorino.it,bellebuonotorino.it,Bell'e Buon Street Food Partenopeo,osm:node/10066771121,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:56+00:00,osm_sites
+https://www.turinoise.it/torino/bakery-food-coffee/,www.turinoise.it,Bakery food,osm:node/9620492200,read,,2,2,2026-12-19T22:35:54+00:00,osm_sites
+https://oropurocaffe.com,oropurocaffe.com,Oropuro,osm:node/9785544900,read,,1,0,2026-12-19T22:35:55+00:00,osm_sites
+https://www.fradiavolopizzeria.com/,www.fradiavolopizzeria.com,Fra Diavolo - Torino Gran Madre,osm:node/9761973470,read,,4,15,2026-12-19T22:35:54+00:00,osm_sites
+https://www.assaje.it/,www.assaje.it,Assaje,osm:node/9916539448,read,,4,3,2026-12-19T22:35:55+00:00,osm_sites
+https://www.tommytegamino.it/,www.tommytegamino.it,Tommy Tegamino,osm:node/10110231988,read,,1,1,2026-12-19T22:35:57+00:00,osm_sites
+https://www.trapizzino.it/trapizzino/trapizzino-torino-piazza-carlina/,www.trapizzino.it,Trapizzino,osm:node/9344860900,read,,1,1,2026-12-19T22:35:56+00:00,osm_sites
+http://www.ruralpizza.it/,www.ruralpizza.it,Ruràl Pizza,osm:node/10577802812,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:35:57+00:00,osm_sites
+https://www.ogimomo.it/,www.ogimomo.it,Ogimomo,osm:node/10146950692,read,,3,1,2026-12-19T22:35:57+00:00,osm_sites
+https://www.lacapanninatorino.com,www.lacapanninatorino.com,La Capannina - Ristorante Pizzeria,osm:node/9083679122,read,,4,11,2026-12-19T22:35:51+00:00,osm_sites
+https://uaopizza.it/,uaopizza.it,UÁO Pizza,osm:node/10275645029,read,,1,0,2026-12-19T22:35:57+00:00,osm_sites
+https://www.dellagnesegiovanni.it/,www.dellagnesegiovanni.it,Pasticceria dell'Agnese,osm:node/10613634343,read,,2,0,2026-12-19T22:35:58+00:00,osm_sites
+https://donaya.it/,donaya.it,Donaya Food & Culture,osm:node/10718942397,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:35:58+00:00,osm_sites
+https://aroma-trattoria-moderna.eatbu.com,aroma-trattoria-moderna.eatbu.com,Aroma Trattoria Moderna,osm:node/10682653691,read,,1,1,2026-12-19T22:35:58+00:00,osm_sites
+https://www.ristocivassa.it/,www.ristocivassa.it,Ristò Civassa,osm:node/10691204436,read,,2,0,2026-12-19T22:35:58+00:00,osm_sites
+https://a-smorfia.business.site/,a-smorfia.business.site,'A Smorfia,osm:node/10833883505,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:35:58+00:00,osm_sites
+https://miscusi.com/it/ristoranti/torino-piazza-carlina,miscusi.com,Miscusi,osm:node/10555385015,read,,4,2,2026-12-19T22:35:57+00:00,osm_sites
+https://www.pasticceriaamicimiei.com/,www.pasticceriaamicimiei.com,Amici Miei,osm:node/10879152958,read,,3,4,2026-12-19T22:35:59+00:00,osm_sites
+http://www.trattoriadellaposta.com/,www.trattoriadellaposta.com,Trattoria della posta,osm:node/5257289825,failed,Official website request timed out.,0,0,2026-12-19T22:35:51+00:00,osm_sites
+https://www.brunpasta.it/,www.brunpasta.it,Brün,osm:node/10944295979,read,,1,1,2026-12-19T22:35:59+00:00,osm_sites
+https://dume.it/,dume.it,Dume,osm:node/10611523384,read,,4,8,2026-12-19T22:35:59+00:00,osm_sites
+https://www.gilber.it/,www.gilber.it,Gilber,osm:node/10767225117,read,,2,0,2026-12-19T22:35:58+00:00,osm_sites
+https://ristorantecaprera1883.it/,ristorantecaprera1883.it,Ristorante Caprera 1883,osm:node/11049129613,read,,4,2,2026-12-19T22:35:59+00:00,osm_sites
+https://www.leputrelle.it/,www.leputrelle.it,Osteria le putrelle,osm:node/10273478880,read,,1,0,2026-12-19T22:35:59+00:00,osm_sites
+https://www.pirrovarone.eu/it/la-cantinetta/,www.pirrovarone.eu,La Cantinetta,osm:node/10936630769,read,,2,0,2026-12-19T22:35:59+00:00,osm_sites
+https://www.panzerotteriatorino.com/,www.panzerotteriatorino.com,La Panzerotteria - Apulian Street Food,osm:node/11017407449,read,,3,1,2026-12-19T22:35:59+00:00,osm_sites
+https://pizzeriaregina2000.it/,pizzeriaregina2000.it,Pizzeria Regina 2000,osm:node/11071691836,read,,1,3,2026-12-19T22:35:59+00:00,osm_sites
+http://www.quadrifogliowinebar.com/,www.quadrifogliowinebar.com,Quadrifoglio,osm:node/11271056601,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:00+00:00,osm_sites
+https://caffetteriaretro.it/,caffetteriaretro.it,Caffetteria Croissanterie RETRO',osm:node/11402743669,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:00+00:00,osm_sites
+https://www.zzamaria.it/,www.zzamaria.it,Zza Maria,osm:node/11274717469,disallowed_by_robots,,0,0,2026-12-19T22:36:00+00:00,osm_sites
+https://karibuopen.com/,karibuopen.com,"Karibu Open, catering sostenibile",osm:node/11059616482,failed,Official website request failed.,0,0,2026-12-19T22:36:00+00:00,osm_sites
+https://www.sorbillo.it/,www.sorbillo.it,Gino Sorbillo Torino,osm:node/10603366305,read,,2,0,2026-12-19T22:35:57+00:00,osm_sites
+https://shop.kombusushi.com/,shop.kombusushi.com,Kombu Sushi,osm:node/11283717884,read,,1,1,2026-12-19T22:36:00+00:00,osm_sites
+https://www.lasocietadeicarbonari.it,www.lasocietadeicarbonari.it,La Società dei Carbonari,osm:node/11132414043,read,,2,4,2026-12-19T22:36:00+00:00,osm_sites
+https://www.scalabrinigroup.com/caffeina-tour/,www.scalabrinigroup.com,Caffeina Tour,osm:node/11512062604,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:36:01+00:00,osm_sites
+https://open.fondazionetime2.it/,open.fondazionetime2.it,Open Time2,osm:node/11379181350,read,,4,1,2026-12-19T22:36:00+00:00,osm_sites
+https://ginopanino.it/,ginopanino.it,Gino Panino,osm:node/11364163658,read,,1,0,2026-12-19T22:36:01+00:00,osm_sites
+https://ilrossodisera.com/,ilrossodisera.com,Il rosso di sera,osm:node/11434894637,read,,1,0,2026-12-19T22:36:01+00:00,osm_sites
+https://sushidelmanzo.com,sushidelmanzo.com,Sushi del Manzò,osm:node/11563783678,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:01+00:00,osm_sites
+https://ristoranti.rossopomodoro.it/portanuovatorino-3c66d6474737,ristoranti.rossopomodoro.it,Rossopomodoro,osm:node/11820115877,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:01+00:00,osm_sites
+https://www.larosadeigustitorino.it,www.larosadeigustitorino.it,La rosa dei gusti,osm:node/11724650308,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:36:01+00:00,osm_sites
+https://www.podiciotto.it/piola/,www.podiciotto.it,PoDiCiotto,osm:node/11050873999,read,,2,0,2026-12-19T22:36:00+00:00,osm_sites
+https://www.greenwood-lounge.it/,www.greenwood-lounge.it,GreenWood,osm:node/11255987562,read,,4,1,2026-12-19T22:36:00+00:00,osm_sites
+https://thisiscombo.com/food/bar-and-restaurant/,thisiscombo.com,Combo  Bar - Restaurant,osm:node/11075036471,read,,2,0,2026-12-19T22:35:59+00:00,osm_sites
+https://thisiscombo.com/location/combo-torino/,thisiscombo.com,Combo Hostel,osm:node/9320723890,read,,2,1,2026-12-19T22:36:01+00:00,osm_sites
+https://www.avocuddlecafe.it/,www.avocuddlecafe.it,Avocuddle café,osm:node/11898100208,failed,Official website blocks static retrieval (HTTP 406).,0,0,2026-12-19T22:36:02+00:00,osm_sites
+https://www.berberepizza.it/torino-porta-palazzo/,www.berberepizza.it,Berberè,osm:node/11832975814,read,,4,15,2026-12-19T22:36:02+00:00,osm_sites
+https://www.ristorantelacapricciosa.it/,www.ristorantelacapricciosa.it,La capricciosa,osm:node/11917492799,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:02+00:00,osm_sites
+https://www.fanfaluch.it,www.fanfaluch.it,Fanfaluch,osm:node/11992281883,read,,2,0,2026-12-19T22:36:02+00:00,osm_sites
+https://www.ristorantesaluce.it/,www.ristorantesaluce.it,Saluce,osm:node/11937374587,read,,1,0,2026-12-19T22:36:02+00:00,osm_sites
+https://t-bone.it/,t-bone.it,T-Bone Station,osm:node/12165781933,failed,Official website returned HTTP 503.,0,0,2026-12-19T22:36:03+00:00,osm_sites
+https://sushikenjo.com/,sushikenjo.com,Kenjo,osm:node/12018332203,read,,2,0,2026-12-19T22:36:02+00:00,osm_sites
+https://widequadrilatero.it/,widequadrilatero.it,Wi.De,osm:node/12177051438,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:36:03+00:00,osm_sites
+https://www.pfatisch.com/,www.pfatisch.com,Pfatisch,osm:node/12072266665,disallowed_by_robots,,0,0,2026-12-19T22:36:03+00:00,osm_sites
+https://ristorantegiapponesepan.it/,ristorantegiapponesepan.it,Pan,osm:node/12012729712,read,,1,0,2026-12-19T22:36:02+00:00,osm_sites
+https://poke-house.com/it-it/,poke-house.com,Poke House,osm:node/10812980865,read,,4,5,2026-12-19T22:35:59+00:00,osm_sites
+https://www.ouibaguettetorino.it/,www.ouibaguettetorino.it,Oui Baguette,osm:node/12310403780,read,,3,0,2026-12-19T22:36:03+00:00,osm_sites
+https://cedrodellibano.net/,cedrodellibano.net,Cedro del Libano,osm:node/12361354517,failed,Official website request failed.,0,0,2026-12-19T22:36:04+00:00,osm_sites
+https://www.fujiennemagnanntorino.it/,www.fujiennemagnanntorino.it,Fujienn e Magnann by Totò Pizza e sfizi napoletani,osm:node/12385280448,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:36:04+00:00,osm_sites
+https://social.quandoo.com/en/groups/ristorante-bitnada-torino-108903,social.quandoo.com,Bitnada,osm:node/12377078893,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:04+00:00,osm_sites
+https://www.roadhouse.it/store-locator/#!/l/Beinasco/Viale-del-Risorgimento/4830508,www.roadhouse.it,Roadhouse,osm:node/12252267002,read,,4,0,2026-12-19T22:36:03+00:00,osm_sites
+https://www.ristoranterosarossa.it/,www.ristoranterosarossa.it,Antoca Trattoria Rosa Rossa,osm:node/9654459335,read,,4,0,2026-12-19T22:36:00+00:00,osm_sites
+https://latorinese1932.it/,latorinese1932.it,La Torinese,osm:node/12423185218,disallowed_by_robots,,0,0,2026-12-19T22:36:04+00:00,osm_sites
+https://www.quickdeigiovani.com/,www.quickdeigiovani.com,Pizzeria Quick dei Giovani,osm:node/12461453201,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:04+00:00,osm_sites
+https://www.inprimisristorantepizzeria.it/,www.inprimisristorantepizzeria.it,In Primis,osm:node/12455409912,read,,1,0,2026-12-19T22:36:04+00:00,osm_sites
+https://chakramen.it/torino/,chakramen.it,Chak'Ramen,osm:node/12458677001,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:36:04+00:00,osm_sites
+https://www.accademiadelpanino.com/,www.accademiadelpanino.com,L'Accademia del Panino,osm:node/12590516529,read,,1,0,2026-12-19T22:36:05+00:00,osm_sites
+https://www.millerestaurant.it/,www.millerestaurant.it,Mille Restaurant,osm:node/10147624377,read,,1,0,2026-12-19T22:36:01+00:00,osm_sites
+https://trattoriasanpietropecetto.eatbu.com,trattoriasanpietropecetto.eatbu.com,Trattoria San Pietro,osm:node/11897476327,read,,1,1,2026-12-19T22:36:02+00:00,osm_sites
+https://de.restaurantguru.com/Bar-Torrefazione-Ferrucci-Turin,de.restaurantguru.com,Bar Torrefazione Ferrucci,osm:node/12042301673,read,,4,1,2026-12-19T22:36:03+00:00,osm_sites
+https://de.restaurantguru.com/Deja-Vu-Italy-2,de.restaurantguru.com,Caffetteria Dejà Vu,osm:node/13937978701,read,,4,1,2026-12-19T22:36:04+00:00,osm_sites
+https://www.cake-lab.it,www.cake-lab.it,CupCake Lab,osm:node/10841942396,read,,4,0,2026-12-19T22:35:58+00:00,osm_sites
+https://karmacola.it/,karmacola.it,Karmacola,osm:node/12612599606,read,,1,0,2026-12-19T22:36:05+00:00,osm_sites
+https://www.rinascente.it/it/ristoranti-store-torino-via-lagrange,www.rinascente.it,Obicà,osm:node/12530236695,read,,3,0,2026-12-19T22:36:05+00:00,osm_sites
+https://piola1706torino.it/,piola1706torino.it,Piola 1706,osm:node/12735332438,read,,2,1,2026-12-19T22:36:06+00:00,osm_sites
+https://kebabbo.it/,kebabbo.it,Kebabbo,osm:node/12717112672,read,,2,0,2026-12-19T22:36:06+00:00,osm_sites
+https://odstore.it/,odstore.it,ODStore,osm:node/12768952712,read,,3,0,2026-12-19T22:36:06+00:00,osm_sites
+https://crudofalapizza.com,crudofalapizza.com,Crudo fa la pizza!,osm:node/10744110452,read,,2,0,2026-12-19T22:35:58+00:00,osm_sites
+https://pasticceriadelcuore.it/,pasticceriadelcuore.it,Pasticceria Del Cuore Adelina,osm:node/12344363167,read,,4,0,2026-12-19T22:36:04+00:00,osm_sites
+https://www.ristorantepontebarra.it/,www.ristorantepontebarra.it,Ponte Barra,osm:node/12513786178,read,,3,0,2026-12-19T22:36:05+00:00,osm_sites
+https://dazero.org/,dazero.org,Da Zero,osm:node/12837035101,read,,1,0,2026-12-19T22:36:06+00:00,osm_sites
+https://www.cheerssuperga.it/,www.cheerssuperga.it,Cheers Bistrot Superga,osm:node/12785859601,read,,1,0,2026-12-19T22:36:06+00:00,osm_sites
+https://www.le-papillon.it/,www.le-papillon.it,Le Papillon,osm:node/12600676127,read,,2,3,2026-12-19T22:36:05+00:00,osm_sites
+https://www.lalocandasulpo.it/,www.lalocandasulpo.it,La Locanda sul Po,osm:node/12986012413,read,,1,0,2026-12-19T22:36:07+00:00,osm_sites
+https://www.trattoriapiemontese.it/,www.trattoriapiemontese.it,Trattoria Piemontese,osm:node/13082298524,read,,1,0,2026-12-19T22:36:07+00:00,osm_sites
+https://pizzeriailgaleone.plateform.app/,pizzeriailgaleone.plateform.app,Il Galeone,osm:node/13039344929,read,,1,0,2026-12-19T22:36:07+00:00,osm_sites
+https://laslineasdenasca.info/,laslineasdenasca.info,Las Lineas de Nasca,osm:node/13264618401,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:07+00:00,osm_sites
+https://www.viabeirut.it/,www.viabeirut.it,Via Beirut,osm:node/13123756741,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:36:07+00:00,osm_sites
+http://gelateriadellaposta.com/,gelateriadellaposta.com,Gelateria della posta,osm:node/9105921090,failed,Official website request timed out.,0,0,2026-12-19T22:35:59+00:00,osm_sites
+https://farinaeclubakery.it/,farinaeclubakery.it,Farina & Club Bakery,osm:node/13287141607,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:08+00:00,osm_sites
+https://www.ilcucininoditorino.com/,www.ilcucininoditorino.com,Il cucinino,osm:node/13206806290,read,,1,0,2026-12-19T22:36:07+00:00,osm_sites
+https://www.ilcucininoditorino.com/,www.ilcucininoditorino.com,Il cucinino,osm:node/13206806291,read,,1,0,2026-12-19T22:36:08+00:00,osm_sites
+https://www.ocuornpizzeria.it/,www.ocuornpizzeria.it,O' Cuorn,osm:node/13100064896,read,,2,6,2026-12-19T22:36:07+00:00,osm_sites
+https://www.nom-nom.it/,www.nom-nom.it,Nom Nom,osm:node/12814048956,read,,1,0,2026-12-19T22:36:06+00:00,osm_sites
+https://www.pizzeriasportello.it/,www.pizzeriasportello.it,Sportello,osm:node/11872611359,read,,4,1,2026-12-19T22:36:03+00:00,osm_sites
+https://www.ilcarlinoubriaco.it/,www.ilcarlinoubriaco.it,Il Carlino Ubriaco,osm:node/13037906948,read,,1,0,2026-12-19T22:36:08+00:00,osm_sites
+https://www.labaita.it,www.labaita.it,La Baita,osm:node/12715346384,read,,4,0,2026-12-19T22:36:06+00:00,osm_sites
+https://la-caveja.it/i-nostri-ristoranti/,la-caveja.it,La caveja,osm:node/13460455955,read,,2,0,2026-12-19T22:36:09+00:00,osm_sites
+https://www.granotorino.com/,www.granotorino.com,Grano - Fornai in fermento,osm:node/13460455954,read,,4,4,2026-12-19T22:36:08+00:00,osm_sites
+https://ristorantelapiazza.com/home/,ristorantelapiazza.com,Ristorante Piazza dei Mestieri,osm:node/12423395323,read,,4,0,2026-12-19T22:36:04+00:00,osm_sites
+https://www.gustusbottegadelpadellino.it/,www.gustusbottegadelpadellino.it,Gustus - La bottega del padellino,osm:node/13603301686,read,,2,1,2026-12-19T22:36:09+00:00,osm_sites
+https://www.pastificiorenato.it/,www.pastificiorenato.it,Pastificio Renato,osm:node/12915631438,read,,2,0,2026-12-19T22:36:08+00:00,osm_sites
+https://sushi-luna.com/,sushi-luna.com,Ristorante Sushi LUNA,osm:node/13612170409,read,,2,2,2026-12-19T22:36:09+00:00,osm_sites
+https://www.caffenapoli.com/,www.caffenapoli.com,Caffè Napoli,osm:node/12768990140,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:36:09+00:00,osm_sites
+https://falcopizzakebab.wordpress.com/,falcopizzakebab.wordpress.com,FALCO PIZZA KEBAB,osm:node/13634000259,read,,1,0,2026-12-19T22:36:09+00:00,osm_sites
+https://www.anticobalon.it,www.anticobalon.it,Antico Balon,osm:node/13634703801,failed,Official website request failed.,0,0,2026-12-19T22:36:09+00:00,osm_sites
+https://www.osterianuovatorino.it/,www.osterianuovatorino.it,Osteria Nuova,osm:node/10584668805,read,,4,0,2026-12-19T22:36:00+00:00,osm_sites
+https://pizzeriagrattacielo.it,pizzeriagrattacielo.it,Grattacielo,osm:node/13678608105,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:36:10+00:00,osm_sites
+https://trattoriapop.it/,trattoriapop.it,Trattoria PoP Lingotto,osm:node/13370072544,read,,2,0,2026-12-19T22:36:08+00:00,osm_sites
+https://www.amauryfromager.it,www.amauryfromager.it,Amaury Fromager,osm:node/13754816401,read,,1,0,2026-12-19T22:36:10+00:00,osm_sites
+https://www.pasticceriasucre.com/,www.pasticceriasucre.com,Sucré,osm:node/13729774329,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:36:10+00:00,osm_sites
+http://www.pasticceriarosario.it/,www.pasticceriarosario.it,Pasticceria Rosario,osm:node/13828814700,read,,1,0,2026-12-19T22:36:10+00:00,osm_sites
+https://www.khami.it/,www.khami.it,Khami,osm:node/13522087059,read,,4,7,2026-12-19T22:36:09+00:00,osm_sites
+https://vinologo.it/landing/,vinologo.it,Vinologo Belgio - Vini sfusi e Bag in box,osm:node/11969129439,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:36:06+00:00,osm_sites
+https://piedmontburgers.com/,piedmontburgers.com,Piedmont Burgers,osm:node/13741160065,read,,3,1,2026-12-19T22:36:10+00:00,osm_sites
+https://ariagelateria.it,ariagelateria.it,Aria Gelateria,osm:node/13968435502,read,,1,0,2026-12-19T22:36:11+00:00,osm_sites
+https://www.damarcolino.it/,www.damarcolino.it,Da Marcolino Pizza Gourmet,osm:node/13895518801,read,,1,0,2026-12-19T22:36:11+00:00,osm_sites
+https://housejia.it,housejia.it,House Jia,osm:node/14000829601,read,,4,4,2026-12-19T22:36:11+00:00,osm_sites
+https://www.pasticceriarugantino.it/,www.pasticceriarugantino.it,Caffè Rugantino,osm:node/13644836718,read,,1,0,2026-12-19T22:36:11+00:00,osm_sites
+http://www.ristoranteilgattoelavolpe.it,www.ristoranteilgattoelavolpe.it,Il Gatto & la Volpe,osm:node/14017852779,read,,4,1,2026-12-19T22:36:11+00:00,osm_sites
+https://www.ristorantecolapasta.it/,www.ristorantecolapasta.it,Colapasta,osm:node/12029260016,read,,3,0,2026-12-19T22:36:06+00:00,osm_sites
+https://antonelli-coffeepub.eatbu.com/?lang=it,antonelli-coffeepub.eatbu.com,Antonelli Coffee&Pub,osm:node/14092113189,read,,1,1,2026-12-19T22:36:12+00:00,osm_sites
+https://www.bowietorino.it/,www.bowietorino.it,Bowie,osm:node/13534181456,read,,3,0,2026-12-19T22:36:10+00:00,osm_sites
+https://shoro.it,shoro.it,Shoro Italian Open Sushi - Torino,osm:node/14028571102,read,,3,0,2026-12-19T22:36:12+00:00,osm_sites
+https://www.sushimiyo.com/,www.sushimiyo.com,Miyo Sushi,osm:node/10062315119,failed,Official website request timed out.,0,0,2026-12-19T22:36:04+00:00,osm_sites
+https://pizza-e-via.it/,pizza-e-via.it,Pizza E Via,osm:node/14136586493,read,,1,2,2026-12-19T22:36:12+00:00,osm_sites
+https://prenotazioni.cooperto.it/in/4e957809-a8b3-4f,prenotazioni.cooperto.it,Sasaki Ramen Izakaya,osm:node/13982240102,read,,1,0,2026-12-19T22:36:11+00:00,osm_sites
+http://www.berberepizzeria.it,www.berberepizzeria.it,Berberè,osm:node/14248215883,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:13+00:00,osm_sites
+https://rossburger.it/,rossburger.it,Ross Burger,osm:node/14209777712,disallowed_by_robots,,0,0,2026-12-19T22:36:13+00:00,osm_sites
+https://www.torteriaolsen.it/,www.torteriaolsen.it,Torteria Olsen,osm:node/11558082737,read,,4,8,2026-12-19T22:36:01+00:00,osm_sites
+https://ducciostreetfood.com/,ducciostreetfood.com,Duccio Smash Meat Sushi,osm:node/14247820890,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:13+00:00,osm_sites
+https://www.ilmannarino.it/ristoranti/torino-via-della-rocca-4/,www.ilmannarino.it,Il Mannarino della Rocca,osm:node/14060785316,read,,4,6,2026-12-19T22:36:12+00:00,osm_sites
+https://www.osteriarabezzana.it/,www.osteriarabezzana.it,Osteria Rabezzana,osm:node/13345116386,read,,4,0,2026-12-19T22:36:09+00:00,osm_sites
+https://dawattorino.it/,dawattorino.it,Dawat,osm:node/12365935635,read,,4,9,2026-12-19T22:36:08+00:00,osm_sites
+http://www.boccaccio80.com/,www.boccaccio80.com,Boccaccio 80,osm:node/14144058808,read,,3,2,2026-12-19T22:36:12+00:00,osm_sites
+https://www.garisushitorino.com/,www.garisushitorino.com,Gari Sushi in Turin,osm:node/14041381308,read,,1,0,2026-12-19T22:36:12+00:00,osm_sites
+https://www.garisushitorino.com,www.garisushitorino.com,Gari Sushi in Turin,osm:node/14058842302,read,,1,0,2026-12-19T22:36:13+00:00,osm_sites
+https://bellambrianacollegno.it/,bellambrianacollegno.it,Pizzeria Bella'Mbriana,osm:node/12029209966,read,,1,0,2026-12-19T22:36:14+00:00,osm_sites
+https://www.linopassamilvino.it,www.linopassamilvino.it,Linopassamilvino,osm:node/14235420711,read,,4,1,2026-12-19T22:36:13+00:00,osm_sites
+https://muse.ai/s/pizzeria-madama-100-ordini-xexp6tuxyxwxr7p4/ZmRQMdWtT78Bb8nTi7oDHC7Zb2I0VdzC6hICHGBSvEQ,muse.ai,Pizzeria Madama 100,osm:node/14489463060,disallowed_by_robots,,0,0,2026-12-19T22:36:14+00:00,osm_sites
+https://unagemma.it/torino/,unagemma.it,Una gemma,osm:node/13665437713,read,,3,9,2026-12-19T22:36:10+00:00,osm_sites
+https://wellnessathleticvillage.it/nutrition-village/ristorante-che-bonta/,wellnessathleticvillage.it,Nutrition Village,osm:node/14399150503,read,,2,0,2026-12-19T22:36:14+00:00,osm_sites
+https://jbburger.com/,jbburger.com,JB Burger,osm:node/14166230780,read,,1,2,2026-12-19T22:36:14+00:00,osm_sites
+https://www.vecchiaeuropa.it,www.vecchiaeuropa.it,La Vecchia Europa,osm:way/190470221,read,,1,0,2026-12-19T22:36:14+00:00,osm_sites
+https://ristorantevittoriatorino.it/,ristorantevittoriatorino.it,Ristorante Vittoria,osm:node/13533293064,read,,4,0,2026-12-19T22:36:13+00:00,osm_sites
+https://dademir.it/,dademir.it,Da Demir,osm:way/294970304,read,,2,0,2026-12-19T22:36:15+00:00,osm_sites
+https://dademir.it/,dademir.it,Da Demir,osm:way/451196254,read,,2,0,2026-12-19T22:36:15+00:00,osm_sites
+https://www.hotelgalant.it/,www.hotelgalant.it,Galant Hotel Turin,osm:way/173284079,read,,3,0,2026-12-19T22:36:14+00:00,osm_sites
+https://www.pizzeriaisolitiignoti.com/,www.pizzeriaisolitiignoti.com,I Soliti Ignoti,osm:way/731935822,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:15+00:00,osm_sites
+https://www.ristorantepescetorino.net/,www.ristorantepescetorino.net,La Luna e I Falò,osm:way/1057361452,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:15+00:00,osm_sites
+https://www.pasticceriaracca.it/,www.pasticceriaracca.it,Pasticceria Racca,osm:way/336668324,read,,2,0,2026-12-19T22:36:15+00:00,osm_sites
+http://www.ohmiobio.it/,www.ohmiobio.it,Oh! mioBio,osm:node/9935363867,read,,4,3,2026-12-19T22:35:58+00:00,osm_sites
+https://www.ucicinemas.it/,www.ucicinemas.it,UCI Cinemas,osm:node/262100274,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:16+00:00,osm_sites
+https://www.ucicinemas.it/,www.ucicinemas.it,UCI,osm:node/1172116311,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:16+00:00,osm_sites
+https://www.bluhoteltorino.it/ita/hotel-collegno-3stelle.html,www.bluhoteltorino.it,La Rosa Blu,osm:way/1446463583,read,,1,0,2026-12-19T22:36:15+00:00,osm_sites
+https://www.bluhoteltorino.it/ita/hotel-collegno.php,www.bluhoteltorino.it,Blue Hotel,osm:way/1446463584,read,,1,0,2026-12-19T22:36:16+00:00,osm_sites
+https://www.viabaltea.it/,www.viabaltea.it,Via Baltea - Laboratori di Barriera,osm:way/694986240,read,,3,2,2026-12-19T22:36:15+00:00,osm_sites
+https://www.teatrocolosseo.it/,www.teatrocolosseo.it,Teatro Colosseo,osm:node/596529626,read,,1,0,2026-12-19T22:36:16+00:00,osm_sites
+https://www.lortogiasalsamentario.it,www.lortogiasalsamentario.it,L'Orto Già Salsamentario - Ristorante Vegetale Plant-Based,osm:node/13299947601,read,,4,2,2026-12-19T22:36:16+00:00,osm_sites
+https://www.circuitograntorino.com/,www.circuitograntorino.com,Greenwich Village,osm:node/248787330,read,,1,0,2026-12-19T22:36:16+00:00,osm_sites
+https://www.circuitograntorino.com/,www.circuitograntorino.com,Blue Torino,osm:node/1467593792,read,,1,0,2026-12-19T22:36:16+00:00,osm_sites
+https://www.circuitograntorino.com/,www.circuitograntorino.com,Classico,osm:node/3284942161,read,,1,0,2026-12-19T22:36:16+00:00,osm_sites
+https://galferbistrot.it/,galferbistrot.it,Galfer Bistrot & Café,osm:node/13596321735,read,,2,0,2026-12-19T22:36:15+00:00,osm_sites
+https://www.lentinis.it/,www.lentinis.it,Lentini's,osm:way/464132576,read,,3,0,2026-12-19T22:36:15+00:00,osm_sites
+http://www.cafeneruda.org/,www.cafeneruda.org,Cafè Neruda,osm:node/1464809930,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:16+00:00,osm_sites
+https://www.ortigenerali.it/il-chiosco/,www.ortigenerali.it,Il Chiosco,osm:way/482018642,read,,2,2,2026-12-19T22:36:15+00:00,osm_sites
+https://www.marechiaroristorante.it/,www.marechiaroristorante.it,Marechiaro,osm:node/14185350803,read,,2,0,2026-12-19T22:36:15+00:00,osm_sites
+https://rivoglio.com/,rivoglio.com,Rivoglio,osm:way/832524044,read,,3,0,2026-12-19T22:36:15+00:00,osm_sites
+http://www.ddrtorino.com/,www.ddrtorino.com,DDR,osm:node/3224067524,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:17+00:00,osm_sites
+http://www.teatrolandia.it/,www.teatrolandia.it,Teatrandolandia srl,osm:node/3346554129,read,,1,0,2026-12-19T22:36:18+00:00,osm_sites
+https://www.torinospettacoli.com/wordpress/?page_id=690,www.torinospettacoli.com,Teatro Erba,osm:node/3079692473,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:36:18+00:00,osm_sites
+http://sirfrancisdrake.it/,sirfrancisdrake.it,Sir Francis Drake,osm:node/2810028759,read,,1,0,2026-12-19T22:36:17+00:00,osm_sites
+https://fsrr.org/,fsrr.org,Fondazione Sandretto Re Rebaudengo,osm:node/1783770816,read,,4,1,2026-12-19T22:36:18+00:00,osm_sites
+https://www.teatrodellacaduta.org/,www.teatrodellacaduta.org,Teatro della Caduta,osm:node/3352056176,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:18+00:00,osm_sites
+https://www.teatrodellacaduta.org/,www.teatrodellacaduta.org,Caffè della Caduta,osm:node/3352071960,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:18+00:00,osm_sites
+https://www.teatrogiuliadibarolo.com/,www.teatrogiuliadibarolo.com,Teatro Giulia di Barolo,osm:node/3352061372,read,,1,0,2026-12-19T22:36:18+00:00,osm_sites
+https://www.nurahcafe.it/,www.nurahcafe.it,Nurah Café,osm:node/3346661134,read,,2,0,2026-12-19T22:36:18+00:00,osm_sites
+http://www.caffevillareale.it,www.caffevillareale.it,Caffè Villa Reale,osm:node/3678027962,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:18+00:00,osm_sites
+https://pizzeriascaccomattovenaria.it/,pizzeriascaccomattovenaria.it,Pizzeria Scaccomatto,osm:node/14287405301,read,,3,4,2026-12-19T22:36:18+00:00,osm_sites
+https://www.babiloniatorino.com/,www.babiloniatorino.com,Night Club Babilonia,osm:node/3773222126,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:19+00:00,osm_sites
+https://www.cab41.it/,www.cab41.it,Cab41,osm:node/3594109640,read,,1,0,2026-12-19T22:36:19+00:00,osm_sites
+http://www.ambharabar.it/,www.ambharabar.it,Ambhara Bar,osm:node/3888902054,disallowed_by_robots,,0,0,2026-12-19T22:36:19+00:00,osm_sites
+https://www.garageclub.it/,www.garageclub.it,Garage Club,osm:node/2016414027,read,,2,0,2026-12-19T22:36:18+00:00,osm_sites
+https://margotorino.com,margotorino.com,Margò,osm:node/306553710,failed,Official website request failed.,0,0,2026-12-19T22:36:19+00:00,osm_sites
+https://www.birrificiotorino.com/,www.birrificiotorino.com,Birrificio Torino,osm:node/1234453071,read,,2,0,2026-12-19T22:36:17+00:00,osm_sites
+http://caffe-up.it,caffe-up.it,Hermitage Bistrot,osm:node/4557109528,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:19+00:00,osm_sites
+https://www.caffebasaglia.org/,www.caffebasaglia.org,Caffè Basaglia,osm:node/4083062699,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:19+00:00,osm_sites
+https://www.circolobloom.org/,www.circolobloom.org,Circolo Bloom,osm:node/4160817565,read,,1,0,2026-12-19T22:36:19+00:00,osm_sites
+https://www.thehustler.it/,www.thehustler.it,the Hustler,osm:node/4083783026,failed,Official website request failed.,0,0,2026-12-19T22:36:19+00:00,osm_sites
+https://www.lescalierpecetto.com/,www.lescalierpecetto.com,Ristorante Pizzeria L'Escalier,osm:way/701032788,failed,Official website request failed.,0,0,2026-12-19T22:36:17+00:00,osm_sites
+https://deamicisartbistrot.com/,deamicisartbistrot.com,De Amicis,osm:way/494676504,read,,3,3,2026-12-19T22:36:18+00:00,osm_sites
+https://kirihanaizakayatorino.it,kirihanaizakayatorino.it,Kiri Hana Izakaya,osm:node/14028537602,read,,1,0,2026-12-19T22:36:17+00:00,osm_sites
+http://www.birreriarol.it/,www.birreriarol.it,Rol,osm:node/4734594014,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:20+00:00,osm_sites
+https://www.re-sole.org/,www.re-sole.org,Re Sole,osm:node/4735056440,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:20+00:00,osm_sites
+https://www.cineteatrobaretti.it/,www.cineteatrobaretti.it,Cine Teatro Baretti,osm:node/2455133839,read,,2,0,2026-12-19T22:36:18+00:00,osm_sites
+http://www.cafebloom.it,www.cafebloom.it,Bloom café,osm:node/4733524463,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:36:20+00:00,osm_sites
+https://www.ilpalcoscenico.eu/,www.ilpalcoscenico.eu,"Il palcoscenico ""piccolo teatro""",osm:node/4583864784,read,,1,0,2026-12-19T22:36:20+00:00,osm_sites
+https://www.centrocongressilingotto.it/,www.centrocongressilingotto.it,Auditorium Gianni Agnelli,osm:node/4509391767,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:36:21+00:00,osm_sites
+https://tiffanyloungebar.it/,tiffanyloungebar.it,Tiffany,osm:node/4735666675,disallowed_by_robots,,0,0,2026-12-19T22:36:21+00:00,osm_sites
+https://ristorantehome.it/,ristorantehome.it,Home Family Restaurant,osm:way/1554860467,read,,4,0,2026-12-19T22:36:16+00:00,osm_sites
+https://jumping-jester-torino.web.app/,jumping-jester-torino.web.app,Jumping Jester,osm:node/4736055639,read,,1,0,2026-12-19T22:36:21+00:00,osm_sites
+http://www.cornerhouse.it/,www.cornerhouse.it,Corner House,osm:node/4690969018,read,,1,0,2026-12-19T22:36:20+00:00,osm_sites
+https://skjuma.com/,skjuma.com,Skjuma,osm:node/4736078515,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:21+00:00,osm_sites
+https://magiclair.it/,magiclair.it,Magic Lair,osm:node/4736084304,read,,1,0,2026-12-19T22:36:21+00:00,osm_sites
+https://barcavour.com/,barcavour.com,Bar Cavour,osm:node/4736052792,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:21+00:00,osm_sites
+https://www.lanificiosansalvatore.it/,www.lanificiosansalvatore.it,Lanificio San Salvatore,osm:node/4735826316,read,,2,2,2026-12-19T22:36:21+00:00,osm_sites
+https://robertomiranti.it/,robertomiranti.it,Pasticceria Caffetteria Orsucci,osm:node/13987950601,read,,2,0,2026-12-19T22:36:11+00:00,osm_sites
+https://caffetteria-sul-po.business.site/,caffetteria-sul-po.business.site,Caffetteria sul Po,osm:node/6137805469,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:36:22+00:00,osm_sites
+https://www.ladivinacommedia.eu/,www.ladivinacommedia.eu,La Divina Commedia,osm:node/1391284781,read,,4,0,2026-12-19T22:36:18+00:00,osm_sites
+https://www.blahblahtorino.com,www.blahblahtorino.com,Blah Blah,osm:node/5117627166,read,,2,0,2026-12-19T22:36:22+00:00,osm_sites
+https://santarita.exmahalo.it,santarita.exmahalo.it,ExMahalo Santa Rita,osm:node/13969366203,read,,4,0,2026-12-19T22:36:12+00:00,osm_sites
+https://floratorino.com,floratorino.com,Flora,osm:node/9101869033,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:23+00:00,osm_sites
+https://www.barbillar.com/,www.barbillar.com,Barbillar,osm:node/7535326651,read,,1,0,2026-12-19T22:36:23+00:00,osm_sites
+https://www.antoniochiodilatini.com/ristorante/,www.antoniochiodilatini.com,Antonio Chiodi Latini,osm:node/13695523656,read,,2,0,2026-12-19T22:36:22+00:00,osm_sites
+http://www.lacasadeldemone.com,www.lacasadeldemone.com,La casa del demone,osm:node/3766235167,failed,Official website request failed.,0,0,2026-12-19T22:36:21+00:00,osm_sites
+https://www.polodel900.it/,www.polodel900.it,Polo del '900,osm:node/6380636175,read,,2,0,2026-12-19T22:36:22+00:00,osm_sites
+http://www.sixnationspub.it,www.sixnationspub.it,Six Nations Murphy’s Pub,osm:node/6740134259,read,,3,0,2026-12-19T22:36:23+00:00,osm_sites
+https://www.corsoparigi.com/,www.corsoparigi.com,Corso Parigi Associazione di Promozione Sociale,osm:node/9631712044,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:36:23+00:00,osm_sites
+https://www.camia.it/,www.camia.it,Ca' Mia,osm:relation/6692855,read,,4,0,2026-12-19T22:36:17+00:00,osm_sites
+https://www.officinecaos.net/,www.officinecaos.net,Officine CAOS - Stalker Teatro,osm:node/7178126065,read,,1,0,2026-12-19T22:36:23+00:00,osm_sites
+https://www.lasantatorino.it/,www.lasantatorino.it,La Santa Wine & Spirits,osm:node/9680161617,read,,1,0,2026-12-19T22:36:23+00:00,osm_sites
+http://www.cheersbirreriagourmet.it/,www.cheersbirreriagourmet.it,Cheers Birreria Gourmet,osm:node/14142368782,read,,1,0,2026-12-19T22:36:23+00:00,osm_sites
+https://www.birrificiolapiazza.com/,www.birrificiolapiazza.com,Birrificio La Piazza,osm:node/5257878293,read,,4,8,2026-12-19T22:36:22+00:00,osm_sites
+https://www.cicchet-to.it,www.cicchet-to.it,CICCHET-TO Dream,osm:node/10841942397,failed,Official website request failed.,0,0,2026-12-19T22:36:24+00:00,osm_sites
+https://www.lamolepub.it/,www.lamolepub.it,La Mole Pub,osm:node/11283291611,read,,1,0,2026-12-19T22:36:24+00:00,osm_sites
+https://www.fondazione107.it/,www.fondazione107.it,Fondazione 107,osm:node/6435509469,read,,2,0,2026-12-19T22:36:22+00:00,osm_sites
+https://www.birrificiosanpaolo.it/,www.birrificiosanpaolo.it,Birrificio San Paolo,osm:node/1739196541,read,,4,0,2026-12-19T22:36:22+00:00,osm_sites
+https://shoretorino.it/,shoretorino.it,Shore,osm:node/4736083899,read,,2,1,2026-12-19T22:36:23+00:00,osm_sites
+https://www.tauer-to.it/,www.tauer-to.it,Tauer Bakery,osm:node/4519719635,read,,4,12,2026-12-19T22:36:20+00:00,osm_sites
+https://thebeachmurazzi.it/,thebeachmurazzi.it,TheBeach,osm:node/4735867714,read,,4,0,2026-12-19T22:36:21+00:00,osm_sites
+https://www.scuolamaigret.com/,www.scuolamaigret.com,Associazione Maigret&Magritte,osm:node/11642490526,read,,3,0,2026-12-19T22:36:25+00:00,osm_sites
+https://www.hum.us,www.hum.us,Hum.us,osm:node/12415652320,read,,1,0,2026-12-19T22:36:25+00:00,osm_sites
+https://www.milktorino.com/,www.milktorino.com,Milk,osm:node/10066775918,read,,1,0,2026-12-19T22:36:25+00:00,osm_sites
+https://www.teatrofisico.com/,www.teatrofisico.com,Atelier Teatro Fisico Philip Radice,osm:node/12766182104,read,,4,0,2026-12-19T22:36:25+00:00,osm_sites
+https://www.cap10100.com/,www.cap10100.com,CAP10100,osm:node/10860421818,read,,4,0,2026-12-19T22:36:24+00:00,osm_sites
+https://wellnesscreative.it,wellnesscreative.it,Wellness Creative,osm:node/12989494430,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:26+00:00,osm_sites
+https://adelaide.superbexperience.com/,adelaide.superbexperience.com,Adelaide! Bottega Bar,osm:node/13555975291,read,,1,0,2026-12-19T22:36:26+00:00,osm_sites
+https://www.ilpeccatopubkaraoke.it/,www.ilpeccatopubkaraoke.it,Il peccato,osm:node/9933713554,read,,3,5,2026-12-19T22:36:23+00:00,osm_sites
+https://www.stmartinpub.com/,www.stmartinpub.com,St. Martin,osm:node/1390037905,read,,3,3,2026-12-19T22:36:21+00:00,osm_sites
+https://www.circolodeldesign.it,www.circolodeldesign.it,Circolo del Design,osm:node/12278721279,read,,3,0,2026-12-19T22:36:25+00:00,osm_sites
+https://www.inalpiarena.it,www.inalpiarena.it,Inalpi Arena,osm:way/41753512,read,,1,0,2026-12-19T22:36:26+00:00,osm_sites
+https://teatrovaldocco.it,teatrovaldocco.it,Teatro Grande Valdocco,osm:node/13344270958,read,,2,0,2026-12-19T22:36:26+00:00,osm_sites
+https://www.multisalareposi.it/,www.multisalareposi.it,Multisala Reposi,osm:way/191213696,read,,1,0,2026-12-19T22:36:27+00:00,osm_sites
+https://www.idealcityplex.it/,www.idealcityplex.it,Ideal Cityplex,osm:way/300294210,read,,1,0,2026-12-19T22:36:27+00:00,osm_sites
+https://www.pubjohnlennontorino.com/,www.pubjohnlennontorino.com,John Lennon's Pub,osm:node/3484016351,read,,3,0,2026-12-19T22:36:19+00:00,osm_sites
+https://cinemacentrale.wordpress.com/,cinemacentrale.wordpress.com,Cinema Centrale Arthouse,osm:way/322904675,read,,1,0,2026-12-19T22:36:27+00:00,osm_sites
+https://www.teatrodellaconcordia.it/,www.teatrodellaconcordia.it,Teatro della Concordia,osm:way/159512414,read,,3,1,2026-12-19T22:36:26+00:00,osm_sites
+https://www.cinemamassimotorino.it/,www.cinemamassimotorino.it,Cinema Massimo,osm:way/192089073,read,,4,1,2026-12-19T22:36:27+00:00,osm_sites
+https://www.gorillabar.it/,www.gorillabar.it,Gorilla,osm:node/11984505562,read,,3,2,2026-12-19T22:36:25+00:00,osm_sites
+https://museoegizio.it/,museoegizio.it,Museo Egizio,osm:node/246516587,disallowed_by_robots,,0,0,2026-12-19T22:36:28+00:00,osm_sites
+https://fratellimarxcinema.wordpress.com/,fratellimarxcinema.wordpress.com,Fratelli Marx,osm:way/322909623,read,,2,0,2026-12-19T22:36:27+00:00,osm_sites
+https://www.lavanderiaavapore.eu,www.lavanderiaavapore.eu,Lavanderia a Vapore,osm:node/9568850379,read,,2,0,2026-12-19T22:36:28+00:00,osm_sites
+http://www.orobirra.it,www.orobirra.it,Oro Birra,osm:node/4735870578,read,,3,0,2026-12-19T22:36:24+00:00,osm_sites
+https://hiroshimamonamour.org/,hiroshimamonamour.org,Hiroshima Mon Amour,osm:way/968723598,read,,4,0,2026-12-19T22:36:27+00:00,osm_sites
+https://www.museireali.beniculturali.it,www.museireali.beniculturali.it,Armeria Reale,osm:node/248771289,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:28+00:00,osm_sites
+https://www.museireali.beniculturali.it/palazzo-reale/,www.museireali.beniculturali.it,Palazzo Reale,osm:relation/2396528,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:28+00:00,osm_sites
+http://www.cpgtorino.it/,www.cpgtorino.it,Centro Protagonismo Giovanile,osm:way/404362883,read,,3,0,2026-12-19T22:36:27+00:00,osm_sites
+https://www.museorisorgimentotorino.it/,www.museorisorgimentotorino.it,Museo nazionale del Risorgimento italiano,osm:node/246643344,read,,4,4,2026-12-19T22:36:28+00:00,osm_sites
+https://www.maotorino.it/it,www.maotorino.it,MAO Museo di Arte Orientale,osm:node/1628071063,disallowed_by_robots,,0,0,2026-12-19T22:36:29+00:00,osm_sites
+https://www.fondazionemerz.org/,www.fondazionemerz.org,Fondazione Merz,osm:way/182886373,read,,4,3,2026-12-19T22:36:27+00:00,osm_sites
+https://www.casafools.it/,www.casafools.it,Casa Fools,osm:node/11246324561,read,,3,1,2026-12-19T22:36:26+00:00,osm_sites
+http://www.2giardini.it,www.2giardini.it,Due Giardini,osm:way/466891671,read,,1,0,2026-12-19T22:36:27+00:00,osm_sites
+http://www.siriobar.it/,www.siriobar.it,Bar interno Sirio,osm:node/12814478305,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:29+00:00,osm_sites
+https://www.palazzomadamatorino.it/it,www.palazzomadamatorino.it,Museo Civico d'Arte Antica,osm:node/2177769729,disallowed_by_robots,,0,0,2026-12-19T22:36:29+00:00,osm_sites
+https://www.palazzomadamatorino.it/it,www.palazzomadamatorino.it,Palazzo Madama,osm:way/154342592,disallowed_by_robots,,0,0,2026-12-19T22:36:29+00:00,osm_sites
+https://magazzinosulpo.com/,magazzinosulpo.com,Magazzino sul Po,osm:node/12848984268,read,,4,1,2026-12-19T22:36:25+00:00,osm_sites
+https://bereintipografia.it,bereintipografia.it,Bere In Tipografia,osm:node/10690639561,read,,1,0,2026-12-19T22:36:28+00:00,osm_sites
+https://www.rai.it/museoradiotv/,www.rai.it,Museo della Radio e della Televisione,osm:node/2026479833,read,,4,0,2026-12-19T22:36:29+00:00,osm_sites
+https://www.comune.pecetto.to.it/it-it/vivere-il-comune/cosa-vedere/bric-san-viter-43536-1-a26fc15a492ffa56493f412144555e1d,www.comune.pecetto.to.it,Bric San Viter,osm:node/1983089822,read,,3,0,2026-12-19T22:36:29+00:00,osm_sites
+https://www.presepiomeccanico.com/,www.presepiomeccanico.com,Presepio Meccanico,osm:node/3898754191,read,,1,0,2026-12-19T22:36:30+00:00,osm_sites
+https://mrsntorino.it/,mrsntorino.it,Museo Regionale di Scienze Naturali,osm:node/1333701144,read,,4,0,2026-12-19T22:36:29+00:00,osm_sites
+https://www.teatroregio.torino.it/,www.teatroregio.torino.it,Teatro Regio,osm:way/111499553,read,,4,0,2026-12-19T22:36:26+00:00,osm_sites
+http://museoanatomia.unito.it/index.php/it/#,museoanatomia.unito.it,"Museo di Anatomia Umana ""Luigi Rolando""",osm:node/2981060587,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:36:29+00:00,osm_sites
+https://www.comune.moncalieri.to.it/biblio/,www.comune.moncalieri.to.it,Biblioteca civica Antonio Arduino,osm:node/4604602038,disallowed_by_robots,,0,0,2026-12-19T22:36:30+00:00,osm_sites
+https://www.spazio211.com/,www.spazio211.com,sPAZIO211,osm:way/996080976,read,,4,1,2026-12-19T22:36:28+00:00,osm_sites
+https://www.museocinema.it/,www.museocinema.it,Mole Antonelliana,osm:node/1370040611,read,,4,4,2026-12-19T22:36:29+00:00,osm_sites
+https://www.museocinema.it/it,www.museocinema.it,Museo Nazionale del Cinema,osm:node/2026479832,read,,4,4,2026-12-19T22:36:30+00:00,osm_sites
+https://tonohifi.com/,tonohifi.com,TONO Birreria Metzger,osm:node/12001151299,read,,4,3,2026-12-19T22:36:29+00:00,osm_sites
+http://www.museodellafrutta.it,www.museodellafrutta.it,Museo della frutta,osm:node/5482049568,read,,3,0,2026-12-19T22:36:31+00:00,osm_sites
+https://www.turismotorino.org/,www.turismotorino.org,Torino - Ufficio del Turismo,osm:node/4596535000,read,,4,0,2026-12-19T22:36:30+00:00,osm_sites
+https://www.arteintorino.com/musei/borgo-medievale/la-rocca/,www.arteintorino.com,Rocca Medievale,osm:node/6425777001,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:36:31+00:00,osm_sites
+http://www.liceovalsalice.it,www.liceovalsalice.it,Museo di Storia Naturale di Valsalice,osm:node/6433935512,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:32+00:00,osm_sites
+https://www.museofaadibruno.it/,www.museofaadibruno.it,Museo Faà Di Bruno,osm:node/6433764792,read,,2,0,2026-12-19T22:36:32+00:00,osm_sites
+https://www.museodiocesanotorino.it/,www.museodiocesanotorino.it,Museo Diocesano di Torino,osm:node/6433944342,read,,1,0,2026-12-19T22:36:32+00:00,osm_sites
+https://www.museoarteurbana.it/,www.museoarteurbana.it,MAU - Museo d'Arte Urbana,osm:node/3338687283,read,,4,0,2026-12-19T22:36:29+00:00,osm_sites
+https://camera.to/,camera.to,Camera - Centro Italiano per la fotografia,osm:node/4397157196,read,,4,1,2026-12-19T22:36:30+00:00,osm_sites
+https://www.realemutua.it/scopri-reale-mutua/il-museo-storico,www.realemutua.it,Museo Storico Reale Mutua,osm:node/6432887576,read,,1,0,2026-12-19T22:36:32+00:00,osm_sites
+https://www.rossellipub.it/,www.rossellipub.it,Birreria Rosselli,osm:node/10270117696,read,,4,2,2026-12-19T22:36:27+00:00,osm_sites
+https://www.mufant.it,www.mufant.it,Museo del Fantastico e della Fantascienza,osm:node/6422388352,read,,2,0,2026-12-19T22:36:31+00:00,osm_sites
+https://www.fuoriluogo.org/,www.fuoriluogo.org,FuoriLuogo,osm:node/4734598127,read,,3,2,2026-12-19T22:36:32+00:00,osm_sites
+https://museocasadonbosco.org/,museocasadonbosco.org,Museo Casa Don Bosco,osm:node/9757285250,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:33+00:00,osm_sites
+https://www.museodiffusotorino.it/Home,www.museodiffusotorino.it,"Museo Diffuso della Resistenza, della Deportazione, della Guerra, dei Diritti e della Libertà",osm:node/6433974757,read,,4,0,2026-12-19T22:36:32+00:00,osm_sites
+https://www.fondazionetancredidibarolo.com/,www.fondazionetancredidibarolo.com,Museo della Scuola e del Libro per l’Infanzia,osm:node/6432637423,read,,4,2,2026-12-19T22:36:32+00:00,osm_sites
+http://www.officinadellascrittura.it,www.officinadellascrittura.it,Officina della Scrittura,osm:node/8857657513,read,,2,0,2026-12-19T22:36:33+00:00,osm_sites
+https://www.stellantisheritage.com/en-uk/heritage/places/heritage-hub/heritage-collection,www.stellantisheritage.com,Heritage Hub,osm:node/11364571608,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:33+00:00,osm_sites
+https://www.bem.unito.it/it,www.bem.unito.it,BEM (Biblioteca di Economia e Management),osm:node/10928794497,read,,3,0,2026-12-19T22:36:33+00:00,osm_sites
+https://www.bibliotecabobbio.unito.it/,www.bibliotecabobbio.unito.it,Polo bibliotecario Norberto Bobbio,osm:node/3345600834,read,,4,0,2026-12-19T22:36:29+00:00,osm_sites
+https://www.choco-story-torino.it/,www.choco-story-torino.it,Museo del cioccolato e del gianduja,osm:node/12072302022,read,,3,1,2026-12-19T22:36:33+00:00,osm_sites
+https://www.santagostinoaste.it/,www.santagostinoaste.it,Sant'Agostino Casa d'Aste,osm:node/8263621411,read,,2,0,2026-12-19T22:36:33+00:00,osm_sites
+https://www.marionettegrilli.it/,www.marionettegrilli.it,Museo delle marionette e dei burattini,osm:node/12413494664,read,,1,0,2026-12-19T22:36:34+00:00,osm_sites
+https://www.collezionegraziano.it/index.html,www.collezionegraziano.it,Museo del progresso - Collezione Graziano,osm:node/13849173399,read,,2,0,2026-12-19T22:36:34+00:00,osm_sites
+https://latteriabera.it/,latteriabera.it,Latteria Bera,osm:node/12943705318,read,,2,0,2026-12-19T22:36:34+00:00,osm_sites
+https://www.pinacotecalbertina.it/,www.pinacotecalbertina.it,Pinacoteca Albertina,osm:node/6431480861,read,,2,0,2026-12-19T22:36:32+00:00,osm_sites
+http://www.museoambiente.org/,www.museoambiente.org,A come Ambiente,osm:way/96139133,read,,1,0,2026-12-19T22:36:34+00:00,osm_sites
+https://www.valetorino.it/biblioteca-centrale/,www.valetorino.it,Biblioteca Centrale di Torino,osm:node/14465175179,read,,3,0,2026-12-19T22:36:34+00:00,osm_sites
+https://www.museodeltoro.it/,www.museodeltoro.it,Museo del Grande Torino e della Leggenda Granata,osm:node/4201161691,read,,3,0,2026-12-19T22:36:30+00:00,osm_sites
+https://www.gamtorino.it/it,www.gamtorino.it,Galleria civica d'Arte Moderna e Contemporanea,osm:way/123180294,disallowed_by_robots,,0,0,2026-12-19T22:36:35+00:00,osm_sites
+http://www.museoauto.it/website/it,www.museoauto.it,MAUTO Museo Nazionale dell'Automobile,osm:way/96185130,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:35+00:00,osm_sites
+https://ogrtorino.it/,ogrtorino.it,Officine Grandi Riparazioni,osm:way/108444147,read,,1,0,2026-12-19T22:36:35+00:00,osm_sites
+http://www.laboratoriocuriosita.it/,www.laboratoriocuriosita.it,Xké? Il laboratorio della curiosità,osm:way/318938052,failed,Official website request failed.,0,0,2026-12-19T22:36:35+00:00,osm_sites
+http://www.museodifisica.unito.it,www.museodifisica.unito.it,Museo di Fisica,osm:node/12393405666,failed,Official website request failed.,0,0,2026-12-19T22:36:35+00:00,osm_sites
+https://www.juventus.com/it/club/juventus-museum,www.juventus.com,Juventus Museum,osm:node/4456002089,read,,3,0,2026-12-19T22:36:30+00:00,osm_sites
+https://www.juventus.com/it//tickets/stadium-museum/juventus-museum-tickets.php,www.juventus.com,Juventus Museum,osm:node/6429836285,read,,4,3,2026-12-19T22:36:32+00:00,osm_sites
+https://www.juventus.com/it/allianz-stadium/,www.juventus.com,Allianz Stadium,osm:relation/1642536,read,,3,1,2026-12-19T22:36:34+00:00,osm_sites
+https://simondi.gallery,simondi.gallery,SimóndiI Gallery,osm:node/12989190717,read,,2,0,2026-12-19T22:36:34+00:00,osm_sites
+https://www.laconsolata.org/,www.laconsolata.org,Santuario della Consolata,osm:way/319283193,read,,3,0,2026-12-19T22:36:36+00:00,osm_sites
+https://www.museopietromicca.it/,www.museopietromicca.it,Museo Pietro Micca,osm:way/435784636,read,,1,0,2026-12-19T22:36:36+00:00,osm_sites
+http://spazioweb.esercito.difesa.it/siti_scuole/torino/ComandoSdAInternet/index.htm,spazioweb.esercito.difesa.it,Palazzo dell' Arsenale Militare,osm:relation/3988223,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:36+00:00,osm_sites
+https://www.basilicadisuperga.com/,www.basilicadisuperga.com,Basilica di Superga,osm:relation/13136043,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:36+00:00,osm_sites
+https://www.hilton.com/en/hotels/trntldi-doubletree-turin-lingotto/,www.hilton.com,DoubleTree by Hilton Turin Lingotto,osm:node/1172116298,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:36:37+00:00,osm_sites
+https://www.hilton.com/en/hotels/trnithi-hilton-turin-centre/,www.hilton.com,Hilton Turin Centre,osm:way/317843116,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:36:37+00:00,osm_sites
+http://www.art-to.it/,www.art-to.it,Art'Tò B&B,osm:node/1952401928,read,,1,0,2026-12-19T22:36:37+00:00,osm_sites
+https://www.hotelurbani.it,www.hotelurbani.it,Hotel Urbani,osm:node/1467593776,read,,1,0,2026-12-19T22:36:37+00:00,osm_sites
+http://www.hotelnizza.to.it/,www.hotelnizza.to.it,Hotel Nizza,osm:node/1466778761,read,,1,0,2026-12-19T22:36:37+00:00,osm_sites
+https://smiletreetorino.com/,smiletreetorino.com,Smile Tree,osm:node/5345204623,read,,3,4,2026-12-19T22:36:25+00:00,osm_sites
+https://www.museodelrisparmio.it/,www.museodelrisparmio.it,Museo del Risparmio,osm:node/6434268049,read,,4,0,2026-12-19T22:36:32+00:00,osm_sites
+http://www.adalesia.it/,www.adalesia.it,Hotel Adalesia,osm:node/2018203620,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:38+00:00,osm_sites
+https://granmogol.bqhotel.it/,granmogol.bqhotel.it,Best Quality Hotel Gran Mogol,osm:node/2018127892,read,,2,0,2026-12-19T22:36:37+00:00,osm_sites
+http://www.museolenuove.it,www.museolenuove.it,Museo del carcere Le Nuove,osm:way/397514864,read,,3,0,2026-12-19T22:36:36+00:00,osm_sites
+http://www.duomoditorino.com,www.duomoditorino.com,Cattedrale di San Giovanni Battista,osm:way/110679251,read,,2,0,2026-12-19T22:36:36+00:00,osm_sites
+http://www.astoriahotel.it/,www.astoriahotel.it,Astoria,osm:node/2018203630,read,,1,0,2026-12-19T22:36:38+00:00,osm_sites
+http://www.atahotels.it/concord,www.atahotels.it,Concord,osm:node/2027986204,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:36:38+00:00,osm_sites
+http://www.atahotels.it/principi-di-piemonte,www.atahotels.it,Principi di Piemonte,osm:way/191213695,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:36:38+00:00,osm_sites
+https://www.hotelitaliatorino.it,www.hotelitaliatorino.it,Hotel Italia,osm:node/2019632222,read,,1,0,2026-12-19T22:36:38+00:00,osm_sites
+http://www.hotelnapoleontorino.it/,www.hotelnapoleontorino.it,Hotel Napoleon,osm:node/2282545937,failed,Official website request failed.,0,0,2026-12-19T22:36:39+00:00,osm_sites
+https://www.hoteldockmilano.it/,www.hoteldockmilano.it,Dock Milano Hotel,osm:node/2269292778,failed,Official website request failed.,0,0,2026-12-19T22:36:39+00:00,osm_sites
+https://www.hotel-diplomatic.it/,www.hotel-diplomatic.it,Hotel Diplomatic,osm:node/2406157090,read,,1,1,2026-12-19T22:36:39+00:00,osm_sites
+https://www.arthotelolympic.com/,www.arthotelolympic.com,Art Hotel Olympic,osm:node/2023821128,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:39+00:00,osm_sites
+https://hotelbolognasrl.it,hotelbolognasrl.it,Hotel Bologna,osm:node/2406157085,read,,1,0,2026-12-19T22:36:39+00:00,osm_sites
+https://www.orologio-residence.com/,www.orologio-residence.com,Residence L'Orologio,osm:node/3147129932,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:40+00:00,osm_sites
+https://www.museofico.it/,www.museofico.it,Museo Ettore Fico,osm:node/4732591999,read,,3,0,2026-12-19T22:36:30+00:00,osm_sites
+https://www.lepetithotel.it/,www.lepetithotel.it,Le Petit Hotel,osm:node/2068685745,read,,1,0,2026-12-19T22:36:39+00:00,osm_sites
+https://www.hotelcrystalpalace.it,www.hotelcrystalpalace.it,Best Western Crystal Palace Hotel,osm:node/1466778770,read,,4,0,2026-12-19T22:36:38+00:00,osm_sites
+https://www.albergoserenella.com/,www.albergoserenella.com,Hotel Serenella,osm:node/3343556900,read,,1,0,2026-12-19T22:36:40+00:00,osm_sites
+http://www.bedandbnicosia.it/index.html,www.bedandbnicosia.it,B&B Nicosia Pelù,osm:node/3343602115,read,,2,0,2026-12-19T22:36:40+00:00,osm_sites
+http://bb500.org/,bb500.org,B&B 500,osm:node/3343615255,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:40+00:00,osm_sites
+https://www.tomato.to.it/,www.tomato.to.it,Tomato backpackers hotel,osm:node/2451472484,read,,1,0,2026-12-19T22:36:40+00:00,osm_sites
+http://residence-torino.com/#sthash.TUFeumWp.dpbs,residence-torino.com,Santa Giulia Art & Wine Residence,osm:node/3342123080,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:41+00:00,osm_sites
+https://www.bedandex.it/index.html,www.bedandex.it,BED and Ex,osm:node/3343638519,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:41+00:00,osm_sites
+http://www.hoteldeipittori.it/it/,www.hoteldeipittori.it,Hotel dei Pittori,osm:node/3342101811,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:36:40+00:00,osm_sites
+https://www.nh-hotels.com/hotel/nh-torino-centro,www.nh-hotels.com,NH Torino Centro,osm:node/2995014048,read,,4,0,2026-12-19T22:36:40+00:00,osm_sites
+https://www.nh-hotels.com/en/hotel/nh-torino-lingotto-congress,www.nh-hotels.com,Hotel NH Torino Lingotto Congress,osm:node/4563144395,read,,4,1,2026-12-19T22:36:40+00:00,osm_sites
+https://www.nh-hotels.com/hotel/nh-collection-torino-piazza-carlina,www.nh-hotels.com,NH Collection Piazza Carlina,osm:node/10095670172,read,,4,0,2026-12-19T22:36:40+00:00,osm_sites
+https://www.nh-hotels.com/en/hotel/nh-collection-torino-santo-stefano?utm_campaign=local-gmb&utm_medium=organic_search&utm_source=google_gmb,www.nh-hotels.com,NH Collection Torino Santo Stefano,osm:way/208631026,read,,4,0,2026-12-19T22:36:41+00:00,osm_sites
+http://www.bambooecohostel.it/,www.bambooecohostel.it,Bamboo Eco Hostel,osm:node/2333710817,read,,1,0,2026-12-19T22:36:39+00:00,osm_sites
+https://www.hoteltorinocentro.it,www.hoteltorinocentro.it,Hotel Residence Torino Centro,osm:node/3768610189,read,,1,0,2026-12-19T22:36:41+00:00,osm_sites
+https://www.sindone.it/,www.sindone.it,Museo Della Sindone,osm:node/4908362221,read,,1,0,2026-12-19T22:36:41+00:00,osm_sites
+http://www.vensi.it,www.vensi.it,Ven sì bed and breakfast,osm:node/3420009797,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:41+00:00,osm_sites
+https://www.hoteldamian.it/,www.hoteldamian.it,Hotel Damian,osm:node/4228352092,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:36:42+00:00,osm_sites
+https://www.casaromar.it/,www.casaromar.it,A Casa Romar,osm:node/2406157480,read,,2,3,2026-12-19T22:36:40+00:00,osm_sites
+https://www.residencetorino.it/,www.residencetorino.it,Residence Torino Uno,osm:node/4356610302,read,,1,0,2026-12-19T22:36:42+00:00,osm_sites
+http://www.hotelcristallotorino.com/,www.hotelcristallotorino.com,Hotel Cristallo,osm:node/4024277947,read,,4,0,2026-12-19T22:36:41+00:00,osm_sites
+https://ilmuseoimpossibile.it,ilmuseoimpossibile.it,Il museo Impossibile,osm:node/4736079916,read,,2,2,2026-12-19T22:36:42+00:00,osm_sites
+https://www.ordinemauriziano.it/palazzina-di-caccia-stupinigi,www.ordinemauriziano.it,Palazzina di Caccia Stupinigi,osm:way/140291012,read,,4,1,2026-12-19T22:36:35+00:00,osm_sites
+https://www.mupin.it,www.mupin.it,Museo Piemontese dell’Informatica,osm:node/6464687515,read,,4,0,2026-12-19T22:36:33+00:00,osm_sites
+https://www.hotelimperialtorino.com,www.hotelimperialtorino.com,Imperial,osm:node/4734140046,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:43+00:00,osm_sites
+https://www.politecnico.bqhotel.it/,www.politecnico.bqhotel.it,Best Quality Hotel Politecnico,osm:node/4734593863,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:43+00:00,osm_sites
+https://www.hotelmiramontitorino.it/,www.hotelmiramontitorino.it,Hotel Miramonti,osm:node/4732669102,read,,2,1,2026-12-19T22:36:43+00:00,osm_sites
+https://keluar.it/site/gestioni/open011/,keluar.it,open 011,osm:node/4359866939,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:36:43+00:00,osm_sites
+http://alexandra-torino.worhot.com/,alexandra-torino.worhot.com,Residenza universitaria Alexandra,osm:node/4733626816,read,,1,0,2026-12-19T22:36:43+00:00,osm_sites
+https://www.albergogenova.it/,www.albergogenova.it,Genova,osm:node/3395424958,read,,3,0,2026-12-19T22:36:42+00:00,osm_sites
+https://residencestar.com/ita/residence-torino.php,residencestar.com,Star Residence,osm:node/4734763093,read,,1,0,2026-12-19T22:36:43+00:00,osm_sites
+https://www.centrostoricofiat.com,www.centrostoricofiat.com,Centro Storico Fiat,osm:relation/19937306,read,,4,2,2026-12-19T22:36:41+00:00,osm_sites
+https://www.isleofskyepub.it/,www.isleofskyepub.it,The Isle of Skye,osm:node/4665090546,read,,4,0,2026-12-19T22:36:28+00:00,osm_sites
+https://www.hoteldoganavecchia.com,www.hoteldoganavecchia.com,Dogana Vecchia,osm:node/4736081793,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:44+00:00,osm_sites
+https://prolocorevigliasco.it/,prolocorevigliasco.it,Pro Loco Revigliasco T.se,osm:node/9646821747,read,,2,0,2026-12-19T22:36:35+00:00,osm_sites
+http://prolocorevigliasco.it/biblioteca/,prolocorevigliasco.it,Renato Turletti,osm:way/678560401,read,,2,0,2026-12-19T22:36:40+00:00,osm_sites
+https://www.hotelreytorino.it,www.hotelreytorino.it,Rey,osm:node/4733629892,read,,3,0,2026-12-19T22:36:43+00:00,osm_sites
+https://www.museomontagna.org/it/home/index.php,www.museomontagna.org,"Museo Nazionale della Montagna ""Duca degli Abruzzi""",osm:node/246443715,read,,2,0,2026-12-19T22:36:28+00:00,osm_sites
+https://basilicamariaausiliatrice.it/,basilicamariaausiliatrice.it,Basilica di Maria Ausiliatrice,osm:way/25298271,read,,4,1,2026-12-19T22:36:36+00:00,osm_sites
+https://www.duparcsuites.com/,www.duparcsuites.com,Duparc Suites,osm:node/4735804498,read,,1,1,2026-12-19T22:36:44+00:00,osm_sites
+http://www.beblearnelle.it,www.beblearnelle.it,B&B Le Arnelle,osm:node/5172626423,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:44+00:00,osm_sites
+https://www.extrato.it/interna.asp?id=121,www.extrato.it,Biglietteria autostazione corso Bolzano,osm:node/5085921639,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:36:44+00:00,osm_sites
+https://www.booking.com/hotel/it/cinema-loft.it.html,www.booking.com,Cinema loft,osm:node/7178158145,read,,1,0,2026-12-19T22:36:45+00:00,osm_sites
+https://www.hoteledentorino.it/,www.hoteledentorino.it,Eden,osm:node/7179316652,read,,1,0,2026-12-19T22:36:45+00:00,osm_sites
+https://www.hotelsangiors.it,www.hotelsangiors.it,San Giors,osm:node/8609961176,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:46+00:00,osm_sites
+https://www.ecoarthotel.it/,www.ecoarthotel.it,Eco Art Hotel Statuto,osm:node/7295232334,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:46+00:00,osm_sites
+http://www.hotelalpiresort.it/,www.hotelalpiresort.it,Hotel Alpi Resort,osm:node/5255625933,read,,3,0,2026-12-19T22:36:45+00:00,osm_sites
+https://www.ostellotorino.com/,www.ostellotorino.com,Ostello Torino,osm:node/4359242088,read,,4,1,2026-12-19T22:36:43+00:00,osm_sites
+https://www.torinotostay.it,www.torinotostay.it,TorinoToStay,osm:node/10246588198,read,,3,0,2026-12-19T22:36:46+00:00,osm_sites
+https://www.universohotel.it/,www.universohotel.it,Hotel Universo,osm:node/11917449835,read,,1,0,2026-12-19T22:36:46+00:00,osm_sites
+https://www.attichostel.it/,www.attichostel.it,Attic hostel,osm:node/4832828123,read,,1,1,2026-12-19T22:36:45+00:00,osm_sites
+https://www.planetarioditorino.it/,www.planetarioditorino.it,Infini TO - Planetario e Museo dell'Astronomia e dello Spazio,osm:way/189366133,disallowed_by_robots,,0,0,2026-12-19T22:36:47+00:00,osm_sites
+https://www.foresteriadegliartisti.it/,www.foresteriadegliartisti.it,Foresteria degli Artisti,osm:node/3343693053,read,,1,0,2026-12-19T22:36:43+00:00,osm_sites
+https://www.hoteluxor.it/,www.hoteluxor.it,Hotel Luxor,osm:node/5503404297,read,,3,0,2026-12-19T22:36:45+00:00,osm_sites
+http://residenzadelllopera.com,residenzadelllopera.com,Residenza dell’Opera,osm:node/13253779601,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:47+00:00,osm_sites
+http://ladimoradiartemide.it,ladimoradiartemide.it,La Dimora di Artemide,osm:node/8124124648,read,,1,0,2026-12-19T22:36:45+00:00,osm_sites
+https://www.hotelartuasolferino.it,www.hotelartuasolferino.it,Artua'  & Solferino,osm:node/12827909343,read,,1,0,2026-12-19T22:36:47+00:00,osm_sites
+https://www.hostelleriedugolf.it/,www.hostelleriedugolf.it,Hostellerie du Golf,osm:node/12625885822,read,,1,0,2026-12-19T22:36:47+00:00,osm_sites
+https://www.hotelcrimea.it/,www.hotelcrimea.it,Best Western Hotel Crimea,osm:node/7813945749,read,,3,0,2026-12-19T22:36:46+00:00,osm_sites
+https://www.hotelbostontorino.it,www.hotelbostontorino.it,Art Hotel Boston,osm:node/4735721050,read,,3,0,2026-12-19T22:36:44+00:00,osm_sites
+https://www.hotelfrejus.it,www.hotelfrejus.it,Hotel Frejus,osm:node/12029275133,read,,2,2,2026-12-19T22:36:47+00:00,osm_sites
+http://campusallamano.it,campusallamano.it,Campus Allamano,osm:node/14206550702,read,,4,0,2026-12-19T22:36:47+00:00,osm_sites
+https://www.lancaster.it,www.lancaster.it,Lancaster,osm:node/4735722501,failed,Official website returned HTTP 500.,0,0,2026-12-19T22:36:43+00:00,osm_sites
+https://museolombroso.unito.it/index.php/it/,museolombroso.unito.it,Museo di antropologia criminale Cesare Lombroso,osm:node/4219719436,read,,4,0,2026-12-19T22:36:41+00:00,osm_sites
+https://www.trnapt.com,www.trnapt.com,Torino Apartments,osm:node/14267069001,read,,1,0,2026-12-19T22:36:48+00:00,osm_sites
+http://camplus.it,camplus.it,Camplus MOI,osm:node/14206726301,read,,1,0,2026-12-19T22:36:48+00:00,osm_sites
+http://royalpalacesuites.com,royalpalacesuites.com,Royal Palace Luxury Suites,osm:node/14415461776,read,,1,0,2026-12-19T22:36:48+00:00,osm_sites
+http://www.parcoartevivente.it,www.parcoartevivente.it,PAV Parco Arte Vivente,osm:relation/1681502,read,,4,0,2026-12-19T22:36:40+00:00,osm_sites
+http://campusfontana.com,campusfontana.com,Campus Fontana,osm:node/14206643502,read,,1,0,2026-12-19T22:36:48+00:00,osm_sites
+http://www.hotelactorino.com,www.hotelactorino.com,AC Hotel Torino,osm:way/101510086,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:48+00:00,osm_sites
+https://anticatettoiaorologio.com/,anticatettoiaorologio.com,Mercato IV Alimentare,osm:way/81363862,failed,Official website blocks static retrieval (HTTP 403).,0,0,2026-12-19T22:36:48+00:00,osm_sites
+https://hotellibertytorino.com/,hotellibertytorino.com,Hotel Residence Liberty,osm:node/14031597644,read,,2,1,2026-12-19T22:36:47+00:00,osm_sites
+http://www.hotelpiccoloallamano.it,www.hotelpiccoloallamano.it,Piccolo Hotel,osm:way/174280862,failed,Official website request failed.,0,0,2026-12-19T22:36:49+00:00,osm_sites
+http://www.albergoguidoreni.com,www.albergoguidoreni.com,Residence Guido Reni,osm:way/202524021,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:49+00:00,osm_sites
+https://grandhotelsitea.it/,grandhotelsitea.it,Grand Hotel Sitea,osm:node/7177741266,read,,3,0,2026-12-19T22:36:45+00:00,osm_sites
+http://tulipinnturinsouth.com,tulipinnturinsouth.com,Tulip Inn Turin South Hotel,osm:way/186903526,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:36:49+00:00,osm_sites
+http://www.astonhotel.it/ita/camere.html,www.astonhotel.it,Aston,osm:way/219381815,read,,2,0,2026-12-19T22:36:49+00:00,osm_sites
+https://www.hotel-bb.com/it/hotel/torino.htm,www.hotel-bb.com,B&B Hotel Torino,osm:way/151354281,read,,4,2,2026-12-19T22:36:48+00:00,osm_sites
+https://www.torinoloft.com/,www.torinoloft.com,Torino Loft,osm:node/11810603473,read,,3,0,2026-12-19T22:36:46+00:00,osm_sites
+https://www.residenzadellealpi.it/,www.residenzadellealpi.it,Hotel delle Alpi,osm:way/254161686,read,,1,0,2026-12-19T22:36:50+00:00,osm_sites
+https://www.hoteltorinoportasusa.com,www.hoteltorinoportasusa.com,Hotel Torino Porta Susa,osm:node/9892131446,read,,2,0,2026-12-19T22:36:47+00:00,osm_sites
+http://www.thejulians.it,www.thejulians.it,The Julians,osm:way/348677034,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:36:50+00:00,osm_sites
+https://hotelcastellotorino.com/,hotelcastellotorino.com,Hotel Castello,osm:way/254099871,read,,2,0,2026-12-19T22:36:50+00:00,osm_sites
+https://casaganci.it/,casaganci.it,Casa Ganci,osm:node/4734596133,read,,3,0,2026-12-19T22:36:43+00:00,osm_sites
+https://www.hotelgrantorino.com/,www.hotelgrantorino.com,Hotel Gran Torino,osm:way/464139901,failed,Official website request failed.,0,0,2026-12-19T22:36:50+00:00,osm_sites
+https://www.hotelvictoria-torino.com/,www.hotelvictoria-torino.com,Hotel Victoria Torino,osm:way/304798243,read,,1,0,2026-12-19T22:36:50+00:00,osm_sites
+https://www.camplus.it/citta/torino/camplus-bernini/,www.camplus.it,Camplus Bernini,osm:way/956014371,read,,3,0,2026-12-19T22:36:51+00:00,osm_sites
+http://verdemattonecampus.eu,verdemattonecampus.eu,Verdemattone Campus,osm:node/14206551101,read,,2,0,2026-12-19T22:36:48+00:00,osm_sites
+https://www.jhotel.eu/,www.jhotel.eu,J hotel,osm:way/683232275,read,,3,1,2026-12-19T22:36:51+00:00,osm_sites
+https://www.hotelresidencesestriere.it/,www.hotelresidencesestriere.it,Hotel residence Sestriere,osm:way/1119338300,read,,2,0,2026-12-19T22:36:51+00:00,osm_sites
+http://www.parcosassihotel.com,www.parcosassihotel.com,Parco Sassi Hotel,osm:way/646794862,read,,2,0,2026-12-19T22:36:52+00:00,osm_sites
+http://santannahotel.it,santannahotel.it,Sant' Anna,osm:way/660545320,read,,1,0,2026-12-19T22:36:52+00:00,osm_sites
+https://valentinoduparc.cosigeniale.it/,valentinoduparc.cosigeniale.it,Hotel Valentino du Parc,osm:way/437476221,read,,1,0,2026-12-19T22:36:50+00:00,osm_sites
+http://www.ostelloalfieri.it/,www.ostelloalfieri.it,Ostello Alfieri 1,osm:way/1594345985,read,,4,0,2026-12-19T22:36:51+00:00,osm_sites
+https://www.ideahotel.it/,www.ideahotel.it,Idea Hotel Torino Mirafiori,osm:way/151406838,read,,2,0,2026-12-19T22:36:50+00:00,osm_sites
+https://www.hotelprincipidacaja.com/,www.hotelprincipidacaja.com,Hotel Principi d'Acaja,osm:way/341808894,failed,Official website request failed.,0,0,2026-12-19T22:36:52+00:00,osm_sites
+https://www.borgomedievaletorino.it/,www.borgomedievaletorino.it,Castello del Borgo Medioevale,osm:node/2012649764,read,,3,0,2026-12-19T22:36:46+00:00,osm_sites
+https://www.hotelastortorino.it/,www.hotelastortorino.it,Hotel Astor,osm:way/345602260,read,,1,0,2026-12-19T22:36:57+00:00,osm_sites
+https://www.anticodistretto.it/,www.anticodistretto.it,Albergo Antico Distretto,osm:node/11992847782,read,,2,0,2026-12-19T22:36:57+00:00,osm_sites
+https://hotelsitalian.com/,hotelsitalian.com,Balbis Choco Rooms,osm:node/11869387669,read,,1,0,2026-12-19T22:36:46+00:00,osm_sites
+https://www.meeting-service.it/ozanam-house/,www.meeting-service.it,Ozanam House - Collegio Universitario e Ostello;Hostel,osm:node/4359924508,failed,Official website request timed out.,0,0,2026-12-19T22:36:50+00:00,osm_sites
+https://www.hotelroyaltorino.it,www.hotelroyaltorino.it,Qualys Hotel Royal,osm:way/921849927,read,,1,0,2026-12-19T22:36:58+00:00,osm_sites
+https://polomusealepiemonte.beniculturali.it/index.php/musei-e-luoghi-della-cultura/palazzo-carignano/,polomusealepiemonte.beniculturali.it,Palazzo Carignano,osm:node/6432836094,failed,Official website request timed out.,0,0,2026-12-19T22:36:39+00:00,osm_sites
+https://polomusealepiemonte.beniculturali.it/index.php/musei-e-luoghi-della-cultura/villa-della-regina/,polomusealepiemonte.beniculturali.it,Villa della Regina,osm:way/77913399,failed,Official website request timed out.,0,0,2026-12-19T22:36:47+00:00,osm_sites
+https://polomusealepiemonte.beniculturali.it/index.php/musei-e-luoghi-della-cultura/palazzo-carignano/,polomusealepiemonte.beniculturali.it,Palazzo Carignano,osm:relation/10794761,failed,Official website request timed out.,0,0,2026-12-19T22:36:55+00:00,osm_sites
+https://cstudio.providencehouse.it/,cstudio.providencehouse.it,CStudio,osm:node/14206726601,failed,Official website request timed out.,0,0,2026-12-19T22:36:56+00:00,osm_sites
+https://www.cascinafossata.it/,www.cascinafossata.it,Cascina Fossata,osm:way/133393915,read,,4,2,2026-12-19T22:36:56+00:00,osm_sites
+https://horaskebab.com/,horaskebab.com,Horas,m:horas,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:37:32+00:00,second
+https://horaskebab.shop/,horaskebab.shop,Horas,m:horasshop,failed,Official website hostname could not be resolved.,0,0,2026-12-19T22:37:32+00:00,second
+https://www.maradeiboschi.com/,www.maradeiboschi.com,Mara dei Boschi,m:mara,failed,Official-site redirects must stay on the reviewed official domain.,0,0,2026-12-19T22:37:32+00:00,second
+https://dademir.it/,dademir.it,Da Demir,m:dademir,read,,2,0,2026-12-19T22:37:32+00:00,second
+https://www.belchicken.com/it/,www.belchicken.com,Belchicken,m:belchicken,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:37:32+00:00,second
+https://www.sgi-italia.org/,www.sgi-italia.org,Soka Gakkai,m:soka,read,,4,0,2026-12-19T22:37:32+00:00,second
+https://dawattorino.it/,dawattorino.it,Dawat,m:dawat,read,,4,9,2026-12-19T22:37:33+00:00,second
+https://www.daralhikma.it/alandalus/,www.daralhikma.it,Al Andalus,m:alandalus,failed,Official website returned HTTP 404.,0,0,2026-12-19T22:37:35+00:00,second
+https://dunkers.it/,dunkers.it,Dunkers,m:dunkers,failed,Official website request timed out.,0,0,2026-12-19T22:37:32+00:00,second
+https://www.gandhitorino.it/,www.gandhitorino.it,Gandhi,m:gandhi,read,,4,8,2026-12-19T22:37:33+00:00,second
+https://turismotorino.org/en/visit/events/a-qualcuno-piace-caldo,turismotorino.org,A qualcuno piace caldo,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/arturo-brachetti-solo-2026,turismotorino.org,Arturo Brachetti - Solo 2026,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/banksy-street-is-the-museum,turismotorino.org,Banksy. Street is the Museum,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/be-comics-be-games-be-xmas-2026,turismotorino.org,Be Comics! Be Games! Be XMAS! 2026,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/big-events/christmas-and-new-years-eve-in-torino,turismotorino.org,Christmas and New Year's Eve in Torino,,read,,1,0,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/big-events/christmas-and-new-years-eve-in-torino/christmas-events-in-the-province-of-torino,turismotorino.org,Christmas events in the province of Torino,,read,,1,0,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/big-events/christmas-and-new-years-eve-in-torino/christmas-events-in-torino,turismotorino.org,Christmas events in Torino,,read,,1,0,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/big-events/christmas-and-new-years-eve-in-torino/nativity-scenes-in-and-around-torino,turismotorino.org,Nativity scenes in and around Torino,,read,,1,0,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/big-events/nitto-atp-finals-2021-2025,turismotorino.org,Nitto ATP Finals Torino and Piedmont,,read,,1,0,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/cabaresque-show,turismotorino.org,Cabaresque show,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/cesana-torinese-is-hosting-clean-alp-archaeology-you-wouldn-t-expect,turismotorino.org,Cesana Torinese is hosting ‘Clean Alp: archaeology you wouldn’t expect’,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/christmas-evenings-at-the-reggia-2026,turismotorino.org,Christmas evenings at the Reggia 2026,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/christmas-is-royal-2026,turismotorino.org,Christmas is Royal 2026,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/christmas-village-in-turin-2026-27,turismotorino.org,Christmas Village in Turin 2026/27,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/fan-ho-il-maestro-della-fotografia-di-hong-kong,turismotorino.org,Fan Ho. Il maestro della fotografia di Hong Kong,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/forbici-follia-2026,turismotorino.org,Forbici follia 2026,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/free-ice-skating-at-the-pala-ghiaccio-tazzoli,turismotorino.org,Free ice skating at the Pala Ghiaccio Tazzoli,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/gabriele-basilico-paesaggio-industriale-olivetti,turismotorino.org,Gabriele Basilico: paesaggio industriale Olivetti,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/gigi-d-alessio-inalpi-arena-2026,turismotorino.org,Gigi D'Alessio - Inalpi Arena 2026,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/giorgio-de-chirico,turismotorino.org,Giorgio De Chirico,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/gran-panettone-2026,turismotorino.org,Gran Panettone 2026,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/guided-tours/royal-community-tour,turismotorino.org,Royal Community Tour™,,read,,1,0,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/guided-tours/royal-community-tour-venaria,turismotorino.org,Royal Community Tour Venaria,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/heroes-2026,turismotorino.org,Heroes 2026,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/il-volo-in-tour,turismotorino.org,Il Volo in tour,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/irama-in-concerto-2026,turismotorino.org,Irama in Concerto 2026,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/jingle-quartet-concert-to-mark-the-lighting-of-the-christmas-tree,turismotorino.org,Jingle Quartet. Concert to mark the lighting of the Christmas tree,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/l-enigma-del-sorriso-antonello-da-messina-tra-cefalu-e-torino,turismotorino.org,L'enigma del sorriso. Antonello da Messina tra Cefalù e Torino,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/la-nuova-stagione-del-teatro-sociale-2026-2027,turismotorino.org,La nuova stagione del Teatro Sociale 2026-2027,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/lightning-mc-queen-at-the-museum,turismotorino.org,Lightning McQueen at the Museum,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/luci-dartista,turismotorino.org,Luci d'Artista,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/marisa-merz-la-danza-delle-ore,turismotorino.org,Marisa Merz – La danza delle ore,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/natale-a-casa-cavour-mercatini-di-natale,turismotorino.org,Natale a Casa Cavour. Mercatini di Natale,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/natale-a-torino-2026-tutta-un-altra-luce,turismotorino.org,Natale a Torino 2026 - Tutta un'altra luce!,,read,,1,0,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/new-year-s-eve-in-torino-the-first-night-of-27,turismotorino.org,New Year’s Eve in Torino – The first night of ’27,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/ogr-pop-up-market-christmas-edition,turismotorino.org,OGR Pop-up Market - Christmas Edition,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/opening-of-the-torino-central-library,turismotorino.org,Opening of the Torino Central Library,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/roberto-capucci-vestire-le-muse,turismotorino.org,Roberto Capucci. Vestire le muse,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/song-dong-soul-out,turismotorino.org,Song Dong. Soul Out,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/sotto18-film-festival-2026,turismotorino.org,Sotto18+ Film Festival 2026,,read,,1,0,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/sparkly-magic-show-2026,turismotorino.org,Sparkly magic show 2026,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/star-trek-60-sessant-anni-verso-il-futuro,turismotorino.org,Star Trek 60. Sessant’anni verso il futuro,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/still-image-fotografie-di-jessica-lange,turismotorino.org,Still image. Fotografie di Jessica Lange,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/t-rex-vs-t-rex-da-fossili-a-icone-del-cinema,turismotorino.org,T. REX VS. T. REX. Da fossili a icone del cinema,,read,,1,1,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/teatro-colosseo-stagione-2026-2027,turismotorino.org,Teatro Colosseo Stagione 2026/2027,,read,,1,0,2026-12-19T22:39:24+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/the-mole-antonelliana-lighted-up-for-the-holidays,turismotorino.org,The Mole Antonelliana lighted up for the 2026 Holidays,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/titanic-an-immersive-voyage,turismotorino.org,Titanic: An Immersive Voyage,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/events/yayoi-kusama-infinity-mirrored-room,turismotorino.org,Yayoi Kusama. Infinity Mirrored Room,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/aeroporto-di-torino-ufficio-del-turismo,turismotorino.org,Torino Airport – Tourist Information Office,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/aglie-ufficio-del-turismo,turismotorino.org,Agliè- Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/avigliana-ufficio-del-turismo,turismotorino.org,Avigliana – Tourist Office,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/bardonecchia-tourist-information-centre,turismotorino.org,Bardonecchia - Tourist Office,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/cavour-ufficio-del-turismo,turismotorino.org,Cavour - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/ceres-ufficio-del-turismo,turismotorino.org,Ceres - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/ceresole-reale-ufficio-del-turismo,turismotorino.org,Ceresole Reale - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/cesana-torinese-tourist-information-centre,turismotorino.org,Cesana Torinese - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/chiaverano-ufficio-del-turismo,turismotorino.org,Chiaverano - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/chieri-ufficio-del-turismo,turismotorino.org,Chieri - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/chivasso-sportello-turistico-co-biblioteca-movimente,turismotorino.org,Chivasso - Sportello Turistico C/O Biblioteca Movimente,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/claviere-tourist-information-centre,turismotorino.org,Clavière - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/coazze-ufficio-del-turismo,turismotorino.org,Coazze - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/fenestrelle-ufficio-del-turismo,turismotorino.org,Fenestrelle - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/giaveno-ufficio-del-turismo,turismotorino.org,Giaveno - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/groscavallo-ufficio-del-turismo,turismotorino.org,Groscavallo - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/ivrea-tourist-information-centre,turismotorino.org,Ivrea - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/lanzo-torinese-ufficio-del-turismo,turismotorino.org,Lanzo Torinese - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/moncalieri-ufficio-del-turismo-porta-del-po-0,turismotorino.org,Moncalieri - Ufficio del Turismo Porta del Po,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/oulx-ufficio-del-turismo,turismotorino.org,Oulx - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/pinerolo-tourist-information-centre,turismotorino.org,Pinerolo - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/pont-canavese-ufficio-del-turismo,turismotorino.org,Pont Canavese - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/pragelato-tourist-information-centre,turismotorino.org,Pragelato - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/rivoli-ufficio-del-turismo,turismotorino.org,Rivoli - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/rubiana-ufficio-del-turismo,turismotorino.org,Rubiana - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/sauze-doulx-ufficio-del-turismo,turismotorino.org,Sauze D’oulx - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/sestriere-tourist-information-centre,turismotorino.org,Sestriere - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/settimo-torinese-ufficio-del-turismo-co-torino-outlet-village,turismotorino.org,Settimo Torinese - Ufficio del Turismo C/O Torino Outlet Village,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/susa-tourist-information-centre,turismotorino.org,Susa - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/torino-piazza-carlo-felicein-front-porta-nuova-railway,turismotorino.org,Torino - Piazza Carlo Felice/Fronte Stazione Porta Nuova - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/torino-piazza-castellovia-garibaldi-tourist-information,turismotorino.org,Torino - Piazza Castello/Via Garibaldi - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/torino-piazza-palazzo-di-citta-co-piu-punto-informativo,turismotorino.org,Torino - Piazza Palazzo di Città C/O Piu Punto Informativo Unificato,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/torino-verdi-ufficio-del-turismo,turismotorino.org,Torino - Via Verdi - Tourist Office,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/torre-pellice-ufficio-del-turismo,turismotorino.org,Torre Pellice - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/usseaux-ufficio-del-turismo,turismotorino.org,Usseaux - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/usseglio-ufficio-del-turismo,turismotorino.org,Usseglio - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/tourist-offices/viu-ufficio-del-turismo,turismotorino.org,Viù - Ufficio del Turismo,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/getting-around/luggage-storage/baggy-lockers-luggage-storage-turin-porta-nuova,turismotorino.org,Baggy Lockers - Luggage Storage Turin Porta Nuova,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/getting-around/luggage-storage/bounce-luggage-storage,turismotorino.org,Bounce - Luggage storage,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/getting-around/luggage-storage/deposito-bagagli-il-cuoio,turismotorino.org,Deposito Bagagli Il Cuoio,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/getting-around/luggage-storage/deposito-kipoint-torino-porta-nuova,turismotorino.org,Deposito Kipoint Torino Porta Nuova,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/getting-around/luggage-storage/lock-your-luggage,turismotorino.org,Lock Your Luggage,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/getting-around/luggage-storage/locker-for-you-store-and-enjoy-the-city,turismotorino.org,Locker for you - Store and Enjoy the City,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/getting-around/luggage-storage/luggage-hero,turismotorino.org,LuggageHero,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/getting-around/luggage-storage/radical-storage-deposito-bagagli,turismotorino.org,Radical Storage - Deposito Bagagli,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/getting-around/luggage-storage/stow-and-go-torino,turismotorino.org,Stow&Go Torino,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/getting-around/luggage-storage/stow-your-bags-luggage-storage,turismotorino.org,Stow Your Bags - Luggage Storage,,read,,1,1,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/getting-here/by-bus,turismotorino.org,By bus,,read,,1,0,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/getting-here/by-car,turismotorino.org,By car,,read,,1,0,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/getting-here/by-train,turismotorino.org,By train,,read,,1,0,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/getting-here/from-milano-malpensa-airport,turismotorino.org,From Milano Malpensa airport,,read,,1,0,2026-12-19T22:39:25+00:00,turismo_torino
+https://turismotorino.org/en/visit/plan-your-trip/getting-here/from-torino-airport,turismotorino.org,Da Torino Airport,,read,,1,0,2026-12-19T22:39:26+00:00,turismo_torino

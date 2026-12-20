@@ -1,0 +1,55 @@
+﻿group,category,label,2026.12.1,2026.12.2,change,"address filled, %","description filled, %","opening_hours filled, %","website filled, %"
+accommodation,guest_house,Guesthouse,0,26,26,80.8,0.0,15.4,50.0
+accommodation,hostel,Hostel,12,13,1,84.6,7.7,7.7,69.2
+accommodation,hotel,Hotel,132,133,1,58.6,0.8,3.0,57.1
+accommodation,tourist_apartment,Tourist apartment,0,6,6,33.3,0.0,0.0,33.3
+culture_attractions,arts_centre,Arts centre,0,11,11,100.0,18.2,27.3,100.0
+culture_attractions,attraction,Tourist attraction,40,41,1,22.0,4.9,17.1,29.3
+culture_attractions,gallery,Art gallery,7,7,0,57.1,14.3,71.4,57.1
+culture_attractions,historic_site,Historic site,147,153,6,3.9,3.9,2.0,8.5
+culture_attractions,library,Library,41,46,5,52.2,0.0,56.5,50.0
+culture_attractions,monument,Monument,75,75,0,0.0,1.3,0.0,6.7
+culture_attractions,museum,Museum,64,65,1,81.5,20.0,72.3,81.5
+culture_attractions,viewpoint,Viewpoint,3,3,0,0.0,0.0,0.0,33.3
+entertainment_nightlife,bar,Bar,275,283,8,53.0,5.3,23.0,8.8
+entertainment_nightlife,cinema,Cinema,0,20,20,35.0,5.0,5.0,50.0
+entertainment_nightlife,music_venue,Music venue,0,1,1,0.0,0.0,0.0,100.0
+entertainment_nightlife,nightclub,Nightclub,26,27,1,66.7,3.7,18.5,40.7
+entertainment_nightlife,pub,Pub,138,140,2,57.9,23.6,45.0,20.0
+entertainment_nightlife,theatre,Theatre,32,32,0,40.6,0.0,0.0,34.4
+essential_services,emergency_service,Police and emergency service,0,42,42,28.6,2.4,4.8,4.8
+essential_services,hospital,Hospital,0,25,25,48.0,0.0,8.0,20.0
+essential_services,luggage_storage,Luggage storage,0,7,7,100.0,0.0,71.4,100.0
+essential_services,pharmacy,Pharmacy,0,289,289,78.5,0.0,28.7,11.4
+essential_services,public_toilet,Public toilet,0,135,135,0.7,1.5,10.4,0.0
+essential_services,tourist_information,Tourist information,6,10,4,70.0,20.0,60.0,70.0
+food_dining,bakery,Bakery and pastry shop,0,264,264,43.2,4.2,23.9,9.8
+food_dining,cafe,Café,869,908,39,36.5,19.4,22.8,5.6
+food_dining,fast_food,Fast food and street food,439,465,26,41.5,81.9,34.4,16.1
+food_dining,ice_cream,Ice cream shop,0,112,112,62.5,6.2,33.9,21.4
+food_dining,restaurant,Restaurant,1194,1227,33,57.8,71.1,32.8,27.9
+local_community,community_centre,Community centre,35,36,1,36.1,0.0,22.2,38.9
+nature_recreation,fitness_centre,Fitness centre,50,57,7,43.9,5.3,29.8,45.6
+nature_recreation,garden,Garden,78,78,0,1.3,1.3,5.1,1.3
+nature_recreation,park,Park,254,258,4,2.3,1.2,5.0,2.3
+nature_recreation,playground,Playground,46,49,3,2.0,0.0,2.0,0.0
+nature_recreation,sports_centre,Sports centre,136,137,1,36.5,2.2,8.0,20.4
+places_of_worship,buddhist_temple,Buddhist temple,0,2,2,100.0,100.0,50.0,100.0
+places_of_worship,church,Church,260,268,8,18.3,1.1,0.7,9.0
+places_of_worship,gurdwara,Gurdwara,0,0,0,,,,
+places_of_worship,hindu_temple,Hindu temple,0,0,0,,,,
+places_of_worship,mosque,Mosque,5,5,0,80.0,20.0,0.0,0.0
+places_of_worship,place_of_worship,Other place of worship,0,0,0,,,,
+places_of_worship,synagogue,Synagogue,1,1,0,0.0,0.0,0.0,0.0
+shopping_markets,local_specialty_shop,Local specialty shop,0,129,129,44.2,9.3,30.2,20.9
+shopping_markets,market,Market,49,51,2,21.6,0.0,76.5,23.5
+shopping_markets,shopping_centre,Shopping centre,20,20,0,15.0,0.0,35.0,10.0
+shopping_markets,souvenir_shop,Souvenir shop,0,15,15,6.7,0.0,26.7,6.7
+shopping_markets,supermarket,Supermarket,293,298,5,49.3,1.3,55.0,34.6
+transportation,airport,Airport,0,1,1,0.0,0.0,0.0,100.0
+transportation,bike_sharing,Bicycle rental,0,2,2,50.0,0.0,50.0,50.0
+transportation,bus_station,Bus station,0,3,3,0.0,0.0,0.0,33.3
+transportation,metro_station,Metro station,0,23,23,4.3,0.0,0.0,0.0
+transportation,railway_station,Railway station,0,15,15,0.0,0.0,6.7,6.7
+transportation,tram_stop,Tram stop,0,229,229,0.4,0.0,0.0,0.0
+transportation,transport_tickets,Transport tickets,0,0,0,,,,

@@ -1,0 +1,239 @@
+{
+ "release": "2026.12.2",
+ "manifest_sha256": "4c05d5ad3f633251c661547b0bc2fe1f0e93d09748bf4c0c4f9cc5de01b18090",
+ "created_for": "evaluation preparation; nothing has been published",
+ "rows": {
+  "internal/places": 6243,
+  "internal/claims": 3696,
+  "internal/images": 109,
+  "internal/sources": 6511,
+  "internal/taxonomy": 85,
+  "internal/visitor_information": 37,
+  "redistributable/places": 6231,
+  "redistributable/claims": 3683,
+  "redistributable/images": 109,
+  "redistributable/sources": 6497,
+  "redistributable/taxonomy": 85
+ },
+ "separation": "evaluation_datasets holds existing test questions. They are not tourism facts and were never imported.",
+ "secrets_found": [],
+ "files": [
+  {
+   "file": "evaluation_datasets/legacy/conversations-v1.json",
+   "bytes": 2379,
+   "sha256": "e02b16200cfe16fa71897342c4a00fdf73324a8220f9745bb7089b12bbb98204"
+  },
+  {
+   "file": "evaluation_datasets/legacy/rag-v1.json",
+   "bytes": 1835,
+   "sha256": "4a70578bc989ca34d7597850b831277845a659aaf5da91cfcfdbdf3507cd326b"
+  },
+  {
+   "file": "evaluation_datasets/legacy/rag-v2.json",
+   "bytes": 11548,
+   "sha256": "a7537fc89c8a2b81f4641e73de36851fb0e2d4f58ce5cb8ca2faa3c2dbb17a2f"
+  },
+  {
+   "file": "evaluation_datasets/v1/capability_suite_v1.csv",
+   "bytes": 18247,
+   "sha256": "233ed4f03a1b6c3045d05b73dabdd8fec5f9e24352e0cb336d097ae87935fd12"
+  },
+  {
+   "file": "evaluation_datasets/v1/capability_suite_v1.jsonl",
+   "bytes": 47383,
+   "sha256": "5af36b960fc993b2b6f3dbd185681c00d880141c6313ab49b0c7bb3838c7c9ff"
+  },
+  {
+   "file": "evaluation_datasets/v1/dataset_manifest.csv",
+   "bytes": 286,
+   "sha256": "e3aabe207f42f84c6c61f0d4b48b416917138a687728670bca60752b5be23a66"
+  },
+  {
+   "file": "evaluation_datasets/v1/planner_intent_v1.csv",
+   "bytes": 35048,
+   "sha256": "a1748e68ed2e33f61e1de11c0a8c7dfa73ba7c6369bcf84fa71b03cb2efc9b1b"
+  },
+  {
+   "file": "evaluation_datasets/v1/planner_intent_v1.jsonl",
+   "bytes": 96302,
+   "sha256": "58e06316b83e79a103a086b5e751ffd8c8ac0d4483c15bc17b216b294ce8f3ec"
+  },
+  {
+   "file": "internal/claims.csv",
+   "bytes": 714890,
+   "sha256": "f9dd50992f2dd84ec5315481bef20b61a776be6e539dca1c3abec9a0119d248b"
+  },
+  {
+   "file": "internal/claims.jsonl",
+   "bytes": 1332011,
+   "sha256": "bbea46dca614a746492cbe025630ad70925f23007347f59b5ab0900684876afe"
+  },
+  {
+   "file": "internal/claims.parquet",
+   "bytes": 208270,
+   "sha256": "3456e4e7b376f580e76533c52c0e39ac7350972613c115b8d0428cfd4cb41103"
+  },
+  {
+   "file": "internal/images.csv",
+   "bytes": 70446,
+   "sha256": "d3f66623a70a730a954ad6d693d062f566631502dca130f61ef1619f4ed2be95"
+  },
+  {
+   "file": "internal/images.jsonl",
+   "bytes": 91087,
+   "sha256": "38c94bfa43d0800c297c835afebbcded82100139c4add91fcf0b2f61388013a4"
+  },
+  {
+   "file": "internal/images.parquet",
+   "bytes": 30513,
+   "sha256": "439d92863ce3229da471d9a5e1531496417f98b80fdce4775da471900f16e395"
+  },
+  {
+   "file": "internal/places.csv",
+   "bytes": 2217313,
+   "sha256": "e6fdd2a11c44cbe2eb06b53eb75bf089d8db9b133c27594347163b06e31753d2"
+  },
+  {
+   "file": "internal/places.jsonl",
+   "bytes": 5129837,
+   "sha256": "94a17c21c8afb4f23c5815f7f34da699f63f6514c66f6075eafc1891bfe772b3"
+  },
+  {
+   "file": "internal/places.parquet",
+   "bytes": 551991,
+   "sha256": "b42106a455e451710a91c22f5fe9ea548e9a0aa0924b53ef1dd87c6091ceb658"
+  },
+  {
+   "file": "internal/sources.csv",
+   "bytes": 1072755,
+   "sha256": "ea6afd7973748d7a45e0c2c04f01f4454e199079b190457217da8322c88c12c7"
+  },
+  {
+   "file": "internal/sources.jsonl",
+   "bytes": 1958281,
+   "sha256": "818b6ee0078795f3579cbb795d94f4754e1f2d7371788fa9bf91e5652f77f628"
+  },
+  {
+   "file": "internal/sources.parquet",
+   "bytes": 265587,
+   "sha256": "7a3ae95ee8e06d5d603118ce0b03d2f2d68978a0c755112d849de3d79aa99170"
+  },
+  {
+   "file": "internal/taxonomy.csv",
+   "bytes": 9896,
+   "sha256": "8e92ebcb4ce75bea8c37918bb56f149b0ad11e54c1031a4eae419a4fb815b711"
+  },
+  {
+   "file": "internal/taxonomy.jsonl",
+   "bytes": 21556,
+   "sha256": "e2c6c0eb0cf94cfbd1d16fef98424a2327454f9a09df151b5b6b01f41dc06b23"
+  },
+  {
+   "file": "internal/taxonomy.parquet",
+   "bytes": 13421,
+   "sha256": "defe554be034d05ffa9cae9387fa7d8249a291c1e49161a106815cf0551754ff"
+  },
+  {
+   "file": "internal/visitor_information.csv",
+   "bytes": 11973,
+   "sha256": "b4d2fc075e58f8b1af3d2dd9374caf4e4f44ac79ac3613400515b511647c51e2"
+  },
+  {
+   "file": "internal/visitor_information.jsonl",
+   "bytes": 19643,
+   "sha256": "a2ef0991b015904a1c71ad07c1661e736f0eedb0e39e99d0c66502fbbfdbc88e"
+  },
+  {
+   "file": "internal/visitor_information.parquet",
+   "bytes": 13489,
+   "sha256": "3c0482434918f4845beb5cf3ad985932174e9e2fcfb8fe7a9b0a4e333b133934"
+  },
+  {
+   "file": "redistributable/claims.csv",
+   "bytes": 605666,
+   "sha256": "d499943e03e0222d3a342138e7ca405ed6568104c61253aa7b221496d41b4f28"
+  },
+  {
+   "file": "redistributable/claims.jsonl",
+   "bytes": 1143246,
+   "sha256": "d0e289c154e2cfa69580c0844c8c5f4b764fe669e15c638ac9517293aa9a32cd"
+  },
+  {
+   "file": "redistributable/claims.parquet",
+   "bytes": 175172,
+   "sha256": "9bd7d6b00ca911b7a3a06c5a281030069e1e0afdae38b5bbaa82eeaf2bcf9ced"
+  },
+  {
+   "file": "redistributable/images.csv",
+   "bytes": 70446,
+   "sha256": "d3f66623a70a730a954ad6d693d062f566631502dca130f61ef1619f4ed2be95"
+  },
+  {
+   "file": "redistributable/images.jsonl",
+   "bytes": 91087,
+   "sha256": "38c94bfa43d0800c297c835afebbcded82100139c4add91fcf0b2f61388013a4"
+  },
+  {
+   "file": "redistributable/images.parquet",
+   "bytes": 30513,
+   "sha256": "439d92863ce3229da471d9a5e1531496417f98b80fdce4775da471900f16e395"
+  },
+  {
+   "file": "redistributable/LICENSE_AND_ATTRIBUTION.md",
+   "bytes": 419,
+   "sha256": "8743ae59f0a182163803913518f0131cd62b4656d17d30d9267221e48714d7cb"
+  },
+  {
+   "file": "redistributable/places.csv",
+   "bytes": 2209790,
+   "sha256": "8a00207c143e54ac8df8b595597d8f011ea4522fa346f180f595a34090438498"
+  },
+  {
+   "file": "redistributable/places.jsonl",
+   "bytes": 5116726,
+   "sha256": "348a0eb3b6ab858a1db3cef85829221f847bbaad5f2e6eaccae279a67309ce72"
+  },
+  {
+   "file": "redistributable/places.parquet",
+   "bytes": 549370,
+   "sha256": "ba08cc8fe0be05f7530aece3bd8e942f02c50dade016ae0b8a6a2981710b5630"
+  },
+  {
+   "file": "redistributable/source_and_licensing_manifest.csv",
+   "bytes": 1527,
+   "sha256": "8c876218372abc29241438bf72c918fc368c1aeb4935a733113318b0ae385ffb"
+  },
+  {
+   "file": "redistributable/sources.csv",
+   "bytes": 1069024,
+   "sha256": "f328f4407f7be06181c5b561c0087872cf12ea559f2eab54ad3c040bb0edd714"
+  },
+  {
+   "file": "redistributable/sources.jsonl",
+   "bytes": 1952626,
+   "sha256": "eb06b139dd3ee7283ccde0f42da65708d7dd81bd90759d60b7120cb1d32b0aa3"
+  },
+  {
+   "file": "redistributable/sources.parquet",
+   "bytes": 264103,
+   "sha256": "124d66ac8704594eb6eccca645e6195fc07b8997eb56e39f68ca6eff53fe858f"
+  },
+  {
+   "file": "redistributable/taxonomy.csv",
+   "bytes": 9896,
+   "sha256": "8e92ebcb4ce75bea8c37918bb56f149b0ad11e54c1031a4eae419a4fb815b711"
+  },
+  {
+   "file": "redistributable/taxonomy.jsonl",
+   "bytes": 21556,
+   "sha256": "e2c6c0eb0cf94cfbd1d16fef98424a2327454f9a09df151b5b6b01f41dc06b23"
+  },
+  {
+   "file": "redistributable/taxonomy.parquet",
+   "bytes": 13421,
+   "sha256": "defe554be034d05ffa9cae9387fa7d8249a291c1e49161a106815cf0551754ff"
+  }
+ ],
+ "archive": "torinobuddy-2026.12.2.zip",
+ "archive_sha256": "df81f71973a4cdc2f43a7b6222b38bd73f58e6b30b1cb80e9b6e96fb126ce780"
+}

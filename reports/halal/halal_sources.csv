@@ -1,0 +1,18 @@
+﻿source,address,type,access_and_terms,use
+Official websites and menus of restaurants,see source_url in halal_verification_report.csv,official,Public pages; robots.txt respected,Facts with a link; short quotations as evidence
+OpenStreetMap,https://www.openstreetmap.org/copyright,open data,ODbL 1.0,"Places, cuisine and diet:halal tags"
+2night,https://2night.it/8ada0b-/kebab-torino.html,article,No open licence; one fact with credit,"Da Demir, already recorded earlier"
+Domani,https://www.editorialedomani.it/,newspaper,No open licence; one fact with credit,Circolo Arci Jigeenyi
+Mentelocale,https://www.mentelocale.it/torino/,local news,No open licence,Confirms the recorded Burgez claim; not stored
+Zabihah,https://www.zabihah.com/,halal directory,Terms forbid automated data collection,Eight listings read one by one as pointers; not stored in the database
+Haliago,https://haliago.com/fr/restaurants-halal/torino,community list,Public pages,Leads only
+pos.do,https://pos.do/,directory with guest reviews,"Public pages, five seconds between requests",Leads only; part of the text is written by the directory
+Mapstr,https://mapstr.com/,community map,Public pages,Leads only
+Swipein,https://www.swipein.restaurant/,directory,Public pages,Not used as evidence; its text is generated
+"Sluurpy, Piatti.menu",https://www.sluurpy.it/torino/halal,directories,Public pages,Labels without statements; leads only
+Guida Torino,https://www.guidatorino.com/?p=1835,city guide,No open licence,Confirms that places exist; says nothing about halal
+TableJourney,https://tablejourney.com/italy/turin/dietary/halal/,directory,Public pages,Copies Zabihah and mixes up names; not used as evidence
+"Halalfoodle, HalalFoodNearMe, HalalTrip, laterrasanta.it",robots.txt of each site,directories and one restaurant,Automated reading not allowed,Not read
+"Gambero Rosso, Restaurant Guru, Spotted by Locals",HTTP 403,press and directories,Refused the reader,Not read; the refusal was not bypassed
+"TripAdvisor, Yelp, Just Eat, Facebook, TikTok, Instagram",search results only,reviews and social media,Pages were not opened,Names used as leads only
+Halal certification bodies,web search,official registers,No public list of certified restaurants in Turin was found,No place is recorded as certified
