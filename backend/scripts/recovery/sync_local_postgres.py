@@ -40,7 +40,7 @@ def run(command: list[str], environment: dict[str, str], secret: str) -> str:
     return done.stdout
 
 
-def prepare(url: URL, release: Path, secret: str) -> None:
+def prepare(url: URL, release: Path, secret: str, approved_by: str = "local sync started by the owner") -> dict:
     """Extensions, migrations and the approved data import for one database."""
 
     dsn = url.set(drivername="postgresql").render_as_string(hide_password=False)
@@ -51,12 +51,14 @@ def prepare(url: URL, release: Path, secret: str) -> None:
                    "DATABASE_URL": url.set(drivername="postgresql+psycopg").render_as_string(hide_password=False)}
     run([sys.executable, "-m", "alembic", "upgrade", "head"], environment, secret)
     approval = {"version": release.name, "manifest_sha256": hashlib.sha256((release / "manifest.json").read_bytes()).hexdigest(),
-                "database": url.database, "approved_by": "local sync started by the owner", "allow_deletes": True}
+                "database": url.database, "approved_by": approved_by, "allow_deletes": True}
     with tempfile.TemporaryDirectory() as folder:
         file = Path(folder) / "approval.json"
         file.write_text(json.dumps(approval), encoding="utf-8")
         result = run([sys.executable, "-m", "scripts.recovery.importer", str(release), "--allow-deletes", "--approval", str(file), "--apply"], environment, secret)
-    print("  changes:", json.dumps(json.loads(result)["changes"]))
+    outcome = json.loads(result)
+    print("  changes:", json.dumps(outcome["changes"]))
+    return outcome
 
 
 def remove_unsourced(url: URL) -> None:
