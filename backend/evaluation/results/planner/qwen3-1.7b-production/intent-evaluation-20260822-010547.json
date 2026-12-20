@@ -1,0 +1,1568 @@
+{
+  "generated_at": "2026-08-21T23:05:47.164822+00:00",
+  "suite": "production",
+  "dataset": "C:\\Users\\dipto\\Downloads\\Projects\\Personal Project\\citybuddy\\backend\\evaluation\\datasets\\v1\\planner_intent_v1.jsonl",
+  "vllm_url": "http://127.0.0.1:8001",
+  "langsmith": {
+    "enabled": false,
+    "project": null
+  },
+  "models": [
+    {
+      "model": "Qwen/Qwen3-1.7B",
+      "suite": "production",
+      "dataset": "C:\\Users\\dipto\\Downloads\\Projects\\Personal Project\\citybuddy\\backend\\evaluation\\datasets\\v1\\planner_intent_v1.jsonl",
+      "dataset_cases": 115,
+      "scored_cases": 112,
+      "skipped_cases": 0,
+      "dataset_unscorable_cases": 3,
+      "passed_cases": 3,
+      "total_cases": 112,
+      "metrics": {
+        "strict_case_accuracy_percent": 2.7,
+        "field_accuracy_percent": 87.5,
+        "response_success_percent": 7.1,
+        "schema_validity_percent": 7.7
+      },
+      "latency": {
+        "cold_first_call_ms": 1286.407,
+        "cold_load_ms": 0.0,
+        "warm_average_ms": 1104.9,
+        "warm_median_ms": 1035.7,
+        "warm_p95_ms": 1292.596
+      },
+      "errors": {
+        "timeout": 0,
+        "schema_or_output": 96,
+        "provider": 8,
+        "total": 104
+      },
+      "cases": [
+        {
+          "key": "INT-0001",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: culture_attractions"
+        },
+        {
+          "key": "INT-0002",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: culture_attractions"
+        },
+        {
+          "key": "INT-0003",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: culture_attractions"
+        },
+        {
+          "key": "INT-0004",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nightlife"
+        },
+        {
+          "key": "INT-0005",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nightlife"
+        },
+        {
+          "key": "INT-0006",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nightlife"
+        },
+        {
+          "key": "INT-0007",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: food_drink"
+        },
+        {
+          "key": "INT-0008",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: food_drink"
+        },
+        {
+          "key": "INT-0009",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: food_drink"
+        },
+        {
+          "key": "INT-0010",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0011",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0012",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0013",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: learning_community"
+        },
+        {
+          "key": "INT-0014",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: learning_community"
+        },
+        {
+          "key": "INT-0015",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: learning_community"
+        },
+        {
+          "key": "INT-0016",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: food_drink"
+        },
+        {
+          "key": "INT-0017",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: food_drink"
+        },
+        {
+          "key": "INT-0018",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: food_drink"
+        },
+        {
+          "key": "INT-0019",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0020",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0021",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0022",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: culture_attractions"
+        },
+        {
+          "key": "INT-0023",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: culture_attractions"
+        },
+        {
+          "key": "INT-0024",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: culture_attractions"
+        },
+        {
+          "key": "INT-0025",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0026",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0027",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0028",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0029",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0030",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0031",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: accommodation"
+        },
+        {
+          "key": "INT-0032",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: accommodation"
+        },
+        {
+          "key": "INT-0033",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: accommodation"
+        },
+        {
+          "key": "INT-0034",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: accommodation"
+        },
+        {
+          "key": "INT-0035",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: accommodation"
+        },
+        {
+          "key": "INT-0036",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: accommodation"
+        },
+        {
+          "key": "INT-0037",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: learning_community"
+        },
+        {
+          "key": "INT-0038",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: learning_community"
+        },
+        {
+          "key": "INT-0039",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: learning_community"
+        },
+        {
+          "key": "INT-0040",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: shopping_markets"
+        },
+        {
+          "key": "INT-0041",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: shopping_markets"
+        },
+        {
+          "key": "INT-0042",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: shopping_markets"
+        },
+        {
+          "key": "INT-0043",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0044",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0045",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0046",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0047",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0048",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0049",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: culture_attractions"
+        },
+        {
+          "key": "INT-0050",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0051",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0052",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nightlife"
+        },
+        {
+          "key": "INT-0053",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nightlife"
+        },
+        {
+          "key": "INT-0054",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nightlife"
+        },
+        {
+          "key": "INT-0055",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0056",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0057",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0058",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0059",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0060",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0061",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nightlife"
+        },
+        {
+          "key": "INT-0062",
+          "passed": false,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": false,
+            "category_limits": false,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find a pub in Turin",
+                "categories": [
+                  {
+                    "category": "pub",
+                    "quantity": null
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": null,
+                "refers_to_context": false,
+                "reference_position": 1,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "pub"
+            ],
+            "limit": 5,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {},
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 1286.407,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1240,
+          "output_tokens": 94
+        },
+        {
+          "key": "INT-0063",
+          "passed": false,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": false,
+            "category_limits": false,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find a pub in Turin",
+                "categories": [
+                  {
+                    "category": "pub",
+                    "quantity": null
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "Turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "pub"
+            ],
+            "limit": 5,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {},
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 1020.987,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1241,
+          "output_tokens": 71
+        },
+        {
+          "key": "INT-0064",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: food_drink"
+        },
+        {
+          "key": "INT-0065",
+          "passed": false,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": false,
+            "category_limits": false,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find a restaurant in Turin",
+                "categories": [
+                  {
+                    "category": "restaurant",
+                    "quantity": null
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": null,
+                "refers_to_context": false,
+                "reference_position": 1,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "restaurant"
+            ],
+            "limit": 5,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {},
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 1286.086,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1240,
+          "output_tokens": 96
+        },
+        {
+          "key": "INT-0066",
+          "passed": false,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": false,
+            "category_limits": false,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find a restaurant in Turin",
+                "categories": [
+                  {
+                    "category": "restaurant",
+                    "quantity": null
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": null,
+                "refers_to_context": false,
+                "reference_position": 1,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "restaurant"
+            ],
+            "limit": 5,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {},
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 1062.837,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1241,
+          "output_tokens": 74
+        },
+        {
+          "key": "INT-0067",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: shopping_markets"
+        },
+        {
+          "key": "INT-0068",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: shopping_markets"
+        },
+        {
+          "key": "INT-0069",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: shopping_markets"
+        },
+        {
+          "key": "INT-0070",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0071",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0072",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0073",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: shopping_markets"
+        },
+        {
+          "key": "INT-0074",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: shopping_markets"
+        },
+        {
+          "key": "INT-0075",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: shopping_markets"
+        },
+        {
+          "key": "INT-0076",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0077",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0078",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0079",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nightlife"
+        },
+        {
+          "key": "INT-0080",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: culture_attractions"
+        },
+        {
+          "key": "INT-0081",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: culture_attractions"
+        },
+        {
+          "key": "INT-0082",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: learning_community"
+        },
+        {
+          "key": "INT-0083",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: learning_community"
+        },
+        {
+          "key": "INT-0084",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: learning_community"
+        },
+        {
+          "key": "INT-0085",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Recommend two viewpoints in Turin.",
+                "categories": [
+                  {
+                    "category": "viewpoint",
+                    "quantity": 2
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": null,
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "viewpoint"
+            ],
+            "limit": 2,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "viewpoint": 2
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 1023.305,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1238,
+          "output_tokens": 69
+        },
+        {
+          "key": "INT-0086",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find a good viewpoint in Turin",
+                "categories": [
+                  {
+                    "category": "viewpoint",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": null,
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "viewpoint"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "viewpoint": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 1012.479,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1240,
+          "output_tokens": 70
+        },
+        {
+          "key": "INT-0087",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find a viewpoint in Turin",
+                "categories": [
+                  {
+                    "category": "viewpoint",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": null,
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "viewpoint"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "viewpoint": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 1035.682,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1241,
+          "output_tokens": 69
+        },
+        {
+          "key": "INT-0088",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: culture_attractions"
+        },
+        {
+          "key": "INT-0089",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0090",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": null,
+          "error_kind": "provider",
+          "error": "Intent evaluation cases require one planner task"
+        },
+        {
+          "key": "INT-0091",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: food_drink"
+        },
+        {
+          "key": "INT-0092",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0093",
+          "passed": false,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": false,
+            "limit": false,
+            "category_limits": false,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find two restaurants in Turin",
+                "categories": [
+                  {
+                    "category": "restaurant",
+                    "quantity": null
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": null,
+                "refers_to_context": false,
+                "reference_position": 1,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "restaurant"
+            ],
+            "limit": 5,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {},
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 1292.596,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1243,
+          "output_tokens": 96
+        },
+        {
+          "key": "INT-0094",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": null,
+          "error_kind": "provider",
+          "error": "Intent evaluation cases require one planner task"
+        },
+        {
+          "key": "INT-0095",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0096",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0097",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: accommodation"
+        },
+        {
+          "key": "INT-0098",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0099",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": null,
+          "error_kind": "provider",
+          "error": "Intent evaluation cases require one planner task"
+        },
+        {
+          "key": "INT-0100",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": null,
+          "error_kind": "provider",
+          "error": "Intent evaluation cases require one planner task"
+        },
+        {
+          "key": "INT-0101",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": null,
+          "error_kind": "provider",
+          "error": "Intent evaluation cases require one planner task"
+        },
+        {
+          "key": "INT-0102",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": null,
+          "error_kind": "provider",
+          "error": "Intent evaluation cases require one planner task"
+        },
+        {
+          "key": "INT-0103",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nightlife"
+        },
+        {
+          "key": "INT-0104",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": null,
+          "error_kind": "provider",
+          "error": "Intent evaluation cases require one planner task"
+        },
+        {
+          "key": "INT-0105",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: food_drink"
+        },
+        {
+          "key": "INT-0106",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0107",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: shopping_markets"
+        },
+        {
+          "key": "INT-0108",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: transport"
+        },
+        {
+          "key": "INT-0109",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: weather"
+        },
+        {
+          "key": "INT-0110",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0112",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: culture_attractions"
+        },
+        {
+          "key": "INT-0113",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": null,
+          "error_kind": "provider",
+          "error": "Intent evaluation cases require one planner task"
+        }
+      ],
+      "unscorable": [
+        {
+          "key": "INT-0111",
+          "reason": "normalizer does not expose dataset constraint(s): free_parking, guaranteed_no_queues"
+        },
+        {
+          "key": "INT-0114",
+          "reason": "planner schema does not support goal='chat'"
+        },
+        {
+          "key": "INT-0115",
+          "reason": "planner schema does not support goal='chat'"
+        }
+      ]
+    }
+  ]
+}

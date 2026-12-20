@@ -1,0 +1,3599 @@
+{
+  "generated_at": "2026-08-21T23:31:00.881820+00:00",
+  "suite": "production",
+  "dataset": "C:\\Users\\dipto\\Downloads\\Projects\\Personal Project\\citybuddy\\backend\\evaluation\\datasets\\v1\\planner_intent_v1.jsonl",
+  "vllm_url": "http://127.0.0.1:8001",
+  "langsmith": {
+    "enabled": false,
+    "project": null
+  },
+  "models": [
+    {
+      "model": "Qwen/Qwen3-4B",
+      "suite": "production",
+      "dataset": "C:\\Users\\dipto\\Downloads\\Projects\\Personal Project\\citybuddy\\backend\\evaluation\\datasets\\v1\\planner_intent_v1.jsonl",
+      "dataset_cases": 115,
+      "scored_cases": 112,
+      "skipped_cases": 0,
+      "dataset_unscorable_cases": 3,
+      "passed_cases": 35,
+      "total_cases": 112,
+      "metrics": {
+        "strict_case_accuracy_percent": 31.2,
+        "field_accuracy_percent": 97.7,
+        "response_success_percent": 35.7,
+        "schema_validity_percent": 38.8
+      },
+      "latency": {
+        "cold_first_call_ms": 3051.435,
+        "cold_load_ms": 0.0,
+        "warm_average_ms": 2588.3,
+        "warm_median_ms": 2575.6,
+        "warm_p95_ms": 3389.555
+      },
+      "errors": {
+        "timeout": 0,
+        "schema_or_output": 63,
+        "provider": 9,
+        "total": 72
+      },
+      "cases": [
+        {
+          "key": "INT-0001",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: culture_attractions"
+        },
+        {
+          "key": "INT-0002",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: culture_attractions"
+        },
+        {
+          "key": "INT-0003",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: culture_attractions"
+        },
+        {
+          "key": "INT-0004",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Recommend two bars in Turin",
+                "categories": [
+                  {
+                    "category": "bar",
+                    "quantity": 2
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "bar"
+            ],
+            "limit": 2,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "bar": 2
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 3051.435,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1238,
+          "output_tokens": 91
+        },
+        {
+          "key": "INT-0005",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find one good bar in Turin",
+                "categories": [
+                  {
+                    "category": "bar",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "bar"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "bar": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2895.742,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1240,
+          "output_tokens": 92
+        },
+        {
+          "key": "INT-0006",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find a bar in Turin",
+                "categories": [
+                  {
+                    "category": "bar",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": null,
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "bar"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "bar": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2285.16,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1241,
+          "output_tokens": 81
+        },
+        {
+          "key": "INT-0007",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Recommend two cafés in Turin",
+                "categories": [
+                  {
+                    "category": "cafe",
+                    "quantity": 2
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "cafe"
+            ],
+            "limit": 2,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "cafe": 2
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2310.056,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1239,
+          "output_tokens": 93
+        },
+        {
+          "key": "INT-0008",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find one good café in Turin",
+                "categories": [
+                  {
+                    "category": "cafe",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "cafe"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "cafe": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2323.294,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1240,
+          "output_tokens": 93
+        },
+        {
+          "key": "INT-0009",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find a café in Turin",
+                "categories": [
+                  {
+                    "category": "cafe",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": null,
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "cafe"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "cafe": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 1785.445,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1241,
+          "output_tokens": 68
+        },
+        {
+          "key": "INT-0010",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0011",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0012",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0013",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: learning_community"
+        },
+        {
+          "key": "INT-0014",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: learning_community"
+        },
+        {
+          "key": "INT-0015",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: learning_community"
+        },
+        {
+          "key": "INT-0016",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Recommend two fast-food places in Turin",
+                "categories": [
+                  {
+                    "category": "fast_food",
+                    "quantity": 2
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "fast_food"
+            ],
+            "limit": 2,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "fast_food": 2
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 3205.963,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1240,
+          "output_tokens": 94
+        },
+        {
+          "key": "INT-0017",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find one good fast-food place in Turin",
+                "categories": [
+                  {
+                    "category": "fast_food",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": null,
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "fast_food"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "fast_food": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2041.674,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1242,
+          "output_tokens": 71
+        },
+        {
+          "key": "INT-0018",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find fast-food places in Turin",
+                "categories": [
+                  {
+                    "category": "fast_food",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": null,
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "fast_food"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "fast_food": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 1814.622,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1243,
+          "output_tokens": 69
+        },
+        {
+          "key": "INT-0019",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Recommend two fitness centres in Turin",
+                "categories": [
+                  {
+                    "category": "fitness_centre",
+                    "quantity": 2
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "fitness_centre"
+            ],
+            "limit": 2,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "fitness_centre": 2
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 3220.479,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1239,
+          "output_tokens": 94
+        },
+        {
+          "key": "INT-0020",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0021",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0022",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: culture_attractions"
+        },
+        {
+          "key": "INT-0023",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: culture_attractions"
+        },
+        {
+          "key": "INT-0024",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: culture_attractions"
+        },
+        {
+          "key": "INT-0025",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0026",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0027",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0028",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "historic sites in Turin",
+                "categories": [
+                  {
+                    "category": "historic_site",
+                    "quantity": 2
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "historic_site"
+            ],
+            "limit": 2,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "historic_site": 2
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 3124.277,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1239,
+          "output_tokens": 91
+        },
+        {
+          "key": "INT-0029",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find one good historic site in Turin",
+                "categories": [
+                  {
+                    "category": "historic_site",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "historic_site"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "historic_site": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2700.836,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1241,
+          "output_tokens": 94
+        },
+        {
+          "key": "INT-0030",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: culture_attractions"
+        },
+        {
+          "key": "INT-0031",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: accommodation"
+        },
+        {
+          "key": "INT-0032",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: accommodation"
+        },
+        {
+          "key": "INT-0033",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: accommodation"
+        },
+        {
+          "key": "INT-0034",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: accommodation"
+        },
+        {
+          "key": "INT-0035",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: accommodation"
+        },
+        {
+          "key": "INT-0036",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: accommodation"
+        },
+        {
+          "key": "INT-0037",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: learning_community"
+        },
+        {
+          "key": "INT-0038",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: learning_community"
+        },
+        {
+          "key": "INT-0039",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: learning_community"
+        },
+        {
+          "key": "INT-0040",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: shopping_markets"
+        },
+        {
+          "key": "INT-0041",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: shopping_markets"
+        },
+        {
+          "key": "INT-0042",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: shopping_markets"
+        },
+        {
+          "key": "INT-0043",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Recommend two monuments in Turin",
+                "categories": [
+                  {
+                    "category": "monument",
+                    "quantity": 2
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "monument"
+            ],
+            "limit": 2,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "monument": 2
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 3179.354,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1238,
+          "output_tokens": 92
+        },
+        {
+          "key": "INT-0044",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find one good monument in Turin",
+                "categories": [
+                  {
+                    "category": "monument",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "monument"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "monument": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2716.704,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1240,
+          "output_tokens": 93
+        },
+        {
+          "key": "INT-0045",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "monument in Turin",
+                "categories": [
+                  {
+                    "category": "monument",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "monument"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "monument": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2089.276,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1241,
+          "output_tokens": 82
+        },
+        {
+          "key": "INT-0046",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0047",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0048",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0049",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Recommend two museums in Turin",
+                "categories": [
+                  {
+                    "category": "museum",
+                    "quantity": 2
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "museum"
+            ],
+            "limit": 2,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "museum": 2
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2327.481,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1238,
+          "output_tokens": 92
+        },
+        {
+          "key": "INT-0050",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find one good museum in Turin",
+                "categories": [
+                  {
+                    "category": "museum",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "museum"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "museum": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2353.641,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1240,
+          "output_tokens": 93
+        },
+        {
+          "key": "INT-0051",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "museum in turin",
+                "categories": [
+                  {
+                    "category": "museum",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "museum"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "museum": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2115.928,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1241,
+          "output_tokens": 82
+        },
+        {
+          "key": "INT-0052",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nightlife"
+        },
+        {
+          "key": "INT-0053",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nightlife"
+        },
+        {
+          "key": "INT-0054",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nightlife"
+        },
+        {
+          "key": "INT-0055",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0056",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0057",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0058",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0059",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0060",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0061",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Recommend two pubs in Turin",
+                "categories": [
+                  {
+                    "category": "pub",
+                    "quantity": 2
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "pub"
+            ],
+            "limit": 2,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "pub": 2
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2317.942,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1238,
+          "output_tokens": 91
+        },
+        {
+          "key": "INT-0062",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find one good pub in Turin",
+                "categories": [
+                  {
+                    "category": "pub",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "pub"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "pub": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2305.609,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1240,
+          "output_tokens": 92
+        },
+        {
+          "key": "INT-0063",
+          "passed": false,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": false,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": false,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find a pub in Turin",
+                "categories": [
+                  {
+                    "category": "bar",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": null,
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "bar"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "bar": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 1768.276,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1241,
+          "output_tokens": 67
+        },
+        {
+          "key": "INT-0064",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Recommend two restaurants in Turin",
+                "categories": [
+                  {
+                    "category": "restaurant",
+                    "quantity": 2
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "restaurant"
+            ],
+            "limit": 2,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "restaurant": 2
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 3208.447,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1238,
+          "output_tokens": 91
+        },
+        {
+          "key": "INT-0065",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find one good restaurant in Turin",
+                "categories": [
+                  {
+                    "category": "restaurant",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "restaurant"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "restaurant": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2823.901,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1240,
+          "output_tokens": 92
+        },
+        {
+          "key": "INT-0066",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find a restaurant in Turin",
+                "categories": [
+                  {
+                    "category": "restaurant",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "restaurant"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "restaurant": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2389.416,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1241,
+          "output_tokens": 91
+        },
+        {
+          "key": "INT-0067",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: shopping_markets"
+        },
+        {
+          "key": "INT-0068",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: shopping_markets"
+        },
+        {
+          "key": "INT-0069",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: shopping_markets"
+        },
+        {
+          "key": "INT-0070",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Recommend two sports centres in Turin",
+                "categories": [
+                  {
+                    "category": "sports_centre",
+                    "quantity": 2
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "sports_centre"
+            ],
+            "limit": 2,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "sports_centre": 2
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2400.023,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1239,
+          "output_tokens": 94
+        },
+        {
+          "key": "INT-0071",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find one good sports centre in Turin",
+                "categories": [
+                  {
+                    "category": "sports_centre",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "sports_centre"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "sports_centre": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2417.83,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1241,
+          "output_tokens": 95
+        },
+        {
+          "key": "INT-0072",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0073",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: shopping_markets"
+        },
+        {
+          "key": "INT-0074",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: shopping_markets"
+        },
+        {
+          "key": "INT-0075",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: shopping_markets"
+        },
+        {
+          "key": "INT-0076",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0077",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0078",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0079",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Recommend two theatres in Turin",
+                "categories": [
+                  {
+                    "category": "theatre",
+                    "quantity": 2
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "theatre"
+            ],
+            "limit": 2,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "theatre": 2
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2851.345,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1239,
+          "output_tokens": 93
+        },
+        {
+          "key": "INT-0080",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find one good theatre in Turin",
+                "categories": [
+                  {
+                    "category": "theatre",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "theatre"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "theatre": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 3389.555,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1240,
+          "output_tokens": 93
+        },
+        {
+          "key": "INT-0081",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "theatre in Turin",
+                "categories": [
+                  {
+                    "category": "theatre",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "Turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "theatre"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "theatre": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2516.122,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1241,
+          "output_tokens": 82
+        },
+        {
+          "key": "INT-0082",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: learning_community"
+        },
+        {
+          "key": "INT-0083",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: learning_community"
+        },
+        {
+          "key": "INT-0084",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: learning_community"
+        },
+        {
+          "key": "INT-0085",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Recommend two viewpoints in Turin",
+                "categories": [
+                  {
+                    "category": "viewpoint",
+                    "quantity": 2
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "viewpoint"
+            ],
+            "limit": 2,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "viewpoint": 2
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2856.919,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1238,
+          "output_tokens": 92
+        },
+        {
+          "key": "INT-0086",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find one good viewpoint in Turin",
+                "categories": [
+                  {
+                    "category": "viewpoint",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "viewpoint"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "viewpoint": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2621.272,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1240,
+          "output_tokens": 93
+        },
+        {
+          "key": "INT-0087",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "viewpoint in Turin",
+                "categories": [
+                  {
+                    "category": "viewpoint",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "viewpoint"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "viewpoint": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 3035.43,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1241,
+          "output_tokens": 82
+        },
+        {
+          "key": "INT-0088",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "it",
+            "response_language": "it",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Musei a Torino",
+                "categories": [
+                  {
+                    "category": "museum",
+                    "quantity": 2
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "museum"
+            ],
+            "limit": 2,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "it",
+            "request_language": "it",
+            "category_limits": {
+              "museum": 2
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2821.659,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1241,
+          "output_tokens": 92
+        },
+        {
+          "key": "INT-0089",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0090",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": null,
+          "error_kind": "provider",
+          "error": "Intent evaluation cases require one planner task"
+        },
+        {
+          "key": "INT-0091",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "fr",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Recommande-moi deux cafés à Turin",
+                "categories": [
+                  {
+                    "category": "cafe",
+                    "quantity": 2
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "cafe"
+            ],
+            "limit": 2,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "fr",
+            "category_limits": {
+              "cafe": 2
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 3515.79,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1243,
+          "output_tokens": 97
+        },
+        {
+          "key": "INT-0092",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0093",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "es",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Recommend two restaurants in Turin",
+                "categories": [
+                  {
+                    "category": "restaurant",
+                    "quantity": 2
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "restaurant"
+            ],
+            "limit": 2,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "es",
+            "category_limits": {
+              "restaurant": 2
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2307.924,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1243,
+          "output_tokens": 91
+        },
+        {
+          "key": "INT-0094",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": null,
+          "error_kind": "provider",
+          "error": "Intent evaluation cases require one planner task"
+        },
+        {
+          "key": "INT-0095",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: culture_attractions"
+        },
+        {
+          "key": "INT-0096",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: places_of_worship"
+        },
+        {
+          "key": "INT-0097",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: accommodation"
+        },
+        {
+          "key": "INT-0098",
+          "passed": true,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "de",
+            "response_language": "de",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Museum in Turin",
+                "categories": [
+                  {
+                    "category": "museum",
+                    "quantity": 1
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "Turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "museum"
+            ],
+            "limit": 1,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "de",
+            "request_language": "de",
+            "category_limits": {
+              "museum": 1
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2825.157,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1239,
+          "output_tokens": 91
+        },
+        {
+          "key": "INT-0099",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": null,
+          "error_kind": "provider",
+          "error": "Intent evaluation cases require one planner task"
+        },
+        {
+          "key": "INT-0100",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": null,
+          "error_kind": "provider",
+          "error": "Intent evaluation cases require one planner task"
+        },
+        {
+          "key": "INT-0101",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": null,
+          "error_kind": "provider",
+          "error": "Intent evaluation cases require one planner task"
+        },
+        {
+          "key": "INT-0102",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": null,
+          "error_kind": "provider",
+          "error": "Intent evaluation cases require one planner task"
+        },
+        {
+          "key": "INT-0103",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": null,
+          "error_kind": "provider",
+          "error": "Intent evaluation cases require one planner task"
+        },
+        {
+          "key": "INT-0104",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": null,
+          "error_kind": "provider",
+          "error": "Intent evaluation cases require one planner task"
+        },
+        {
+          "key": "INT-0105",
+          "passed": false,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": false,
+            "radius_km": false,
+            "goal": true,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Find two cafés within 2 km of me in Turin",
+                "categories": [
+                  {
+                    "category": "cafe",
+                    "quantity": 2
+                  }
+                ],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": false,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [
+              "cafe"
+            ],
+            "limit": 2,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {
+              "cafe": 2
+            },
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2575.585,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1245,
+          "output_tokens": 85
+        },
+        {
+          "key": "INT-0106",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: nature_recreation"
+        },
+        {
+          "key": "INT-0107",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: shopping_markets"
+        },
+        {
+          "key": "INT-0108",
+          "passed": false,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": false,
+            "radius_km": true,
+            "goal": false,
+            "tool_intent": true,
+            "wants_transport": false,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "How to get to Museo Egizio from here",
+                "categories": [],
+                "preferences": [],
+                "target_place_name": "Museo Egizio",
+                "refers_to_context": true,
+                "reference_position": null,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [],
+            "limit": 5,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {},
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": "Museo Egizio",
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 1800.056,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1243,
+          "output_tokens": 68
+        },
+        {
+          "key": "INT-0109",
+          "passed": false,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": false,
+            "tool_intent": false,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "current weather in Turin for the next 6 hours",
+                "categories": [],
+                "preferences": [],
+                "target_place_name": "turin",
+                "refers_to_context": true,
+                "reference_position": 1,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 12
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [],
+            "limit": 5,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {},
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": null,
+            "forecast_hours": 12,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2731.398,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1245,
+          "output_tokens": 77
+        },
+        {
+          "key": "INT-0110",
+          "passed": false,
+          "skipped": false,
+          "response_received": true,
+          "schema_valid": true,
+          "checks": {
+            "categories": true,
+            "response_language": true,
+            "request_language": true,
+            "limit": true,
+            "category_limits": true,
+            "nearby": true,
+            "radius_km": true,
+            "goal": false,
+            "tool_intent": true,
+            "wants_transport": true,
+            "target_place_name": true
+          },
+          "plan": {
+            "request_language": "en",
+            "response_language": "en",
+            "city": "turin",
+            "is_continuation": false,
+            "mode": "single",
+            "tasks": [
+              {
+                "task_type": "discovery",
+                "goal": "recommend",
+                "query": "Check if Museo Egizio is open now",
+                "categories": [],
+                "preferences": [],
+                "target_place_name": "Museo Egizio",
+                "refers_to_context": true,
+                "reference_position": 1,
+                "nearby": false,
+                "radius_km": null,
+                "wants_transport": false,
+                "forecast_hours": 1
+              }
+            ]
+          },
+          "output": {
+            "city": "turin",
+            "categories": [],
+            "limit": 5,
+            "nearby": false,
+            "radius_km": null,
+            "wants_transport": false,
+            "language": "en",
+            "request_language": "en",
+            "category_limits": {},
+            "preferences": [],
+            "goal": "recommend",
+            "tool_intent": "discovery",
+            "target_place_name": "Museo Egizio",
+            "forecast_hours": 1,
+            "unsupported_constraints": []
+          },
+          "duration_ms": 2973.524,
+          "load_duration_ms": 0.0,
+          "prompt_tokens": 1239,
+          "output_tokens": 96
+        },
+        {
+          "key": "INT-0112",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": false,
+          "error_kind": "schema_or_output",
+          "error": "Planner returned unsupported CityBuddy category: culture_attractions"
+        },
+        {
+          "key": "INT-0113",
+          "passed": false,
+          "skipped": false,
+          "response_received": false,
+          "schema_valid": null,
+          "error_kind": "provider",
+          "error": "Intent evaluation cases require one planner task"
+        }
+      ],
+      "unscorable": [
+        {
+          "key": "INT-0111",
+          "reason": "normalizer does not expose dataset constraint(s): free_parking, guaranteed_no_queues"
+        },
+        {
+          "key": "INT-0114",
+          "reason": "planner schema does not support goal='chat'"
+        },
+        {
+          "key": "INT-0115",
+          "reason": "planner schema does not support goal='chat'"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+# CityBuddy intent-model evaluation
+
+Generated: 2026-08-21T23:31:00.881820+00:00
+
+| Model | Strict cases | Field accuracy | Schema validity | Errors | Warm p95 |
+|---|---:|---:|---:|---:|---:|
+| `Qwen/Qwen3-4B` | 35/112 | 97.7% | 38.8% | 72 | 3.39 s |
+
+## Qwen/Qwen3-4B
+
+- FAIL `INT-0001` — Planner returned unsupported CityBuddy category: culture_attractions
+- FAIL `INT-0002` — Planner returned unsupported CityBuddy category: culture_attractions
+- FAIL `INT-0003` — Planner returned unsupported CityBuddy category: culture_attractions
+- PASS `INT-0004` — all checks
+- PASS `INT-0005` — all checks
+- PASS `INT-0006` — all checks
+- PASS `INT-0007` — all checks
+- PASS `INT-0008` — all checks
+- PASS `INT-0009` — all checks
+- FAIL `INT-0010` — Planner returned unsupported CityBuddy category: places_of_worship
+- FAIL `INT-0011` — Planner returned unsupported CityBuddy category: places_of_worship
+- FAIL `INT-0012` — Planner returned unsupported CityBuddy category: places_of_worship
+- FAIL `INT-0013` — Planner returned unsupported CityBuddy category: learning_community
+- FAIL `INT-0014` — Planner returned unsupported CityBuddy category: learning_community
+- FAIL `INT-0015` — Planner returned unsupported CityBuddy category: learning_community
+- PASS `INT-0016` — all checks
+- PASS `INT-0017` — all checks
+- PASS `INT-0018` — all checks
+- PASS `INT-0019` — all checks
+- FAIL `INT-0020` — Planner returned unsupported CityBuddy category: nature_recreation
+- FAIL `INT-0021` — Planner returned unsupported CityBuddy category: nature_recreation
+- FAIL `INT-0022` — Planner returned unsupported CityBuddy category: culture_attractions
+- FAIL `INT-0023` — Planner returned unsupported CityBuddy category: culture_attractions
+- FAIL `INT-0024` — Planner returned unsupported CityBuddy category: culture_attractions
+- FAIL `INT-0025` — Planner returned unsupported CityBuddy category: nature_recreation
+- FAIL `INT-0026` — Planner returned unsupported CityBuddy category: nature_recreation
+- FAIL `INT-0027` — Planner returned unsupported CityBuddy category: nature_recreation
+- PASS `INT-0028` — all checks
+- PASS `INT-0029` — all checks
+- FAIL `INT-0030` — Planner returned unsupported CityBuddy category: culture_attractions
+- FAIL `INT-0031` — Planner returned unsupported CityBuddy category: accommodation
+- FAIL `INT-0032` — Planner returned unsupported CityBuddy category: accommodation
+- FAIL `INT-0033` — Planner returned unsupported CityBuddy category: accommodation
+- FAIL `INT-0034` — Planner returned unsupported CityBuddy category: accommodation
+- FAIL `INT-0035` — Planner returned unsupported CityBuddy category: accommodation
+- FAIL `INT-0036` — Planner returned unsupported CityBuddy category: accommodation
+- FAIL `INT-0037` — Planner returned unsupported CityBuddy category: learning_community
+- FAIL `INT-0038` — Planner returned unsupported CityBuddy category: learning_community
+- FAIL `INT-0039` — Planner returned unsupported CityBuddy category: learning_community
+- FAIL `INT-0040` — Planner returned unsupported CityBuddy category: shopping_markets
+- FAIL `INT-0041` — Planner returned unsupported CityBuddy category: shopping_markets
+- FAIL `INT-0042` — Planner returned unsupported CityBuddy category: shopping_markets
+- PASS `INT-0043` — all checks
+- PASS `INT-0044` — all checks
+- PASS `INT-0045` — all checks
+- FAIL `INT-0046` — Planner returned unsupported CityBuddy category: places_of_worship
+- FAIL `INT-0047` — Planner returned unsupported CityBuddy category: places_of_worship
+- FAIL `INT-0048` — Planner returned unsupported CityBuddy category: places_of_worship
+- PASS `INT-0049` — all checks
+- PASS `INT-0050` — all checks
+- PASS `INT-0051` — all checks
+- FAIL `INT-0052` — Planner returned unsupported CityBuddy category: nightlife
+- FAIL `INT-0053` — Planner returned unsupported CityBuddy category: nightlife
+- FAIL `INT-0054` — Planner returned unsupported CityBuddy category: nightlife
+- FAIL `INT-0055` — Planner returned unsupported CityBuddy category: nature_recreation
+- FAIL `INT-0056` — Planner returned unsupported CityBuddy category: nature_recreation
+- FAIL `INT-0057` — Planner returned unsupported CityBuddy category: nature_recreation
+- FAIL `INT-0058` — Planner returned unsupported CityBuddy category: nature_recreation
+- FAIL `INT-0059` — Planner returned unsupported CityBuddy category: nature_recreation
+- FAIL `INT-0060` — Planner returned unsupported CityBuddy category: nature_recreation
+- PASS `INT-0061` — all checks
+- PASS `INT-0062` — all checks
+- FAIL `INT-0063` — categories, category_limits
+- PASS `INT-0064` — all checks
+- PASS `INT-0065` — all checks
+- PASS `INT-0066` — all checks
+- FAIL `INT-0067` — Planner returned unsupported CityBuddy category: shopping_markets
+- FAIL `INT-0068` — Planner returned unsupported CityBuddy category: shopping_markets
+- FAIL `INT-0069` — Planner returned unsupported CityBuddy category: shopping_markets
+- PASS `INT-0070` — all checks
+- PASS `INT-0071` — all checks
+- FAIL `INT-0072` — Planner returned unsupported CityBuddy category: nature_recreation
+- FAIL `INT-0073` — Planner returned unsupported CityBuddy category: shopping_markets
+- FAIL `INT-0074` — Planner returned unsupported CityBuddy category: shopping_markets
+- FAIL `INT-0075` — Planner returned unsupported CityBuddy category: shopping_markets
+- FAIL `INT-0076` — Planner returned unsupported CityBuddy category: places_of_worship
+- FAIL `INT-0077` — Planner returned unsupported CityBuddy category: places_of_worship
+- FAIL `INT-0078` — Planner returned unsupported CityBuddy category: places_of_worship
+- PASS `INT-0079` — all checks
+- PASS `INT-0080` — all checks
+- PASS `INT-0081` — all checks
+- FAIL `INT-0082` — Planner returned unsupported CityBuddy category: learning_community
+- FAIL `INT-0083` — Planner returned unsupported CityBuddy category: learning_community
+- FAIL `INT-0084` — Planner returned unsupported CityBuddy category: learning_community
+- PASS `INT-0085` — all checks
+- PASS `INT-0086` — all checks
+- PASS `INT-0087` — all checks
+- PASS `INT-0088` — all checks
+- FAIL `INT-0089` — Planner returned unsupported CityBuddy category: places_of_worship
+- FAIL `INT-0090` — Intent evaluation cases require one planner task
+- PASS `INT-0091` — all checks
+- FAIL `INT-0092` — Planner returned unsupported CityBuddy category: places_of_worship
+- PASS `INT-0093` — all checks
+- FAIL `INT-0094` — Intent evaluation cases require one planner task
+- FAIL `INT-0095` — Planner returned unsupported CityBuddy category: culture_attractions
+- FAIL `INT-0096` — Planner returned unsupported CityBuddy category: places_of_worship
+- FAIL `INT-0097` — Planner returned unsupported CityBuddy category: accommodation
+- PASS `INT-0098` — all checks
+- FAIL `INT-0099` — Intent evaluation cases require one planner task
+- FAIL `INT-0100` — Intent evaluation cases require one planner task
+- FAIL `INT-0101` — Intent evaluation cases require one planner task
+- FAIL `INT-0102` — Intent evaluation cases require one planner task
+- FAIL `INT-0103` — Intent evaluation cases require one planner task
+- FAIL `INT-0104` — Intent evaluation cases require one planner task
+- FAIL `INT-0105` — nearby, radius_km
+- FAIL `INT-0106` — Planner returned unsupported CityBuddy category: nature_recreation
+- FAIL `INT-0107` — Planner returned unsupported CityBuddy category: shopping_markets
+- FAIL `INT-0108` — nearby, goal, wants_transport
+- FAIL `INT-0109` — goal, tool_intent
+- FAIL `INT-0110` — goal
+- FAIL `INT-0112` — Planner returned unsupported CityBuddy category: culture_attractions
+- FAIL `INT-0113` — Intent evaluation cases require one planner task
