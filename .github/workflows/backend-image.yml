@@ -1,0 +1,40 @@
+# Tests the API and publishes it as a container image that Azure Container Apps runs.
+name: Backend image
+
+on:
+  push:
+    branches: [main]
+    paths: ["backend/**", ".github/workflows/backend-image.yml"]
+  workflow_dispatch:
+
+concurrency: backend-image
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Run the tests
+        run: python -m unittest discover -s tests
+        env:
+          PYTHONPATH: .
+      - name: Build and publish the image
+        env:
+          IMAGE: ghcr.io/${{ github.repository_owner }}/torinobuddy-api
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "$TOKEN" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
+          docker build --label "org.opencontainers.image.source=https://github.com/${{ github.repository }}" -t "$IMAGE:latest" -t "$IMAGE:${{ github.sha }}" .
+          docker push --all-tags "$IMAGE"

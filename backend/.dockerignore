@@ -1,0 +1,8 @@
+# Everything stays out of the image unless it is listed here, so secrets and data cannot slip in.
+*
+!requirements.txt
+!alembic.ini
+!app
+!migrations
+**/__pycache__
+**/*.pyc
